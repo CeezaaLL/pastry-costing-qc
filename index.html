@@ -62,6 +62,9 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--accent-soft);bor
 .err{color:var(--bad);font-size:13px}
 .warnchip{display:inline-block;background:var(--bad-soft);color:var(--bad);border:1px solid #f3b3ab;border-radius:6px;padding:0 5px;font-weight:600;white-space:nowrap}
 #installBtn{display:none}
+.pwwrap{position:relative}.pwwrap input{padding-right:44px}
+.pweye{position:absolute;right:4px;top:50%;transform:translateY(-50%);border:0;background:none;font-size:18px;line-height:1;padding:6px 8px;cursor:pointer;opacity:.55;border-radius:6px}
+.pweye.on{opacity:1;background:var(--accent-soft)}
 .muted{color:var(--muted)}
 dialog{border:0;border-radius:12px;padding:0;width:min(920px,96vw);max-height:92vh;box-shadow:0 20px 60px rgba(0,0,0,.25)}
 dialog::backdrop{background:rgba(40,30,20,.45)}
@@ -1060,7 +1063,7 @@ function vLogin(msg=""){
   $("#view").innerHTML = `<div class="panel login"><h1>${t("signIn")}</h1><p class="sub">${t("signInSub")}</p>
     <form id="loginForm" novalidate>
       <div style="margin-bottom:10px"><label for="lEmail">${t("email")}</label><input id="lEmail" type="email" autocomplete="username" required></div>
-      <div style="margin-bottom:12px"><label for="lPass">${t("password")}</label><input id="lPass" type="password" autocomplete="current-password" required></div>
+      <div style="margin-bottom:12px"><label for="lPass">${t("password")}</label><div class="pwwrap"><input id="lPass" type="password" autocomplete="current-password" required><button type="button" class="pweye" aria-label="Show password" title="Show password">👁</button></div></div>
       <p class="err" id="lErr">${esc(msg)}</p>
       <button class="btn primary" type="submit" style="width:100%">${t("signIn")}</button>
       <p style="text-align:center;margin:12px 0 0"><button type="button" class="btn sm" id="forgot">${t("forgotPw")}</button></p>
@@ -1083,8 +1086,8 @@ function vSetPassword(){
   renderChrome(); $("#nav").innerHTML = "";
   $("#view").innerHTML = `<div class="panel login"><h1>${t("setPw")}</h1><p class="sub">${esc(currentUser?.email||"")}<br>${t("setPwSub")}</p>
     <form id="pwForm" novalidate>
-      <div style="margin-bottom:10px"><label for="pw1">${t("newPw")}</label><input id="pw1" type="password" autocomplete="new-password" minlength="8" required></div>
-      <div style="margin-bottom:12px"><label for="pw2">${t("newPw2")}</label><input id="pw2" type="password" autocomplete="new-password" minlength="8" required></div>
+      <div style="margin-bottom:10px"><label for="pw1">${t("newPw")}</label><div class="pwwrap"><input id="pw1" type="password" autocomplete="new-password" minlength="8" required><button type="button" class="pweye" aria-label="Show password" title="Show password">👁</button></div></div>
+      <div style="margin-bottom:12px"><label for="pw2">${t("newPw2")}</label><div class="pwwrap"><input id="pw2" type="password" autocomplete="new-password" minlength="8" required><button type="button" class="pweye" aria-label="Show password" title="Show password">👁</button></div></div>
       <p class="err" id="pwErr"></p>
       <button class="btn primary" type="submit" style="width:100%">${t("save")}</button>
     </form></div>`;
@@ -1126,6 +1129,9 @@ async function startApp(){
   }
   render();
 }
+
+/* Show / hide password (eye button) */
+document.addEventListener("click", e => { const b = e.target.closest(".pweye"); if (!b) return; const i = b.parentElement.querySelector("input"); const show = i.type === "password"; i.type = show ? "text" : "password"; b.classList.toggle("on", show); b.title = b.ariaLabel = show ? "Hide password" : "Show password"; i.focus(); });
 
 /* Installable app (PWA) */
 let deferredInstall = null;
