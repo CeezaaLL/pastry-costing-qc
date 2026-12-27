@@ -15,7 +15,8 @@
    "packPrice": 4.47,
    "yieldPct": 100,
    "allergens": "gluten",
-   "notes": "2.5 kg bag · Canada retail price 2026 (CAD, from price sheet) · Flours & Grains"
+   "notes": "2.5 kg bag · Canada retail price 2026 (CAD, from price sheet) · Flours & Grains",
+   "image": "library/img/ing/flour.jpg"
   },
   {
    "id": "lib-ing-riceflour",
@@ -27,7 +28,8 @@
    "packPrice": 2.27,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "400 g bag · Canada retail price 2026 (CAD, from price sheet) · Flours & Grains"
+   "notes": "400 g bag · Canada retail price 2026 (CAD, from price sheet) · Flours & Grains",
+   "image": "library/img/ing/riceflour.jpg"
   },
   {
    "id": "lib-ing-semolina",
@@ -39,7 +41,8 @@
    "packPrice": 3.47,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "900 g bag · Canada retail price 2026 (CAD, from price sheet) · Flours & Grains"
+   "notes": "900 g bag · Canada retail price 2026 (CAD, from price sheet) · Flours & Grains",
+   "image": "library/img/ing/semolina.jpg"
   },
   {
    "id": "lib-ing-oats",
@@ -51,7 +54,8 @@
    "packPrice": 3.47,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "1 kg bag · Canada retail price 2026 (CAD, from price sheet) · Flours & Grains"
+   "notes": "1 kg bag · Canada retail price 2026 (CAD, from price sheet) · Flours & Grains",
+   "image": "library/img/ing/oats.jpg"
   },
   {
    "id": "lib-ing-rice",
@@ -63,7 +67,8 @@
    "packPrice": 7.99,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "2 kg bag · Canada retail price 2026 (CAD, from price sheet) · Flours & Grains"
+   "notes": "2 kg bag · Canada retail price 2026 (CAD, from price sheet) · Flours & Grains",
+   "image": "library/img/ing/rice.jpg"
   },
   {
    "id": "lib-ing-cornstarch",
@@ -75,7 +80,8 @@
    "packPrice": 2.47,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "454 g box · Canada retail price 2026 (CAD, from price sheet) · Flours & Grains"
+   "notes": "454 g box · Canada retail price 2026 (CAD, from price sheet) · Flours & Grains",
+   "image": "library/img/ing/cornstarch.jpg"
   },
   {
    "id": "lib-ing-puff",
@@ -87,7 +93,8 @@
    "packPrice": 5.47,
    "yieldPct": 100,
    "allergens": "gluten, milk",
-   "notes": "400 g (2 sheets) · Canada retail price 2026 (CAD, from price sheet) · Flours & Grains"
+   "notes": "400 g (2 sheets) · Canada retail price 2026 (CAD, from price sheet) · Flours & Grains",
+   "image": "library/img/ing/puff.jpg"
   },
   {
    "id": "lib-ing-sugar",
@@ -99,7 +106,8 @@
    "packPrice": 3.47,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "2 kg bag · Canada retail price 2026 (CAD, from price sheet) · Sugars & Sweeteners"
+   "notes": "2 kg bag · Canada retail price 2026 (CAD, from price sheet) · Sugars & Sweeteners",
+   "image": "library/img/ing/sugar.jpg"
   },
   {
    "id": "lib-ing-icing",
@@ -111,7 +119,8 @@
    "packPrice": 3.27,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "1 kg bag · Canada retail price 2026 (CAD, from price sheet) · Sugars & Sweeteners"
+   "notes": "1 kg bag · Canada retail price 2026 (CAD, from price sheet) · Sugars & Sweeteners",
+   "image": "library/img/ing/icing.jpg"
   },
   {
    "id": "lib-ing-honey",
@@ -123,7 +132,8 @@
    "packPrice": 6.87,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "500 g bottle · Canada retail price 2026 (CAD, from price sheet) · Sugars & Sweeteners"
+   "notes": "500 g bottle · Canada retail price 2026 (CAD, from price sheet) · Sugars & Sweeteners",
+   "image": "library/img/ing/honey.jpg"
   },
   {
    "id": "lib-ing-butter",
@@ -135,7 +145,8 @@
    "packPrice": 5.58,
    "yieldPct": 100,
    "allergens": "milk",
-   "notes": "454 g (1 lb) block · Canada retail price 2026 (CAD, from price sheet) · Dairy & Canned Milk"
+   "notes": "454 g (1 lb) block · Canada retail price 2026 (CAD, from price sheet) · Dairy & Canned Milk",
+   "image": "library/img/ing/butter.jpg"
   },
   {
    "id": "lib-ing-milk",
@@ -147,7 +158,8 @@
    "packPrice": 6.49,
    "yieldPct": 100,
    "allergens": "milk",
-   "notes": "4 L bag/jug · Canada retail price 2026 (CAD, from price sheet) · Dairy & Canned Milk"
+   "notes": "4 L bag/jug · Canada retail price 2026 (CAD, from price sheet) · Dairy & Canned Milk",
+   "image": "library/img/ing/milk.jpg"
   },
   {
    "id": "lib-ing-condensed",
@@ -159,7 +171,8 @@
    "packPrice": 2.97,
    "yieldPct": 100,
    "allergens": "milk",
-   "notes": "300 ml can · Canada retail price 2026 (CAD, from price sheet) · Dairy & Canned Milk"
+   "notes": "300 ml can · Canada retail price 2026 (CAD, from price sheet) · Dairy & Canned Milk",
+   "image": "library/img/ing/condensed.jpg"
   },
   {
    "id": "lib-ing-evap",
@@ -171,7 +184,8 @@
    "packPrice": 1.97,
    "yieldPct": 100,
    "allergens": "milk",
-   "notes": "354 ml can · Canada retail price 2026 (CAD, from price sheet) · Dairy & Canned Milk"
+   "notes": "354 ml can · Canada retail price 2026 (CAD, from price sheet) · Dairy & Canned Milk",
+   "image": "library/img/ing/evap.jpg"
   },
   {
    "id": "lib-ing-coconut",
@@ -183,7 +197,8 @@
    "packPrice": 2.27,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "400 ml can · Canada retail price 2026 (CAD, from price sheet) · Dairy & Canned Milk"
+   "notes": "400 ml can · Canada retail price 2026 (CAD, from price sheet) · Dairy & Canned Milk",
+   "image": "library/img/ing/coconut.jpg"
   },
   {
    "id": "lib-ing-eggs",
@@ -195,7 +210,8 @@
    "packPrice": 4.83,
    "yieldPct": 100,
    "allergens": "egg",
-   "notes": "12 eggs (1 dozen) · Canada retail price 2026 (CAD, from price sheet) · Dairy & Canned Milk"
+   "notes": "12 eggs (1 dozen) · Canada retail price 2026 (CAD, from price sheet) · Dairy & Canned Milk",
+   "image": "library/img/ing/eggs.jpg"
   },
   {
    "id": "lib-ing-cocoa",
@@ -207,7 +223,8 @@
    "packPrice": 4.97,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "225 g tin/pack · Canada retail price 2026 (CAD, from price sheet) · Baking & Spices"
+   "notes": "225 g tin/pack · Canada retail price 2026 (CAD, from price sheet) · Baking & Spices",
+   "image": "library/img/ing/cocoa.jpg"
   },
   {
    "id": "lib-ing-bp",
@@ -219,7 +236,8 @@
    "packPrice": 2.97,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "225 g tub · Canada retail price 2026 (CAD, from price sheet) · Baking & Spices"
+   "notes": "225 g tub · Canada retail price 2026 (CAD, from price sheet) · Baking & Spices",
+   "image": "library/img/ing/bp.jpg"
   },
   {
    "id": "lib-ing-soda",
@@ -231,7 +249,8 @@
    "packPrice": 1.97,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "500 g box · Canada retail price 2026 (CAD, from price sheet) · Baking & Spices"
+   "notes": "500 g box · Canada retail price 2026 (CAD, from price sheet) · Baking & Spices",
+   "image": "library/img/ing/soda.jpg"
   },
   {
    "id": "lib-ing-yeast",
@@ -243,7 +262,8 @@
    "packPrice": 2.47,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "3 x 8 g (24 g) strips · Canada retail price 2026 (CAD, from price sheet) · Baking & Spices"
+   "notes": "3 x 8 g (24 g) strips · Canada retail price 2026 (CAD, from price sheet) · Baking & Spices",
+   "image": "library/img/ing/yeast.jpg"
   },
   {
    "id": "lib-ing-vanilla",
@@ -255,7 +275,8 @@
    "packPrice": 4.97,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "100 ml bottle · Canada retail price 2026 (CAD, from price sheet) · Baking & Spices"
+   "notes": "100 ml bottle · Canada retail price 2026 (CAD, from price sheet) · Baking & Spices",
+   "image": "library/img/ing/vanilla.jpg"
   },
   {
    "id": "lib-ing-salt",
@@ -267,7 +288,8 @@
    "packPrice": 1.49,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "1 kg box · Canada retail price 2026 (CAD, from price sheet) · Baking & Spices"
+   "notes": "1 kg box · Canada retail price 2026 (CAD, from price sheet) · Baking & Spices",
+   "image": "library/img/ing/salt.jpg"
   },
   {
    "id": "lib-ing-cinnamon",
@@ -279,7 +301,8 @@
    "packPrice": 2.97,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "70 g jar · Canada retail price 2026 (CAD, from price sheet) · Baking & Spices"
+   "notes": "70 g jar · Canada retail price 2026 (CAD, from price sheet) · Baking & Spices",
+   "image": "library/img/ing/cinnamon.jpg"
   },
   {
    "id": "lib-ing-cinstick",
@@ -327,7 +350,8 @@
    "packPrice": 9.47,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "3 L bottle · Canada retail price 2026 (CAD, from price sheet) · Oils & Acids"
+   "notes": "3 L bottle · Canada retail price 2026 (CAD, from price sheet) · Oils & Acids",
+   "image": "library/img/ing/oil.jpg"
   },
   {
    "id": "lib-ing-vinegar",
@@ -387,7 +411,8 @@
    "packPrice": 2.97,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "200 g bag · Canada retail price 2026 (CAD, from price sheet) · Spreads & Toppings"
+   "notes": "200 g bag · Canada retail price 2026 (CAD, from price sheet) · Spreads & Toppings",
+   "image": "library/img/ing/desic.jpg"
   },
   {
    "id": "lib-ing-redbean",
@@ -411,7 +436,8 @@
    "packPrice": 3.47,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "375 g bag · Canada retail price 2026 (CAD, from price sheet) · Spreads & Toppings"
+   "notes": "375 g bag · Canada retail price 2026 (CAD, from price sheet) · Spreads & Toppings",
+   "image": "library/img/ing/raisins.jpg"
   },
   {
    "id": "lib-ing-applesauce",

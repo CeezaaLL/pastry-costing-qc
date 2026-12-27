@@ -286,7 +286,11 @@ async function savePhoto(file, recipeId){
   const blob = await resizeImage(file, 640, 0.75);
   return await new Promise(r => { const fr = new FileReader(); fr.onload = () => r(fr.result); fr.readAsDataURL(blob); });
 }
-const safeImg = u => (typeof u === "string" && (/^https:\/\//.test(u) || /^data:image\//.test(u) || /^library\/img\/[\w.-]+$/.test(u))) ? u : "";
+/* Library ingredients have a stock photo in library/img/ing/. It is shown until staff set their own; image "none" hides it. */
+const LIB_ING_IMG = new Set("flour riceflour semolina oats rice cornstarch puff sugar icing honey butter milk condensed evap coconut eggs cocoa bp soda yeast vanilla salt oil cinnamon raisins desic".split(" "));
+const LIB_ING_NAMES = {"all-purpose flour": "flour", "rice flour": "riceflour", "semolina (sooji / rava)": "semolina", "rolled oats / quick oats": "oats", "short-grain white rice": "rice", "cornstarch": "cornstarch", "frozen puff pastry sheets": "puff", "granulated white sugar": "sugar", "powdered sugar (icing sugar)": "icing", "liquid honey": "honey", "unsalted / salted butter": "butter", "fresh / uht milk (2% or whole)": "milk", "sweetened condensed milk": "condensed", "evaporated milk (canned)": "evap", "canned coconut milk": "coconut", "large eggs": "eggs", "cocoa powder (unsweetened)": "cocoa", "baking powder": "bp", "baking soda": "soda", "instant dry yeast": "yeast", "pure / artificial vanilla extract": "vanilla", "table salt": "salt", "ground cinnamon": "cinnamon", "vegetable / canola oil": "oil", "shredded / desiccated coconut": "desic", "raisins": "raisins"};
+const ingImg = i => { if (!i || i.image === "none") return ""; const u = safeImg(i.image); if (u) return u; const id = String(i.id||""); const k = id.startsWith("lib-ing-") ? id.slice(8) : LIB_ING_NAMES[String(i.name||"").trim().toLowerCase()]; return LIB_ING_IMG.has(k) ? `library/img/ing/${k}.jpg` : ""; };
+const safeImg = u => (typeof u === "string" && (/^https:\/\//.test(u) || /^data:image\//.test(u) || /^library\/img\/(ing\/)?[\w.-]+$/.test(u))) ? u : "";
 
 /* in-memory cache, refreshed after writes */
 const S = { ingredients:[], recipes:[], templates:[], batches:[], settings:{ id:"app", currency:"CAD" } };
@@ -440,8 +444,8 @@ function vIngredients(){
     <h1>${t("ingredients")}</h1><p class="sub">${t("ingSub")}</p>
     <div class="panel">
       <div class="row" style="margin-bottom:10px"><input id="q" placeholder="${t("search")}" value="${esc(vIngredients.q||"")}" style="max-width:260px"><span class="spacer"></span><button class="btn primary" id="addIng">+ ${t("add")}</button></div>
-      ${list.length ? `<table><thead><tr><th>${t("name")}</th><th class="hide-sm">${t("supplier")}</th><th class="num">${t("packSize")}</th><th class="num">${t("packPrice")}</th><th class="num hide-sm">${t("yieldPct")}</th><th class="num">${t("costPerBase")}</th><th class="hide-sm">${t("allergens")}</th></tr></thead><tbody>
-      ${list.map(i=>`<tr class="click" data-edit-ing="${i.id}"><td><b>${esc(i.name)}</b>${i.nameTh?`<div class="muted" style="font-size:12px">${esc(i.nameTh)}</div>`:""}</td><td class="hide-sm">${esc(i.supplier||"")}</td><td class="num">${num(i.packSize)} ${esc(i.packUnit)}</td><td class="num">${money(i.packPrice)}</td><td class="num hide-sm">${num(i.yieldPct,0)}%</td><td class="num">${money(costPerBase(i),4)} / ${UNITS[i.packUnit]?.base||""}</td><td class="hide-sm">${(i.allergens||"").split(",").filter(s=>s.trim()).map(a=>`<span class="pill n">${esc(a.trim())}</span>`).join(" ")}</td></tr>`).join("")}
+      ${list.length ? `<table><thead><tr><th></th><th>${t("name")}</th><th class="hide-sm">${t("supplier")}</th><th class="num">${t("packSize")}</th><th class="num">${t("packPrice")}</th><th class="num hide-sm">${t("yieldPct")}</th><th class="num">${t("costPerBase")}</th><th class="hide-sm">${t("allergens")}</th></tr></thead><tbody>
+      ${list.map(i=>`<tr class="click" data-edit-ing="${i.id}"><td style="width:52px">${ingImg(i)?`<img class="thumb" loading="lazy" alt="" src="${esc(ingImg(i))}">`:`<span class="thumb"></span>`}</td><td><b>${esc(i.name)}</b>${i.nameTh?`<div class="muted" style="font-size:12px">${esc(i.nameTh)}</div>`:""}</td><td class="hide-sm">${esc(i.supplier||"")}</td><td class="num">${num(i.packSize)} ${esc(i.packUnit)}</td><td class="num">${money(i.packPrice)}</td><td class="num hide-sm">${num(i.yieldPct,0)}%</td><td class="num">${money(costPerBase(i),4)} / ${UNITS[i.packUnit]?.base||""}</td><td class="hide-sm">${(i.allergens||"").split(",").filter(s=>s.trim()).map(a=>`<span class="pill n">${esc(a.trim())}</span>`).join(" ")}</td></tr>`).join("")}
       </tbody></table>` : `<div class="empty">${t("none")}</div>`}
     </div>`;
   $("#q").oninput = e => { vIngredients.q = e.target.value; const pos=e.target.selectionStart; vIngredients(); const n=$("#q"); n.focus(); n.setSelectionRange(pos,pos); };
@@ -451,6 +455,16 @@ function vIngredients(){
 function editIngredient(ing){
   const i = ing ? {nameTh:"", ...ing} : { id:uid(), name:"", nameTh:"", supplier:"", packSize:1000, packUnit:"g", packPrice:0, yieldPct:100, allergens:"", notes:"" };
   openDialog(`${ing?t("edit"):t("add")} · ${t("ingredient")}`, `
+    <div class="photo-edit">
+      <img id="phPrev" alt="" src="${esc(ingImg(i))}" ${ingImg(i)?"":"style=\"visibility:hidden\""}>
+      <div style="flex:1;min-width:200px">
+        <label>${t("photoUrl")}</label><input id="phUrl" value="${esc(/^https:/.test(i.image||"")?i.image:"")}" placeholder="https://">
+        <div class="row" style="margin-top:6px">
+          <label class="btn sm" style="margin:0;color:var(--ink)">📷 ${t("uploadPhoto")}<input type="file" id="phFile" accept="image/*" hidden></label>
+          <button type="button" class="btn sm danger" id="phDel">${t("removePhoto")}</button><span class="muted" id="phMsg" style="font-size:13px"></span>
+        </div>
+      </div>
+    </div>
     <div class="fields">
       <div style="grid-column:span 2"><label>${t("name")} *</label><input name="name" value="${esc(i.name)}" required></div>
       <div><label>${t("nameTh")}</label><input name="nameTh" value="${esc(i.nameTh)}"></div>
@@ -470,6 +484,7 @@ function editIngredient(ing){
       const v = formData(f, i);
       if (!v.name.trim() || !(+v.packSize>0)) return t("required");
       v.packSize=+v.packSize; v.packPrice=+v.packPrice||0; v.yieldPct=+v.yieldPct||100;
+      if (photo !== undefined) v.image = photo;
       await dbPut("ingredients", v);
     },
     ing ? async () => { await dbDel("ingredients", i.id); } : null
@@ -477,6 +492,17 @@ function editIngredient(ing){
   const f = $("#dlg form");
   const upd = () => { const v = formData(f, i); const c = costPerBase({...v}); $("#ingPreview").innerHTML = `<div class="k"><span>${t("costPerBase")}</span><b>${money(c,4)} / ${UNITS[v.packUnit]?.base}</b></div><div class="k"><span>× 100 ${UNITS[v.packUnit]?.base}</span><span>${money(c*100)}</span></div>`; };
   f.addEventListener("input", upd); upd();
+  let photo; // undefined = unchanged
+  const showPhoto = () => { const u = ingImg({...i, image: photo ?? i.image}); const im = $("#phPrev"); im.src = u; im.style.visibility = u ? "visible" : "hidden"; };
+  $("#phUrl").addEventListener("input", e => { photo = e.target.value.trim() || "none"; showPhoto(); });
+  $("#phDel").onclick = () => { photo = "none"; $("#phUrl").value = ""; showPhoto(); };
+  $("#phFile").onchange = async e => {
+    const file = e.target.files[0]; if (!file) return;
+    $("#phMsg").textContent = t("uploading");
+    try { photo = await savePhoto(file, "ing-" + i.id); $("#phUrl").value = /^https:/.test(photo) ? photo : ""; showPhoto(); $("#phMsg").textContent = ""; }
+    catch(err){ $("#phMsg").textContent = err.message; }
+    e.target.value = "";
+  };
 }
 
 /* ============================================================
