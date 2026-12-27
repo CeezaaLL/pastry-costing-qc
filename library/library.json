@@ -314,7 +314,8 @@
    "packPrice": 3.27,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "25 g pack · Canada retail price 2026 (CAD, from price sheet) · Baking & Spices"
+   "notes": "25 g pack · Canada retail price 2026 (CAD, from price sheet) · Baking & Spices",
+   "image": "library/img/ing/cinstick.jpg"
   },
   {
    "id": "lib-ing-cardamom",
@@ -326,7 +327,8 @@
    "packPrice": 4.97,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "45 g jar · Canada retail price 2026 (CAD, from price sheet) · Baking & Spices"
+   "notes": "45 g jar · Canada retail price 2026 (CAD, from price sheet) · Baking & Spices",
+   "image": "library/img/ing/cardamom.jpg"
   },
   {
    "id": "lib-ing-turmeric",
@@ -338,7 +340,8 @@
    "packPrice": 2.97,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "70 g jar · Canada retail price 2026 (CAD, from price sheet) · Baking & Spices"
+   "notes": "70 g jar · Canada retail price 2026 (CAD, from price sheet) · Baking & Spices",
+   "image": "library/img/ing/turmeric.jpg"
   },
   {
    "id": "lib-ing-oil",
@@ -363,7 +366,8 @@
    "packPrice": 3.47,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "4 L jug · Canada retail price 2026 (CAD, from price sheet) · Oils & Acids"
+   "notes": "4 L jug · Canada retail price 2026 (CAD, from price sheet) · Oils & Acids",
+   "image": "library/img/ing/vinegar.jpg"
   },
   {
    "id": "lib-ing-pb",
@@ -375,7 +379,8 @@
    "packPrice": 5.97,
    "yieldPct": 100,
    "allergens": "peanuts",
-   "notes": "1 kg jar · Canada retail price 2026 (CAD, from price sheet) · Spreads & Toppings"
+   "notes": "1 kg jar · Canada retail price 2026 (CAD, from price sheet) · Spreads & Toppings",
+   "image": "library/img/ing/pb.jpg"
   },
   {
    "id": "lib-ing-jam",
@@ -387,7 +392,8 @@
    "packPrice": 3.95,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "500 ml jar · Canada retail price 2026 (CAD, from price sheet) · Spreads & Toppings"
+   "notes": "500 ml jar · Canada retail price 2026 (CAD, from price sheet) · Spreads & Toppings",
+   "image": "library/img/ing/jam.jpg"
   },
   {
    "id": "lib-ing-sprinkles",
@@ -424,7 +430,8 @@
    "packPrice": 4.49,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "500 g can/pouch · Canada retail price 2026 (CAD, from price sheet) · Spreads & Toppings"
+   "notes": "500 g can/pouch · Canada retail price 2026 (CAD, from price sheet) · Spreads & Toppings",
+   "image": "library/img/ing/redbean.jpg"
   },
   {
    "id": "lib-ing-raisins",
@@ -449,7 +456,8 @@
    "packPrice": 3.27,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "620 ml jar · Canada retail price 2026 (CAD, from price sheet) · Spreads & Toppings"
+   "notes": "620 ml jar · Canada retail price 2026 (CAD, from price sheet) · Spreads & Toppings",
+   "image": "library/img/ing/applesauce.jpg"
   },
   {
    "id": "lib-ing-banana",
@@ -461,7 +469,8 @@
    "packPrice": 1.79,
    "yieldPct": 65,
    "allergens": "",
-   "notes": "1 kg (~6-7 bananas) · Canada retail price 2026 (CAD, from price sheet) · Produce & Coffee"
+   "notes": "1 kg (~6-7 bananas) · Canada retail price 2026 (CAD, from price sheet) · Produce & Coffee",
+   "image": "library/img/ing/banana.jpg"
   },
   {
    "id": "lib-ing-coffee",
@@ -473,7 +482,8 @@
    "packPrice": 5.47,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "100 g jar · Canada retail price 2026 (CAD, from price sheet) · Produce & Coffee"
+   "notes": "100 g jar · Canada retail price 2026 (CAD, from price sheet) · Produce & Coffee",
+   "image": "library/img/ing/coffee.jpg"
   },
   {
    "id": "lib-ing-brownsugar",
