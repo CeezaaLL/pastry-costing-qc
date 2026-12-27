@@ -6,6 +6,6 @@
      NEVER put the secret / service_role key here.
    Leave both empty to run in demo mode (data stays in one browser). */
 window.APP_CONFIG = {
-  supabaseUrl: "",
-  supabaseKey: ""
+  supabaseUrl: "https://tmnolagosxslolzodebv.supabase.co",
+  supabaseKey: "sb_publishable_wYFgFNBvUZc6xqhQl61_1Q_aPHGrXz1"
 };
