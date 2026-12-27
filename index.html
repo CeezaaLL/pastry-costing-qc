@@ -287,7 +287,7 @@ async function savePhoto(file, recipeId){
 const safeImg = u => (typeof u === "string" && (/^https:\/\//.test(u) || /^data:image\//.test(u) || /^library\/img\/[\w.-]+$/.test(u))) ? u : "";
 
 /* in-memory cache, refreshed after writes */
-const S = { ingredients:[], recipes:[], templates:[], batches:[], settings:{ id:"app", currency:"$" } };
+const S = { ingredients:[], recipes:[], templates:[], batches:[], settings:{ id:"app", currency:"CAD" } };
 async function loadAll(){
   const [ing, rec, tpl, bat, st] = await Promise.all(STORES.map(dbAll));
   Object.assign(S, { ingredients:ing, recipes:rec, templates:tpl, batches:bat });
@@ -354,7 +354,7 @@ function batchEval(b){
    Helpers
    ============================================================ */
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const money = (n, d=2) => (n===null||n===undefined||n===""||!isFinite(n)) ? "–" : esc(S.settings.currency||"$") + (+n).toLocaleString(undefined,{minimumFractionDigits:d,maximumFractionDigits:d});
+const money = (n, d=2) => (n===null||n===undefined||n===""||!isFinite(n)) ? "–" : (c=>esc(c)+(/[A-Za-z]$/.test(c)?" ":""))(S.settings.currency||"CAD") + (+n).toLocaleString(undefined,{minimumFractionDigits:d,maximumFractionDigits:d});
 const pct = (n,d=1) => (n===null||n===undefined||!isFinite(n)) ? "–" : (+n).toFixed(d)+"%";
 const num = (n,d=2) => (n===null||n===undefined||!isFinite(n)) ? "–" : (+n).toLocaleString(undefined,{maximumFractionDigits:d});
 const today = () => new Date().toISOString().slice(0,10);
@@ -775,7 +775,7 @@ function vData(){
       </div>
     </div>`;
   bindLibraryButtons();
-  $("#cur").onchange = async e => { S.settings = {...S.settings, id:"app", currency:e.target.value||"$"}; await dbPut("settings", S.settings); toast(t("saved")); };
+  $("#cur").onchange = async e => { S.settings = {...S.settings, id:"app", currency:e.target.value||"CAD"}; await dbPut("settings", S.settings); toast(t("saved")); };
   $("#expJson").onclick = () => download(`pastry-costing-backup-${today()}.json`, JSON.stringify({app:"pastry-costing-qc", version:1, exported:new Date().toISOString(), ingredients:S.ingredients, recipes:S.recipes, templates:S.templates, batches:S.batches, settings:S.settings}, null, 2), "application/json");
   const readBackup = async file => { const d = JSON.parse(await file.text()); if (d.app!=="pastry-costing-qc" || !Array.isArray(d.recipes)) throw new Error("Invalid file"); return d; };
   $("#mergeJson").onchange = async e => {
@@ -940,7 +940,7 @@ function sampleData(){
     { id:uid(), date:new Date(d0-3*day).toISOString().slice(0,10), lot:"CB-1217", recipeId:recipes[2].id, multiplier:1, produced:10, rejected:1, avgWeight:118, coreTemp:3, inspector:"Pastry Chef", notes:"1 ramekin cracked.", results:mkRes(tpl.cust) },
     { id:uid(), date:new Date(d0-4*day).toISOString().slice(0,10), lot:"CR-1216", recipeId:recipes[0].id, multiplier:1, produced:24, rejected:6, avgWeight:63, coreTemp:26, inspector:"Pastry Chef", notes:"Butter broke during lamination (kitchen too warm). Cooling not achieved before packing.", results:mkRes(tpl.vien,[1,3,5]) },
   ];
-  return { ingredients:Object.values(ing), recipes, templates:Object.values(tpl), batches, settings:{ id:"app", currency:"$" } };
+  return { ingredients:Object.values(ing), recipes, templates:Object.values(tpl), batches, settings:{ id:"app", currency:"CAD" } };
 }
 
 /* ============================================================
