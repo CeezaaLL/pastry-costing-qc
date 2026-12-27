@@ -633,325 +633,325 @@
    "id": "lib-ing-graham",
    "name": "Graham Cracker Crumbs",
    "nameTh": "เกล็ดขนมปังแกรแฮม",
-   "supplier": "",
+   "supplier": "No Frills / Loblaws (No Name 400 g)",
    "packSize": 400,
    "packUnit": "g",
-   "packPrice": "",
+   "packPrice": 4.5,
    "yieldPct": 100,
    "allergens": "gluten",
-   "notes": "400 g box · PRICE NEEDED (added for the Canadian classics recipes)"
+   "notes": "400 g box · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
   },
   {
    "id": "lib-ing-custard",
    "name": "Vanilla Custard Powder (Bird's)",
    "nameTh": "ผงคัสตาร์ดวานิลลา",
-   "supplier": "",
+   "supplier": "Walmart Canada (Bird's 300 g)",
    "packSize": 300,
    "packUnit": "g",
-   "packPrice": "",
+   "packPrice": 5.77,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "300 g tin · PRICE NEEDED (added for the Canadian classics recipes)"
+   "notes": "300 g tin · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
   },
   {
    "id": "lib-ing-cornsyrup",
    "name": "Corn Syrup (Golden / White)",
    "nameTh": "น้ำเชื่อมข้าวโพด",
-   "supplier": "",
+   "supplier": "Walmart Canada / Loblaws (Crown / Bee Hive 1 L)",
    "packSize": 1000,
    "packUnit": "ml",
-   "packPrice": "",
+   "packPrice": 7.99,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "1 L bottle · PRICE NEEDED (added for the Canadian classics recipes)"
+   "notes": "1 L bottle · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
   },
   {
    "id": "lib-ing-piecrust",
    "name": "Pie Crust Dough (refrigerated, rolled sheet)",
    "nameTh": "แป้งพายสำเร็จรูป (แผ่น)",
-   "supplier": "",
+   "supplier": "Walmart Canada (Pillsbury 400 g / 2 pcs)",
    "packSize": 2,
    "packUnit": "pcs",
-   "packPrice": "",
+   "packPrice": 4.48,
    "yieldPct": 100,
    "allergens": "gluten",
-   "notes": "box of 2 sheets · PRICE NEEDED (added for the Canadian classics recipes)"
+   "notes": "box of 2 sheets · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
   },
   {
    "id": "lib-ing-saskatoon",
    "name": "Saskatoon Berries (frozen)",
    "nameTh": "ซัสคาทูนเบอร์รี (แช่แข็ง)",
-   "supplier": "",
+   "supplier": "Safeway Canada (Prairie Berries 600 g)",
    "packSize": 600,
    "packUnit": "g",
-   "packPrice": "",
+   "packPrice": 9.99,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "600 g bag · PRICE NEEDED (added for the Canadian classics recipes)"
+   "notes": "600 g bag · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
   },
   {
    "id": "lib-ing-lemon",
    "name": "Lemon Juice (bottled)",
    "nameTh": "น้ำมะนาวเลมอน",
-   "supplier": "",
+   "supplier": "Walmart Canada / No Frills (ReaLemon 250–300 ml)",
    "packSize": 300,
    "packUnit": "ml",
-   "packPrice": "",
+   "packPrice": 2.49,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "300 ml bottle · PRICE NEEDED (added for the Canadian classics recipes)"
+   "notes": "300 ml bottle · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
   },
   {
    "id": "lib-ing-tartar",
    "name": "Cream of Tartar",
    "nameTh": "ครีมออฟทาร์ทาร์",
-   "supplier": "",
+   "supplier": "Walmart Canada (Great Value 45 g)",
    "packSize": 45,
    "packUnit": "g",
-   "packPrice": "",
+   "packPrice": 2.47,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "45 g jar · PRICE NEEDED (added for the Canadian classics recipes)"
+   "notes": "45 g jar · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
   },
   {
    "id": "lib-ing-partridge",
    "name": "Partridgeberries / Lingonberries (frozen)",
    "nameTh": "พาร์ทริดจ์เบอร์รี (แช่แข็ง)",
-   "supplier": "",
+   "supplier": "Specialty / Farm Boy / Bulk Barn (Frozen Lingonberries 300 g)",
    "packSize": 300,
    "packUnit": "g",
-   "packPrice": "",
+   "packPrice": 6.99,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "300 g bag · PRICE NEEDED (added for the Canadian classics recipes)"
+   "notes": "300 g bag · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
   },
   {
    "id": "lib-ing-mixedberries",
    "name": "Mixed Berries (frozen)",
    "nameTh": "เบอร์รีรวม (แช่แข็ง)",
-   "supplier": "",
+   "supplier": "Walmart Canada (Great Value 600 g)",
    "packSize": 600,
    "packUnit": "g",
-   "packPrice": "",
+   "packPrice": 5.26,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "600 g bag · PRICE NEEDED (added for the Canadian classics recipes)"
+   "notes": "600 g bag · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
   },
   {
    "id": "lib-ing-rhubarb",
    "name": "Rhubarb (fresh or frozen, chopped)",
    "nameTh": "รูบาร์บ",
-   "supplier": "",
+   "supplier": "Sobeys / Voila (Compliments Frozen Rhubarb 600 g)",
    "packSize": 600,
    "packUnit": "g",
-   "packPrice": "",
+   "packPrice": 5.99,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "600 g bag · PRICE NEEDED (added for the Canadian classics recipes)"
+   "notes": "600 g bag · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
   },
   {
    "id": "lib-ing-peel",
    "name": "Mixed Candied Citrus Peel",
    "nameTh": "เปลือกส้มเชื่อมรวม",
-   "supplier": "",
+   "supplier": "Bulk Barn / Loblaws (Mixed Candied Peel 225 g)",
    "packSize": 225,
    "packUnit": "g",
-   "packPrice": "",
+   "packPrice": 4.49,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "225 g tub · PRICE NEEDED (added for the Canadian classics recipes)"
+   "notes": "225 g tub · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
   },
   {
    "id": "lib-ing-dates",
    "name": "Pitted Dates",
    "nameTh": "อินทผลัมไม่มีเมล็ด",
-   "supplier": "",
+   "supplier": "No Frills (No Name Pitted Dates 500 g)",
    "packSize": 500,
    "packUnit": "g",
-   "packPrice": "",
+   "packPrice": 3.49,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "500 g pack · PRICE NEEDED (added for the Canadian classics recipes)"
+   "notes": "500 g pack · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
   },
   {
    "id": "lib-ing-puffedwheat",
    "name": "Puffed Wheat Cereal",
    "nameTh": "ซีเรียลข้าวสาลีพอง",
-   "supplier": "",
+   "supplier": "Loblaws / No Frills (PC / Quaker Puffed Wheat ~340–400 g)",
    "packSize": 340,
    "packUnit": "g",
-   "packPrice": "",
+   "packPrice": 5.49,
    "yieldPct": 100,
    "allergens": "gluten",
-   "notes": "340 g bag · PRICE NEEDED (added for the Canadian classics recipes)"
+   "notes": "340 g bag · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
   },
   {
    "id": "lib-ing-butterscotch",
    "name": "Butterscotch Chips",
    "nameTh": "บัตเตอร์สก็อตช์ชิป",
-   "supplier": "",
+   "supplier": "No Frills / Walmart Canada (Hershey's Chipits 270 g)",
    "packSize": 270,
    "packUnit": "g",
-   "packPrice": "",
+   "packPrice": 6.0,
    "yieldPct": 100,
    "allergens": "milk, soy",
-   "notes": "270 g bag · PRICE NEEDED (added for the Canadian classics recipes)"
+   "notes": "270 g bag · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
   },
   {
    "id": "lib-ing-marshmallow",
    "name": "Mini Marshmallows (pastel / coloured)",
    "nameTh": "มาร์ชแมลโลว์จิ๋วสี",
-   "supplier": "",
+   "supplier": "Walmart Canada / No Frills (Great Value / No Name 400 g)",
    "packSize": 400,
    "packUnit": "g",
-   "packPrice": "",
+   "packPrice": 2.77,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "400 g bag · PRICE NEEDED (added for the Canadian classics recipes)"
+   "notes": "400 g bag · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
   },
   {
    "id": "lib-ing-mapleext",
    "name": "Maple Extract",
    "nameTh": "กลิ่นเมเปิล",
-   "supplier": "",
+   "supplier": "Walmart Canada (Club House 43 ml)",
    "packSize": 43,
    "packUnit": "ml",
-   "packPrice": "",
+   "packPrice": 3.97,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "43 ml bottle · PRICE NEEDED (added for the Canadian classics recipes)"
+   "notes": "43 ml bottle · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
   },
   {
    "id": "lib-ing-molasses",
    "name": "Fancy Molasses",
    "nameTh": "กากน้ำตาล (โมลาส)",
-   "supplier": "",
+   "supplier": "Walmart Canada (Crosby's Fancy Molasses 675 g / ~675 ml)",
    "packSize": 675,
    "packUnit": "ml",
-   "packPrice": "",
+   "packPrice": 5.14,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "675 ml bottle · PRICE NEEDED (added for the Canadian classics recipes)"
+   "notes": "675 ml bottle · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
   },
   {
    "id": "lib-ing-cloves",
    "name": "Ground Cloves",
    "nameTh": "ผงกานพลู",
-   "supplier": "",
+   "supplier": "Walmart Canada (Great Value 45 g)",
    "packSize": 45,
    "packUnit": "g",
-   "packPrice": "",
+   "packPrice": 4.47,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "45 g jar · PRICE NEEDED (added for the Canadian classics recipes)"
+   "notes": "45 g jar · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
   },
   {
    "id": "lib-ing-fluff",
    "name": "Marshmallow Fluff / Creme",
    "nameTh": "มาร์ชแมลโลว์ครีม",
-   "supplier": "",
+   "supplier": "Real Canadian Superstore / Loblaws (Marshmallow Fluff 213 g)",
    "packSize": 213,
    "packUnit": "g",
-   "packPrice": "",
+   "packPrice": 4.29,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "213 g jar · PRICE NEEDED (added for the Canadian classics recipes)"
+   "notes": "213 g jar · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
   },
   {
    "id": "lib-ing-biscuits",
    "name": "Round Digestive / Shortbread Biscuits",
    "nameTh": "บิสกิตกลม (ไดเจสทีฟ)",
-   "supplier": "",
+   "supplier": "Walmart Canada (Peek Freans Digestive 300–400 g)",
    "packSize": 400,
    "packUnit": "g",
-   "packPrice": "",
+   "packPrice": 3.48,
    "yieldPct": 100,
    "allergens": "gluten, milk",
-   "notes": "400 g pack (about 28 biscuits) · PRICE NEEDED (added for the Canadian classics recipes)"
+   "notes": "400 g pack (about 28 biscuits) · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
   },
   {
    "id": "lib-ing-coconutoil",
    "name": "Coconut Oil",
    "nameTh": "น้ำมันมะพร้าว",
-   "supplier": "",
+   "supplier": "Walmart Canada (Great Value Organic Coconut Oil 414 ml)",
    "packSize": 414,
    "packUnit": "ml",
-   "packPrice": "",
+   "packPrice": 7.97,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "414 ml jar · PRICE NEEDED (added for the Canadian classics recipes)"
+   "notes": "414 ml jar · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
   },
   {
    "id": "lib-ing-breaddough",
    "name": "Frozen White Bread Dough",
    "nameTh": "แป้งขนมปังขาวแช่แข็ง",
-   "supplier": "",
+   "supplier": "Walmart Canada / Sobeys (Rhodes White Bread Dough 3 loaves)",
    "packSize": 1360,
    "packUnit": "g",
-   "packPrice": "",
+   "packPrice": 6.49,
    "yieldPct": 100,
    "allergens": "gluten",
-   "notes": "3 × 454 g loaves · PRICE NEEDED (added for the Canadian classics recipes)"
+   "notes": "3 × 454 g loaves · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
   },
   {
    "id": "lib-ing-blueberries",
    "name": "Wild Blueberries (frozen)",
    "nameTh": "บลูเบอร์รีป่า (แช่แข็ง)",
-   "supplier": "",
+   "supplier": "Walmart Canada / No Frills (Great Value / PC Wild Blueberries 600 g)",
    "packSize": 600,
    "packUnit": "g",
-   "packPrice": "",
+   "packPrice": 6.97,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "600 g bag · PRICE NEEDED (added for the Canadian classics recipes)"
+   "notes": "600 g bag · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
   },
   {
    "id": "lib-ing-orangeext",
    "name": "Orange Extract",
    "nameTh": "กลิ่นส้ม",
-   "supplier": "",
+   "supplier": "Walmart Canada (Club House Pure Orange Extract 43 ml)",
    "packSize": 43,
    "packUnit": "ml",
-   "packPrice": "",
+   "packPrice": 3.97,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "43 ml bottle · PRICE NEEDED (added for the Canadian classics recipes)"
+   "notes": "43 ml bottle · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
   },
   {
    "id": "lib-ing-orangecolour",
    "name": "Orange Food Colouring (gel)",
    "nameTh": "สีผสมอาหารสีส้ม (เจล)",
-   "supplier": "",
+   "supplier": "Walmart Canada / Michaels Canada (Wilton Icing Colour ~21–28 g)",
    "packSize": 21,
    "packUnit": "g",
-   "packPrice": "",
+   "packPrice": 3.97,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "21 g jar · PRICE NEEDED (added for the Canadian classics recipes)"
+   "notes": "21 g jar · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
   },
   {
    "id": "lib-ing-aniseext",
    "name": "Anise / Black Licorice Extract",
    "nameTh": "กลิ่นโป๊ยกั้ก / ชะเอม",
-   "supplier": "",
+   "supplier": "No Frills / Real Canadian Superstore (Club House Star Anise Extract 43 ml)",
    "packSize": 43,
    "packUnit": "ml",
-   "packPrice": "",
+   "packPrice": 4.29,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "43 ml bottle · PRICE NEEDED (added for the Canadian classics recipes)"
+   "notes": "43 ml bottle · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
   },
   {
    "id": "lib-ing-blackgel",
    "name": "Black Food Colouring (gel)",
    "nameTh": "สีผสมอาหารสีดำ (เจล)",
-   "supplier": "",
+   "supplier": "Walmart Canada / Michaels Canada (Wilton Black Icing Colour ~21–28 g)",
    "packSize": 21,
    "packUnit": "g",
-   "packPrice": "",
+   "packPrice": 3.97,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "21 g jar · PRICE NEEDED (added for the Canadian classics recipes)"
+   "notes": "21 g jar · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
   }
  ],
  "templates": [
