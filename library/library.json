@@ -405,7 +405,8 @@
    "packPrice": 3.47,
    "yieldPct": 100,
    "allergens": "milk, soy",
-   "notes": "150 g bottle · Canada retail price 2026 (CAD, from price sheet) · Spreads & Toppings"
+   "notes": "150 g bottle · Canada retail price 2026 (CAD, from price sheet) · Spreads & Toppings",
+   "image": "library/img/ing/sprinkles.jpg"
   },
   {
    "id": "lib-ing-desic",
