@@ -628,6 +628,330 @@
    "allergens": "",
    "notes": "540 ml bottle · Canada retail price 2026 (CAD, from price sheet) · estimated price · Sugars & Sweeteners",
    "image": "library/img/ing/maple.jpg"
+  },
+  {
+   "id": "lib-ing-graham",
+   "name": "Graham Cracker Crumbs",
+   "nameTh": "เกล็ดขนมปังแกรแฮม",
+   "supplier": "",
+   "packSize": 400,
+   "packUnit": "g",
+   "packPrice": "",
+   "yieldPct": 100,
+   "allergens": "gluten",
+   "notes": "400 g box · PRICE NEEDED (added for the Canadian classics recipes)"
+  },
+  {
+   "id": "lib-ing-custard",
+   "name": "Vanilla Custard Powder (Bird's)",
+   "nameTh": "ผงคัสตาร์ดวานิลลา",
+   "supplier": "",
+   "packSize": 300,
+   "packUnit": "g",
+   "packPrice": "",
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "300 g tin · PRICE NEEDED (added for the Canadian classics recipes)"
+  },
+  {
+   "id": "lib-ing-cornsyrup",
+   "name": "Corn Syrup (Golden / White)",
+   "nameTh": "น้ำเชื่อมข้าวโพด",
+   "supplier": "",
+   "packSize": 1000,
+   "packUnit": "ml",
+   "packPrice": "",
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "1 L bottle · PRICE NEEDED (added for the Canadian classics recipes)"
+  },
+  {
+   "id": "lib-ing-piecrust",
+   "name": "Pie Crust Dough (refrigerated, rolled sheet)",
+   "nameTh": "แป้งพายสำเร็จรูป (แผ่น)",
+   "supplier": "",
+   "packSize": 2,
+   "packUnit": "pcs",
+   "packPrice": "",
+   "yieldPct": 100,
+   "allergens": "gluten",
+   "notes": "box of 2 sheets · PRICE NEEDED (added for the Canadian classics recipes)"
+  },
+  {
+   "id": "lib-ing-saskatoon",
+   "name": "Saskatoon Berries (frozen)",
+   "nameTh": "ซัสคาทูนเบอร์รี (แช่แข็ง)",
+   "supplier": "",
+   "packSize": 600,
+   "packUnit": "g",
+   "packPrice": "",
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "600 g bag · PRICE NEEDED (added for the Canadian classics recipes)"
+  },
+  {
+   "id": "lib-ing-lemon",
+   "name": "Lemon Juice (bottled)",
+   "nameTh": "น้ำมะนาวเลมอน",
+   "supplier": "",
+   "packSize": 300,
+   "packUnit": "ml",
+   "packPrice": "",
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "300 ml bottle · PRICE NEEDED (added for the Canadian classics recipes)"
+  },
+  {
+   "id": "lib-ing-tartar",
+   "name": "Cream of Tartar",
+   "nameTh": "ครีมออฟทาร์ทาร์",
+   "supplier": "",
+   "packSize": 45,
+   "packUnit": "g",
+   "packPrice": "",
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "45 g jar · PRICE NEEDED (added for the Canadian classics recipes)"
+  },
+  {
+   "id": "lib-ing-partridge",
+   "name": "Partridgeberries / Lingonberries (frozen)",
+   "nameTh": "พาร์ทริดจ์เบอร์รี (แช่แข็ง)",
+   "supplier": "",
+   "packSize": 300,
+   "packUnit": "g",
+   "packPrice": "",
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "300 g bag · PRICE NEEDED (added for the Canadian classics recipes)"
+  },
+  {
+   "id": "lib-ing-mixedberries",
+   "name": "Mixed Berries (frozen)",
+   "nameTh": "เบอร์รีรวม (แช่แข็ง)",
+   "supplier": "",
+   "packSize": 600,
+   "packUnit": "g",
+   "packPrice": "",
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "600 g bag · PRICE NEEDED (added for the Canadian classics recipes)"
+  },
+  {
+   "id": "lib-ing-rhubarb",
+   "name": "Rhubarb (fresh or frozen, chopped)",
+   "nameTh": "รูบาร์บ",
+   "supplier": "",
+   "packSize": 600,
+   "packUnit": "g",
+   "packPrice": "",
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "600 g bag · PRICE NEEDED (added for the Canadian classics recipes)"
+  },
+  {
+   "id": "lib-ing-peel",
+   "name": "Mixed Candied Citrus Peel",
+   "nameTh": "เปลือกส้มเชื่อมรวม",
+   "supplier": "",
+   "packSize": 225,
+   "packUnit": "g",
+   "packPrice": "",
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "225 g tub · PRICE NEEDED (added for the Canadian classics recipes)"
+  },
+  {
+   "id": "lib-ing-dates",
+   "name": "Pitted Dates",
+   "nameTh": "อินทผลัมไม่มีเมล็ด",
+   "supplier": "",
+   "packSize": 500,
+   "packUnit": "g",
+   "packPrice": "",
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "500 g pack · PRICE NEEDED (added for the Canadian classics recipes)"
+  },
+  {
+   "id": "lib-ing-puffedwheat",
+   "name": "Puffed Wheat Cereal",
+   "nameTh": "ซีเรียลข้าวสาลีพอง",
+   "supplier": "",
+   "packSize": 340,
+   "packUnit": "g",
+   "packPrice": "",
+   "yieldPct": 100,
+   "allergens": "gluten",
+   "notes": "340 g bag · PRICE NEEDED (added for the Canadian classics recipes)"
+  },
+  {
+   "id": "lib-ing-butterscotch",
+   "name": "Butterscotch Chips",
+   "nameTh": "บัตเตอร์สก็อตช์ชิป",
+   "supplier": "",
+   "packSize": 270,
+   "packUnit": "g",
+   "packPrice": "",
+   "yieldPct": 100,
+   "allergens": "milk, soy",
+   "notes": "270 g bag · PRICE NEEDED (added for the Canadian classics recipes)"
+  },
+  {
+   "id": "lib-ing-marshmallow",
+   "name": "Mini Marshmallows (pastel / coloured)",
+   "nameTh": "มาร์ชแมลโลว์จิ๋วสี",
+   "supplier": "",
+   "packSize": 400,
+   "packUnit": "g",
+   "packPrice": "",
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "400 g bag · PRICE NEEDED (added for the Canadian classics recipes)"
+  },
+  {
+   "id": "lib-ing-mapleext",
+   "name": "Maple Extract",
+   "nameTh": "กลิ่นเมเปิล",
+   "supplier": "",
+   "packSize": 43,
+   "packUnit": "ml",
+   "packPrice": "",
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "43 ml bottle · PRICE NEEDED (added for the Canadian classics recipes)"
+  },
+  {
+   "id": "lib-ing-molasses",
+   "name": "Fancy Molasses",
+   "nameTh": "กากน้ำตาล (โมลาส)",
+   "supplier": "",
+   "packSize": 675,
+   "packUnit": "ml",
+   "packPrice": "",
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "675 ml bottle · PRICE NEEDED (added for the Canadian classics recipes)"
+  },
+  {
+   "id": "lib-ing-cloves",
+   "name": "Ground Cloves",
+   "nameTh": "ผงกานพลู",
+   "supplier": "",
+   "packSize": 45,
+   "packUnit": "g",
+   "packPrice": "",
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "45 g jar · PRICE NEEDED (added for the Canadian classics recipes)"
+  },
+  {
+   "id": "lib-ing-fluff",
+   "name": "Marshmallow Fluff / Creme",
+   "nameTh": "มาร์ชแมลโลว์ครีม",
+   "supplier": "",
+   "packSize": 213,
+   "packUnit": "g",
+   "packPrice": "",
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "213 g jar · PRICE NEEDED (added for the Canadian classics recipes)"
+  },
+  {
+   "id": "lib-ing-biscuits",
+   "name": "Round Digestive / Shortbread Biscuits",
+   "nameTh": "บิสกิตกลม (ไดเจสทีฟ)",
+   "supplier": "",
+   "packSize": 400,
+   "packUnit": "g",
+   "packPrice": "",
+   "yieldPct": 100,
+   "allergens": "gluten, milk",
+   "notes": "400 g pack (about 28 biscuits) · PRICE NEEDED (added for the Canadian classics recipes)"
+  },
+  {
+   "id": "lib-ing-coconutoil",
+   "name": "Coconut Oil",
+   "nameTh": "น้ำมันมะพร้าว",
+   "supplier": "",
+   "packSize": 414,
+   "packUnit": "ml",
+   "packPrice": "",
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "414 ml jar · PRICE NEEDED (added for the Canadian classics recipes)"
+  },
+  {
+   "id": "lib-ing-breaddough",
+   "name": "Frozen White Bread Dough",
+   "nameTh": "แป้งขนมปังขาวแช่แข็ง",
+   "supplier": "",
+   "packSize": 1360,
+   "packUnit": "g",
+   "packPrice": "",
+   "yieldPct": 100,
+   "allergens": "gluten",
+   "notes": "3 × 454 g loaves · PRICE NEEDED (added for the Canadian classics recipes)"
+  },
+  {
+   "id": "lib-ing-blueberries",
+   "name": "Wild Blueberries (frozen)",
+   "nameTh": "บลูเบอร์รีป่า (แช่แข็ง)",
+   "supplier": "",
+   "packSize": 600,
+   "packUnit": "g",
+   "packPrice": "",
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "600 g bag · PRICE NEEDED (added for the Canadian classics recipes)"
+  },
+  {
+   "id": "lib-ing-orangeext",
+   "name": "Orange Extract",
+   "nameTh": "กลิ่นส้ม",
+   "supplier": "",
+   "packSize": 43,
+   "packUnit": "ml",
+   "packPrice": "",
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "43 ml bottle · PRICE NEEDED (added for the Canadian classics recipes)"
+  },
+  {
+   "id": "lib-ing-orangecolour",
+   "name": "Orange Food Colouring (gel)",
+   "nameTh": "สีผสมอาหารสีส้ม (เจล)",
+   "supplier": "",
+   "packSize": 21,
+   "packUnit": "g",
+   "packPrice": "",
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "21 g jar · PRICE NEEDED (added for the Canadian classics recipes)"
+  },
+  {
+   "id": "lib-ing-aniseext",
+   "name": "Anise / Black Licorice Extract",
+   "nameTh": "กลิ่นโป๊ยกั้ก / ชะเอม",
+   "supplier": "",
+   "packSize": 43,
+   "packUnit": "ml",
+   "packPrice": "",
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "43 ml bottle · PRICE NEEDED (added for the Canadian classics recipes)"
+  },
+  {
+   "id": "lib-ing-blackgel",
+   "name": "Black Food Colouring (gel)",
+   "nameTh": "สีผสมอาหารสีดำ (เจล)",
+   "supplier": "",
+   "packSize": 21,
+   "packUnit": "g",
+   "packPrice": "",
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "21 g jar · PRICE NEEDED (added for the Canadian classics recipes)"
   }
  ],
  "templates": [
@@ -1947,6 +2271,1846 @@
    "imageCredit": "Photo: Rebecca Siegel · CC BY 2.0 · Wikimedia Commons",
    "imageSource": "https://commons.wikimedia.org/wiki/File:Caramel_Sauce_-_Caramel_Syrup.jpg",
    "method": "ORIGINAL MEASURES\n100 g (½ cup) sugar, 3 tbsp butter, 80 ml (⅓ cup) evaporated or coconut milk, ½ tsp salt.\n\nMETHOD\n1. Melt sugar over medium heat until amber (swirl, don't stir).\n2. Off the heat, whisk in the butter, then slowly pour in the milk while stirring.\n3. Return to low heat 1 minute until smooth, add salt and cool.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c1",
+   "code": "C1",
+   "name": "Nanaimo Bars (British Columbia) · นาไนโมบาร์",
+   "category": "Canadian classics",
+   "yieldQty": 16,
+   "yieldUnit": "bars",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-stovetop,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 258,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-cocoa",
+     "qty": 27,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-eggs",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "ingredientId": "lib-ing-graham",
+     "qty": 175,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-desic",
+     "qty": 80,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-walnuts",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-cream",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-custard",
+     "qty": 16,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-icing",
+     "qty": 240,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-darkchoc",
+     "qty": 115,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/nanaimo.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\nBottom: ½ cup (115 g) unsalted butter, ¼ cup (50 g) granulated sugar, 5 tbsp cocoa powder, 1 large egg (beaten), 1¾ cups (175 g) graham cracker crumbs, 1 cup (80 g) sweetened shredded coconut, ½ cup (60 g) finely chopped walnuts or pecans. Middle: ½ cup (115 g) unsalted butter (softened), 2 tbsp heavy cream or milk, 2 tbsp vanilla custard powder (e.g. Bird's), 2 cups (240 g) powdered sugar. Top: 4 oz (115 g) semi-sweet chocolate (chopped), 2 tbsp (28 g) unsalted butter. Yield 16–20 bars · prep 30 min · chill 2 h.\n\nMETHOD\n1. Prepare the pan: line an 8×8-inch (20×20 cm) square pan with parchment, leaving an overhang.\n2. Make the base: melt butter, sugar and cocoa over simmering water and whisk until smooth. Slowly whisk in the beaten egg and cook, stirring, until thickened (about 2 minutes). Off the heat stir in graham crumbs, coconut and nuts. Press firmly into the pan and chill 20 minutes.\n3. Middle layer: beat softened butter, cream and custard powder until smooth. Gradually beat in powdered sugar until light and fluffy. Spread over the base and chill 20 minutes.\n4. Topping: melt chocolate and butter together (double boiler or 20-second microwave bursts), stir smooth, cool slightly and pour evenly over the custard layer.\n5. Chill at least 1–2 hours until set. Slice with a warm, sharp knife.\n\nCOSTING NOTES\nSemi-sweet chocolate is costed with Dark Chocolate Chips from the price sheet. Nuts costed as walnuts. Coconut costed as Shredded / Desiccated Coconut.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c2",
+   "code": "C2",
+   "name": "Canadian Butter Tarts (Ontario) · บัตเตอร์ทาร์ต",
+   "category": "Canadian classics",
+   "yieldQty": 12,
+   "yieldUnit": "tarts",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-cakes",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-piecrust",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 57,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-brownsugar",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-cornsyrup",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-eggs",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "ingredientId": "lib-ing-vanilla",
+     "qty": 5,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-salt",
+     "qty": 1.5,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-raisins",
+     "qty": 75,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/buttertart.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\nPastry: 1 sheet (half a standard package) pie crust dough. Filling: ¼ cup (57 g) unsalted butter (melted, slightly cooled), ½ cup (100 g) packed light or dark brown sugar, ½ cup (120 ml) corn syrup (or pure maple syrup), 1 large egg, 1 tsp vanilla extract, ¼ tsp salt, ½ cup (75 g) raisins or chopped pecans (optional). Yield 12 · prep 20 min · bake 18–20 min.\n\nMETHOD\n1. Preheat the oven to 375°F (190°C). Lightly grease a 12-cup muffin tin.\n2. Roll the pie crust to about ⅛ inch, cut twelve 4-inch circles and press into the cups. Chill the tin while making the filling.\n3. Whisk melted butter, brown sugar, corn syrup, egg, vanilla and salt until just combined (do not over-whisk or it gets frothy).\n4. Divide raisins or pecans among the shells, then fill each about ¾ full (do not overfill).\n5. Bake 18–20 minutes until the pastry is golden and the filling is bubbly and just set at the edges (centre still jiggles slightly).\n6. Cool 10 minutes in the pan, then move to a rack to cool completely.\n\nCOSTING NOTES\nCosted with corn syrup and raisins (the optional add-in).",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c3",
+   "code": "C3",
+   "name": "Pouding Chômeur (Quebec) · ปูดิ้งโชเมอร์",
+   "category": "Canadian classics",
+   "yieldQty": 8,
+   "yieldUnit": "servings",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-cakes",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-maple",
+     "qty": 240,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-brownsugar",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-cream",
+     "qty": 240,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 114,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-flour",
+     "qty": 190,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-bp",
+     "qty": 8,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-salt",
+     "qty": 1.5,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-eggs",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "ingredientId": "lib-ing-vanilla",
+     "qty": 5,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-milk",
+     "qty": 180,
+     "unit": "ml"
+    }
+   ],
+   "image": "library/img/pouding.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\nSauce: 1 cup (240 ml) pure maple syrup, 1 cup (200 g) packed brown sugar, 1 cup (240 ml) heavy cream (35%), ¼ cup (57 g) unsalted butter. Batter: 1½ cups (190 g) all-purpose flour, 2 tsp baking powder, ¼ tsp salt, ¼ cup (57 g) unsalted butter (softened), ¾ cup (150 g) granulated sugar, 1 large egg, 1 tsp vanilla extract, ¾ cup (180 ml) whole milk. Yield 6–8 · prep 15 min · bake 35–40 min.\n\nMETHOD\n1. Preheat oven to 350°F (175°C). Butter a 9×9-inch (23×23 cm) or deep 2-quart dish.\n2. Syrup: bring maple syrup, brown sugar, cream and butter to a boil over medium heat, stirring until the sugar dissolves. Set aside.\n3. Batter: whisk flour, baking powder and salt. Beat butter and sugar until creamy, beat in egg and vanilla, then add the dry ingredients alternately with the milk, mixing just until combined.\n4. Spread the batter in the dish. Slowly pour the warm syrup over the back of a spoon onto the batter (it looks very liquid — that is normal).\n5. Bake 35–40 minutes until the cake rises to the top, is golden and a toothpick in the cake layer comes out clean.\n6. Rest 10 minutes and serve warm with plenty of sauce from the bottom; great with vanilla ice cream.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c4",
+   "code": "C4",
+   "name": "BeaverTails (Queues de Castor) · บีเวอร์เทล",
+   "category": "Canadian classics",
+   "yieldQty": 8,
+   "yieldUnit": "pcs",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-stovetop,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-yeast",
+     "qty": 7,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-milk",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-salt",
+     "qty": 6,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-eggs",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "ingredientId": "lib-ing-oil",
+     "qty": 180,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-flour",
+     "qty": 313,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-cinnamon",
+     "qty": 5,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/beavertail.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\n2¼ tsp active dry yeast, ½ cup warm water, ⅓ cup warm milk, ¼ cup sugar, 1 tsp salt, 1 egg, ⅓ cup oil, 2½ cups whole-wheat or all-purpose flour, frying oil, cinnamon sugar (topping).\n\nMETHOD\n1. Dissolve yeast in warm water with a pinch of sugar.\n2. Mix in milk, remaining sugar, salt, egg, oil and flour to form a soft dough.\n3. Knead 5 min; let rise 1 hr.\n4. Divide into 8 pieces, stretch into flat ovals (beaver-tail shape), deep-fry at 375°F (190°C) for 1–2 min per side until golden, then dust with cinnamon sugar.\n\nCOSTING NOTES\nCosted with instant dry yeast and all-purpose flour. Cinnamon sugar topping costed as ½ cup sugar + 2 tsp cinnamon. Frying oil is costed at 100 ml absorbed/used.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c5",
+   "code": "C5",
+   "name": "Saskatoon Berry Pie · พายซัสคาทูนเบอร์รี",
+   "category": "Canadian classics",
+   "yieldQty": 8,
+   "yieldUnit": "slices",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-cakes",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-piecrust",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "ingredientId": "lib-ing-saskatoon",
+     "qty": 580,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-flour",
+     "qty": 24,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-lemon",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 14,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/saskatoon.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\nDouble pie crust, 4 cups fresh/frozen Saskatoon berries, ¾ cup sugar, 3 tbsp all-purpose flour, 1 tbsp lemon juice, ½ tsp almond extract (optional), 1 tbsp butter.\n\nMETHOD\n1. Line a 9-inch pie pan with the bottom crust.\n2. Toss berries with sugar, flour, lemon juice and almond extract; pour into the crust and dot with butter.\n3. Top with the second crust, seal edges, cut vents and bake at 400°F (200°C) for 15 min, then reduce to 350°F (175°C) for 35–40 min until bubbly.\n\nCOSTING NOTES\nOptional almond extract not costed.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c6",
+   "code": "C6",
+   "name": "Flapper Pie · แฟลปเปอร์พาย",
+   "category": "Canadian classics",
+   "yieldQty": 8,
+   "yieldUnit": "slices",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-cakes",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-graham",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 104,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 217,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-milk",
+     "qty": 480,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-cornstarch",
+     "qty": 24,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-eggs",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "ingredientId": "lib-ing-vanilla",
+     "qty": 5,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-tartar",
+     "qty": 0.8,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/flapper.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\nCrust: 1½ cups graham cracker crumbs, ⅓ cup melted butter, ¼ cup sugar. Custard: 2 cups milk, ½ cup sugar, 3 tbsp cornstarch, 3 egg yolks, 2 tbsp butter, 1 tsp vanilla. Meringue: 3 egg whites, ¼ tsp cream of tartar, ⅓ cup sugar.\n\nMETHOD\n1. Press crust into a 9-inch pie plate; bake at 350°F (175°C) for 8 min.\n2. Cook milk, sugar, cornstarch and yolks until thick; stir in butter and vanilla, then pour into the crust.\n3. Whip egg whites and cream of tartar to soft peaks, add sugar to stiff peaks, spread over the custard and bake 10–12 min until golden.\n\nCOSTING NOTES\n3 yolks + 3 whites are costed as 3 eggs.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c7",
+   "code": "C7",
+   "name": "Sucre à la Crème · ซูเครอาลาแครม (ฟัดจ์ครีม)",
+   "category": "Canadian classics",
+   "yieldQty": 25,
+   "yieldUnit": "squares",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-stovetop,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-cream",
+     "qty": 240,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-brownsugar",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 114,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-vanilla",
+     "qty": 5,
+     "unit": "ml"
+    }
+   ],
+   "image": "library/img/sucre.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\n1 cup heavy cream (35%), 1 cup packed brown sugar, 1 cup white sugar (or maple syrup), ½ cup butter, 1 tsp vanilla.\n\nMETHOD\n1. Combine cream, sugars and butter in a heavy saucepan.\n2. Boil over medium heat, stirring occasionally, until it reaches 238°F (114°C / soft-ball stage).\n3. Remove from heat, cool 5 min, add vanilla and beat with a hand mixer until thick and slightly matte.\n4. Press into an 8×8-inch greased pan and cut when set.\n\nCOSTING NOTES\nCosted with white sugar. Yield assumed 25 squares from an 8×8-inch pan.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c8",
+   "code": "C8",
+   "name": "Tarte au Sucre (Sugar Pie) · ทาร์ตโอซูเคร",
+   "category": "Canadian classics",
+   "yieldQty": 8,
+   "yieldUnit": "slices",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-cakes",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-piecrust",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "ingredientId": "lib-ing-brownsugar",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-cream",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 28,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-eggs",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "ingredientId": "lib-ing-flour",
+     "qty": 16,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-vanilla",
+     "qty": 5,
+     "unit": "ml"
+    }
+   ],
+   "image": "library/img/tartesucre.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\n1 unbaked 9-inch pie crust, 1½ cups packed brown sugar, ½ cup heavy cream, 2 tbsp melted butter, 1 egg, 2 tbsp flour, 1 tsp vanilla.\n\nMETHOD\n1. Whisk all filling ingredients together until smooth.\n2. Pour into the chilled pie crust and bake at 350°F (175°C) for 40–45 min until set around the edges with a slight jiggle in the centre.\n3. Cool completely before slicing.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c9",
+   "code": "C9",
+   "name": "Pets de Sœur · เปเดอเซอร์ (พินวีลน้ำตาล)",
+   "category": "Canadian classics",
+   "yieldQty": 24,
+   "yieldUnit": "pinwheels",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-cakes",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-piecrust",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 57,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-brownsugar",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-cinnamon",
+     "qty": 1.3,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/pets.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\n½ batch pie crust dough, ¼ cup softened butter, ½ cup packed brown sugar, ½ tsp cinnamon (optional).\n\nMETHOD\n1. Roll pie dough into a rectangle about ⅛ inch thick.\n2. Spread evenly with butter, sprinkle brown sugar and cinnamon, then roll up tightly like a jelly roll.\n3. Slice into ½-inch pinwheels, place cut-side up on a parchment-lined sheet and bake at 375°F (190°C) for 15–18 min until golden.\n\nCOSTING NOTES\n½ batch of dough costed as 1 pie crust sheet. Yield assumed about 24 pinwheels.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c10",
+   "code": "C10",
+   "name": "Figgy Duff (Newfoundland) · ฟิกกีดัฟ",
+   "category": "Canadian classics",
+   "yieldQty": 8,
+   "yieldUnit": "servings",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-stovetop,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-flour",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-bp",
+     "qty": 8,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-salt",
+     "qty": 3,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-cinnamon",
+     "qty": 1.3,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-nutmeg",
+     "qty": 0.6,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 114,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-raisins",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-milk",
+     "qty": 120,
+     "unit": "ml"
+    }
+   ],
+   "image": "library/img/figgy.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\n2 cups flour, 2 tsp baking powder, ½ tsp salt, ½ tsp cinnamon, ¼ tsp nutmeg, ½ cup butter (cut in), ½ cup sugar, 1 cup raisins, ½ cup milk, ½ cup water.\n\nMETHOD\n1. Mix dry ingredients and spices, cut in butter, stir in raisins, then add milk and water to make a thick batter.\n2. Spoon into a greased pudding bag (or a heatproof bowl covered with foil) and steam/simmer gently for 1½–2 hrs.\n3. Serve warm with sweet rum or butterscotch sauce.\n\nCOSTING NOTES\nServing sauce not costed.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c11",
+   "code": "C11",
+   "name": "Partridgeberry Tart · ทาร์ตพาร์ทริดจ์เบอร์รี",
+   "category": "Canadian classics",
+   "yieldQty": 8,
+   "yieldUnit": "slices",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-cakes",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-piecrust",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "ingredientId": "lib-ing-partridge",
+     "qty": 330,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-flour",
+     "qty": 24,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 14,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/partridge.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\n1 unbaked 9-inch pie crust (plus strips for lattice), 3 cups partridgeberries (or lingonberries/cranberries), 1 cup sugar, 3 tbsp flour, ¼ cup water, 1 tbsp butter.\n\nMETHOD\n1. Simmer berries, sugar and water for 5 min until slightly softened.\n2. Stir in flour until thickened; cool slightly.\n3. Pour into the crust, dot with butter, top with lattice strips and bake at 375°F (190°C) for 35–40 min.\n\nCOSTING NOTES\nCrust plus lattice strips costed as 2 pie crust sheets.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c12",
+   "code": "C12",
+   "name": "Bumbleberry Pie · พายบัมเบิลเบอร์รี",
+   "category": "Canadian classics",
+   "yieldQty": 8,
+   "yieldUnit": "slices",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-cakes",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-piecrust",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "ingredientId": "lib-ing-mixedberries",
+     "qty": 560,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-rhubarb",
+     "qty": 122,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-cornstarch",
+     "qty": 32,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-lemon",
+     "qty": 15,
+     "unit": "ml"
+    }
+   ],
+   "image": "library/img/bumbleberry.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\nDouble pie crust, 4 cups mixed berries (strawberry, blueberry, raspberry, blackberry), 1 cup chopped rhubarb or apple, ¾ cup sugar, ¼ cup cornstarch, 1 tbsp lemon juice.\n\nMETHOD\n1. Toss fruit, sugar, cornstarch and lemon juice together.\n2. Pour into the bottom crust, cover with the top crust, seal and vent.\n3. Bake at 400°F (200°C) for 15 min, then 375°F (190°C) for 35–40 min until the juices thicken.\n\nCOSTING NOTES\nCosted with rhubarb.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c13",
+   "code": "C13",
+   "name": "Chelsea Buns · เชลซีบัน",
+   "category": "Canadian classics",
+   "yieldQty": 12,
+   "yieldUnit": "buns",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-cakes",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-flour",
+     "qty": 440,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-yeast",
+     "qty": 7,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-salt",
+     "qty": 6,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-milk",
+     "qty": 255,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 114,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-eggs",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "ingredientId": "lib-ing-brownsugar",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-cinnamon",
+     "qty": 2.6,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-raisins",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-peel",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-icing",
+     "qty": 60,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/chelsea.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\nDough: 3½ cups flour, 2¼ tsp yeast, ¼ cup sugar, 1 tsp salt, 1 cup warm milk, ¼ cup melted butter, 1 egg. Filling: ¼ cup softened butter, ½ cup brown sugar, 1 tsp cinnamon, 1 cup currants/raisins, ¼ cup mixed citrus peel. Glaze: ½ cup powdered sugar + 1 tbsp milk.\n\nMETHOD\n1. Knead the dough and let rise 1 hr.\n2. Roll into a rectangle, spread with butter, brown sugar, cinnamon, currants and peel.\n3. Roll up, cut into 12 buns, arrange closely in a greased 9×13-inch pan, rise 30 min, bake at 375°F (190°C) for 20–25 min and brush with glaze while warm.\n\nCOSTING NOTES\nCurrants costed as raisins.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c14",
+   "code": "C14",
+   "name": "Date Squares (Matrimonial Cake) · เดตสแควร์",
+   "category": "Canadian classics",
+   "yieldQty": 16,
+   "yieldUnit": "squares",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-cakes",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-dates",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-brownsugar",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-lemon",
+     "qty": 5,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-oats",
+     "qty": 135,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-flour",
+     "qty": 190,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-soda",
+     "qty": 2.5,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 170,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/datesq.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\nFilling: 2 cups chopped dates, 1 cup water, ¼ cup brown sugar, 1 tsp lemon juice. Crumble: 1½ cups rolled oats, 1½ cups flour, 1 cup brown sugar, ½ tsp baking soda, ¾ cup melted butter.\n\nMETHOD\n1. Simmer dates, water and ¼ cup brown sugar for 10 min until thick; add lemon juice and cool.\n2. Mix the crumble ingredients; press half into a lined 9×9-inch pan, spread the date filling, top with the remaining crumble and bake at 350°F (175°C) for 30–35 min.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c15",
+   "code": "C15",
+   "name": "Puffed Wheat Squares · พัฟฟ์วีตสแควร์",
+   "category": "Canadian classics",
+   "yieldQty": 24,
+   "yieldUnit": "squares",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-stovetop,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-puffedwheat",
+     "qty": 115,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 114,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-cornsyrup",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-brownsugar",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-cocoa",
+     "qty": 28,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-vanilla",
+     "qty": 5,
+     "unit": "ml"
+    }
+   ],
+   "image": "library/img/puffedwheat.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\n8 cups puffed wheat cereal, ½ cup butter, ½ cup corn syrup, 1 cup packed brown sugar, ⅓ cup cocoa powder, 1 tsp vanilla.\n\nMETHOD\n1. Melt butter, corn syrup, brown sugar and cocoa in a pot; boil for 1 min.\n2. Remove from heat, stir in vanilla and immediately toss with puffed wheat until evenly coated.\n3. Press firmly into a greased 9×13-inch pan and chill before slicing.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c16",
+   "code": "C16",
+   "name": "Confetti Squares · คอนเฟตตีสแควร์",
+   "category": "Canadian classics",
+   "yieldQty": 16,
+   "yieldUnit": "squares",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-stovetop,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 114,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-butterscotch",
+     "qty": 170,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-pb",
+     "qty": 130,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-marshmallow",
+     "qty": 200,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/confetti.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\n½ cup butter, 1 cup butterscotch chips, ½ cup smooth peanut butter, 4 cups pastel mini marshmallows.\n\nMETHOD\n1. Melt butter, butterscotch chips and peanut butter together over low heat until smooth.\n2. Let cool slightly (so the marshmallows don't melt), fold in the marshmallows, press into a lined 8×8-inch pan and refrigerate until firm.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c17",
+   "code": "C17",
+   "name": "Raspberry Squares · ราสเบอร์รีสแควร์",
+   "category": "Canadian classics",
+   "yieldQty": 16,
+   "yieldUnit": "squares",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-cakes",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-flour",
+     "qty": 190,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-oats",
+     "qty": 90,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-brownsugar",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-soda",
+     "qty": 2.5,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 170,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-jam",
+     "qty": 320,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/raspsq.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\n1½ cups flour, 1 cup rolled oats, ¾ cup brown sugar, ½ tsp baking soda, ¾ cup softened butter, 1 cup raspberry jam.\n\nMETHOD\n1. Mix flour, oats, brown sugar, soda and butter into a crumbly mixture.\n2. Press two-thirds into a lined 8×8-inch pan.\n3. Spread raspberry jam on top, sprinkle the remaining crumble over and bake at 350°F (175°C) for 25–30 min.\n\nCOSTING NOTES\nRaspberry jam costed with the Fruit Jam price from the sheet (strawberry).",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c18",
+   "code": "C18",
+   "name": "Maple Leaf Cream Cookies · คุกกี้ใบเมเปิลไส้ครีม",
+   "category": "Canadian classics",
+   "yieldQty": 24,
+   "yieldUnit": "sandwich cookies",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-cakes",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 341,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-eggs",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "ingredientId": "lib-ing-mapleext",
+     "qty": 5,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-flour",
+     "qty": 344,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-bp",
+     "qty": 2,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-icing",
+     "qty": 240,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-maple",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-milk",
+     "qty": 15,
+     "unit": "ml"
+    }
+   ],
+   "image": "library/img/mapleleaf.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\nCookies: 1 cup butter, ¾ cup sugar, 1 egg, 1 tsp maple extract, 2¾ cups flour, ½ tsp baking powder. Filling: ½ cup butter, 2 cups powdered sugar, 2 tbsp maple syrup, 1 tbsp milk.\n\nMETHOD\n1. Cream butter and sugar, beat in egg and extract, then mix in the dry ingredients.\n2. Roll out, cut with a maple leaf cutter and bake at 350°F (175°C) for 8–10 min.\n3. Beat the filling ingredients until fluffy and sandwich between cooled cookies.\n\nCOSTING NOTES\nYield assumed about 24 sandwich cookies.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c19",
+   "code": "C19",
+   "name": "Jam Jams · แจมแจม",
+   "category": "Canadian classics",
+   "yieldQty": 18,
+   "yieldUnit": "sandwich cookies",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-cakes",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 114,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-brownsugar",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-molasses",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-eggs",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "ingredientId": "lib-ing-flour",
+     "qty": 313,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-soda",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-cinnamon",
+     "qty": 2.6,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-ginger",
+     "qty": 0.9,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-cloves",
+     "qty": 0.5,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-jam",
+     "qty": 160,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/jamjam.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\n½ cup butter, ½ cup brown sugar, ½ cup molasses, 1 egg, 2½ cups flour, 1 tsp baking soda, 1 tsp cinnamon, ½ tsp ginger, ¼ tsp cloves, raspberry or strawberry jam.\n\nMETHOD\n1. Cream butter and sugar; beat in molasses and egg.\n2. Add the dry ingredients and spices.\n3. Chill the dough 30 min, roll to ¼ inch thick, cut into rounds and bake at 350°F (175°C) for 8–10 min.\n4. Sandwich cooled cookies with jam.\n\nCOSTING NOTES\nJam costed at ½ cup (160 g). Yield assumed about 18 sandwich cookies.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c20",
+   "code": "C20",
+   "name": "Whippet Cookies · วิปเพ็ตคุกกี้",
+   "category": "Canadian classics",
+   "yieldQty": 24,
+   "yieldUnit": "pcs",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-stovetop,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-biscuits",
+     "qty": 360,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-fluff",
+     "qty": 90,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-darkchoc",
+     "qty": 340,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-coconutoil",
+     "qty": 15,
+     "unit": "ml"
+    }
+   ],
+   "image": "library/img/whippet.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\n24 round shortbread/digestive biscuits, 1 cup marshmallow fluff (or melted marshmallows), 2 cups dark/milk chocolate chips, 1 tbsp coconut oil.\n\nMETHOD\n1. Pipe a dome of marshmallow fluff onto each biscuit and freeze 30 min.\n2. Melt the chocolate and coconut oil together, dip each chilled biscuit dome-side down to coat completely, and let set in the fridge.\n\nCOSTING NOTES\n24 biscuits costed as 360 g. Chocolate costed with Dark Chocolate Chips.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c21",
+   "code": "C21",
+   "name": "Snowballs (Newfoundland) · สโนว์บอล",
+   "category": "Canadian classics",
+   "yieldQty": 30,
+   "yieldUnit": "balls",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-stovetop,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-milk",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 114,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-cocoa",
+     "qty": 28,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-oats",
+     "qty": 240,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-vanilla",
+     "qty": 5,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-desic",
+     "qty": 80,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/snowball.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\n2 cups sugar, ½ cup milk, ½ cup butter, ⅓ cup cocoa powder, 3 cups quick oats, 1 tsp vanilla, 1 cup shredded coconut.\n\nMETHOD\n1. Boil sugar, milk, butter and cocoa for 1 min.\n2. Remove from heat, stir in vanilla and oats.\n3. Drop spoonfuls onto parchment, roll into balls once cool enough to handle, and coat in shredded coconut.\n\nCOSTING NOTES\nYield assumed about 30 balls.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c22",
+   "code": "C22",
+   "name": "Timbits (Doughnut Holes) · ทิมบิตส์ (โดนัทลูกกลม)",
+   "category": "Canadian classics",
+   "yieldQty": 30,
+   "yieldUnit": "pcs",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-stovetop,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-flour",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-bp",
+     "qty": 8,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-salt",
+     "qty": 3,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 28,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-milk",
+     "qty": 225,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-eggs",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "ingredientId": "lib-ing-oil",
+     "qty": 100,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-icing",
+     "qty": 180,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-vanilla",
+     "qty": 2.5,
+     "unit": "ml"
+    }
+   ],
+   "image": "library/img/timbits.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\n2 cups flour, 2 tsp baking powder, ½ tsp salt, ¼ cup sugar, 2 tbsp melted butter, ¾ cup milk, 1 egg, oil for frying. Glaze: 1½ cups powdered sugar + 3 tbsp milk + ½ tsp vanilla.\n\nMETHOD\n1. Mix the dry ingredients; whisk in butter, milk and egg to make a soft dough.\n2. Roll into 1-inch balls and fry at 360°F (180°C) for 2–3 min until golden.\n3. Dip the warm balls into the glaze and let set on a rack.\n\nCOSTING NOTES\nYield assumed about 30 pieces. Frying oil is costed at 100 ml absorbed/used.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c23",
+   "code": "C23",
+   "name": "Toutons with Molasses (Newfoundland) · ทูตองราดโมลาส",
+   "category": "Canadian classics",
+   "yieldQty": 8,
+   "yieldUnit": "pcs",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-stovetop,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-breaddough",
+     "qty": 454,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 42,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-molasses",
+     "qty": 60,
+     "unit": "ml"
+    }
+   ],
+   "image": "library/img/toutons.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\n1 lb store-bought or homemade white bread dough, 2–3 tbsp butter or vegetable oil, molasses or maple syrup (for serving).\n\nMETHOD\n1. Divide the dough into 8 pieces and flatten into 3-inch discs.\n2. Pan-fry in a skillet over medium heat with butter/oil for 3–4 min per side until puffed and golden brown.\n3. Serve warm drizzled with molasses.\n\nCOSTING NOTES\nCosted with 3 tbsp butter and ¼ cup molasses for serving.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c24",
+   "code": "C24",
+   "name": "Tire d'Érable (Maple Taffy) · ลูกอมเมเปิลบนหิมะ",
+   "category": "Canadian classics",
+   "yieldQty": 20,
+   "yieldUnit": "sticks",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-stovetop,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-maple",
+     "qty": 480,
+     "unit": "ml"
+    }
+   ],
+   "image": "library/img/taffy.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\n2 cups pure maple syrup, clean packed snow (or finely crushed ice).\n\nMETHOD\n1. Boil the maple syrup in a heavy pot without stirring until it reaches 235°F (113°C).\n2. Pour the hot syrup in ribbons directly over packed snow, wait 10–15 seconds, then roll up onto wooden popsicle sticks.\n\nCOSTING NOTES\nSnow/ice and sticks not costed. Yield assumed about 20 sticks.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c25",
+   "code": "C25",
+   "name": "Bannock (Sweet) · แบนน็อก",
+   "category": "Canadian classics",
+   "yieldQty": 8,
+   "yieldUnit": "wedges",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-cakes",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-flour",
+     "qty": 375,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-bp",
+     "qty": 24,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-salt",
+     "qty": 6,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 25,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 57,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/bannock.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\n3 cups flour, 2 tbsp baking powder, 1 tsp salt, 2 tbsp sugar, ¼ cup melted butter or lard, 1¼ cups warm water. Toppings: cinnamon sugar, honey, or berry jam.\n\nMETHOD\n1. Mix the dry ingredients, stir in butter and water until a soft dough forms (do not over-knead).\n2. Flatten to ½ inch thick, cut into wedges and bake at 400°F (200°C) for 15–20 min (or pan-fry until golden).\n3. Serve with toppings.\n\nCOSTING NOTES\nCosted with butter. Toppings not costed.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c26",
+   "code": "C26",
+   "name": "Rhubarb Crisp · รูบาร์บคริสป์",
+   "category": "Canadian classics",
+   "yieldQty": 8,
+   "yieldUnit": "servings",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-cakes",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-rhubarb",
+     "qty": 610,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-flour",
+     "qty": 118,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-vanilla",
+     "qty": 5,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-oats",
+     "qty": 90,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-brownsugar",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-cinnamon",
+     "qty": 1.3,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 114,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/rhubarbcrisp.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\nFilling: 5 cups chopped rhubarb, 1 cup sugar, 3 tbsp flour, 1 tsp vanilla. Topping: 1 cup rolled oats, ¾ cup flour, ¾ cup brown sugar, ½ tsp cinnamon, ½ cup cold butter.\n\nMETHOD\n1. Toss the filling and spread in a greased 8×8-inch dish.\n2. Cut the butter into the topping ingredients until crumbly; scatter over the rhubarb.\n3. Bake at 350°F (175°C) for 40–45 min until golden and bubbling.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c27",
+   "code": "C27",
+   "name": "Blueberry Grunt (Nova Scotia) · บลูเบอร์รีกรันต์",
+   "category": "Canadian classics",
+   "yieldQty": 6,
+   "yieldUnit": "servings",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-stovetop,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-blueberries",
+     "qty": 600,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 125,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-lemon",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-flour",
+     "qty": 190,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-bp",
+     "qty": 8,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-salt",
+     "qty": 1.5,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 42,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-milk",
+     "qty": 180,
+     "unit": "ml"
+    }
+   ],
+   "image": "library/img/grunt.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\nBerries: 4 cups wild blueberries, ½ cup sugar, ½ cup water, 1 tbsp lemon juice. Dumplings: 1½ cups flour, 2 tsp baking powder, 2 tbsp sugar, ¼ tsp salt, 3 tbsp butter, ¾ cup milk.\n\nMETHOD\n1. Simmer berries, sugar, water and lemon juice in a skillet for 5 min.\n2. Mix the dumpling dry ingredients, cut in butter, stir in milk and drop spoonfuls over the simmering berries.\n3. Cover tightly and cook over low heat for 15 min without peeking.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c28",
+   "code": "C28",
+   "name": "Grands-Pères dans le Sirop · ดัมปลิงในน้ำเชื่อมเมเปิล",
+   "category": "Canadian classics",
+   "yieldQty": 10,
+   "yieldUnit": "dumplings",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-stovetop,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-maple",
+     "qty": 480,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-flour",
+     "qty": 190,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-bp",
+     "qty": 8,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-salt",
+     "qty": 1.5,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 28,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-milk",
+     "qty": 180,
+     "unit": "ml"
+    }
+   ],
+   "image": "library/img/grandperes.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\nSyrup: 2 cups pure maple syrup, 1 cup water. Dumplings: 1½ cups flour, 2 tsp baking powder, ¼ tsp salt, 2 tbsp butter, ¾ cup milk.\n\nMETHOD\n1. Bring maple syrup and water to a gentle boil in a wide pot.\n2. Mix the dumpling batter just until combined, drop 8–10 spoonfuls into the boiling syrup, cover tightly and simmer 15 min until cooked through.\n3. Serve with the syrup.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c29",
+   "code": "C29",
+   "name": "Mille-Feuille (Montreal style) · มิลเฟย",
+   "category": "Canadian classics",
+   "yieldQty": 6,
+   "yieldUnit": "pcs",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-cakes",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-puff",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-milk",
+     "qty": 510,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-eggs",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "ingredientId": "lib-ing-cornstarch",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 28,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-vanilla",
+     "qty": 5,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-icing",
+     "qty": 120,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-darkchoc",
+     "qty": 28,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/millefeuille.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\n1 sheet puff pastry (baked between two trays at 400°F/200°C for 20 min until crisp and flat), 2 cups chilled vanilla pastry cream, 1 cup powdered sugar + 2 tbsp milk (white icing), 2 tbsp melted dark chocolate.\n\nMETHOD\n1. Cut the baked puff pastry into 3 equal rectangles.\n2. Stack the layers alternating with pastry cream.\n3. Spread white icing over the top layer, pipe thin lines of melted chocolate across, and drag a toothpick through the lines to create the classic feathered pattern.\n\nCOSTING NOTES\n1 puff pastry sheet costed as 200 g. The 2 cups pastry cream are costed from a basic recipe: 2 cups milk, ½ cup sugar, 4 egg yolks (costed as 4 eggs), ¼ cup cornstarch, 2 tbsp butter, 1 tsp vanilla. Chocolate costed with Dark Chocolate Chips. Yield assumed 6 pieces.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c30",
+   "code": "C30",
+   "name": "Raisin Pie (Funeral Pie) · พายลูกเกด",
+   "category": "Canadian classics",
+   "yieldQty": 8,
+   "yieldUnit": "slices",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-cakes",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-piecrust",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "ingredientId": "lib-ing-raisins",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-brownsugar",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-cornstarch",
+     "qty": 16,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-cinnamon",
+     "qty": 1.3,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-nutmeg",
+     "qty": 0.6,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-lemon",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 14,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/raisinpie.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\nDouble pie crust, 2 cups raisins, 2 cups water, ½ cup brown sugar, 2 tbsp cornstarch, ½ tsp cinnamon, ¼ tsp nutmeg, 1 tbsp lemon juice, 1 tbsp butter.\n\nMETHOD\n1. Simmer raisins and water for 10 min.\n2. Stir in brown sugar, cornstarch and spices until thick; add lemon juice and butter, then cool.\n3. Pour into the bottom crust, add the top crust, seal and vent, and bake at 400°F (200°C) for 30–35 min.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c31",
+   "code": "C31",
+   "name": "Persians (Thunder Bay) · เพอร์เชียนส์",
+   "category": "Canadian classics",
+   "yieldQty": 12,
+   "yieldUnit": "buns",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-stovetop,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-flour",
+     "qty": 440,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-yeast",
+     "qty": 7,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-salt",
+     "qty": 6,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-milk",
+     "qty": 285,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 85,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-eggs",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "ingredientId": "lib-ing-cinnamon",
+     "qty": 2.6,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-icing",
+     "qty": 240,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-jam",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-oil",
+     "qty": 100,
+     "unit": "ml"
+    }
+   ],
+   "image": "library/img/persians.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\nDough: 3½ cups flour, 2¼ tsp yeast, ¼ cup sugar, 1 tsp salt, 1 cup warm milk, ¼ cup butter, 1 egg, 1 tsp cinnamon. Pink icing: 2 cups powdered sugar, 2 tbsp butter, 3 tbsp milk, 2 tbsp strawberry or raspberry puree (or jam).\n\nMETHOD\n1. Prepare the sweet dough, rise 1 hr, roll out, sprinkle with cinnamon sugar, roll up, slice into 12 buns, rise 30 min and deep-fry at 360°F (180°C) for 2 min per side.\n2. Spread the cooled buns thickly with pink berry icing.\n\nCOSTING NOTES\nCinnamon sugar for rolling costed as ¼ cup extra sugar. Berry puree costed as jam. Frying oil is costed at 100 ml absorbed/used.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c32",
+   "code": "C32",
+   "name": "Maple Walnut Ice Cream · ไอศกรีมเมเปิลวอลนัท",
+   "category": "Canadian classics",
+   "yieldQty": 8,
+   "yieldUnit": "servings (½ cup)",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-stovetop,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-cream",
+     "qty": 480,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-milk",
+     "qty": 240,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-maple",
+     "qty": 180,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-eggs",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "ingredientId": "lib-ing-vanilla",
+     "qty": 5,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-walnuts",
+     "qty": 90,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/maplewalnut.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\n2 cups heavy cream, 1 cup whole milk, ¾ cup pure maple syrup, 4 egg yolks, 1 tsp vanilla, ¾ cup toasted chopped walnuts.\n\nMETHOD\n1. Warm cream, milk and maple syrup.\n2. Whisk the yolks and temper with the hot milk mixture; cook to 170°F (77°C) until slightly thickened.\n3. Chill completely, stir in vanilla, churn in an ice cream maker, and fold in the walnuts during the last 2 minutes.\n\nCOSTING NOTES\n4 egg yolks costed as 4 eggs. Yield assumed 8 × ½-cup servings.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-c33",
+   "code": "C33",
+   "name": "Tiger Tail Ice Cream · ไอศกรีมไทเกอร์เทล",
+   "category": "Canadian classics",
+   "yieldQty": 8,
+   "yieldUnit": "servings (½ cup)",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-stovetop,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-cream",
+     "qty": 480,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-milk",
+     "qty": 240,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-orangeext",
+     "qty": 10,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-orangecolour",
+     "qty": 1,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-condensed",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-aniseext",
+     "qty": 2.5,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-blackgel",
+     "qty": 1,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/tigertail.jpg",
+   "imageCredit": "",
+   "imageSource": "",
+   "method": "ORIGINAL MEASURES\nOrange ice cream: 2 cups heavy cream, 1 cup whole milk, ¾ cup sugar, 2 tsp orange extract, orange food colouring. Black licorice swirl: ½ cup sweetened condensed milk + ½ tsp black licorice/anise extract + black gel colouring (or melted black licorice candy).\n\nMETHOD\n1. Whisk cream, milk, sugar, orange extract and colouring; chill and churn in an ice cream maker.\n2. As you transfer the churned ice cream into a loaf pan, layer and gently swirl in the black licorice mixture.\n3. Freeze 4+ hours before scooping.\n\nCOSTING NOTES\nFood colouring costed at about 1 g each. Yield assumed 8 × ½-cup servings.",
    "shelfLife": ""
   }
  ],
