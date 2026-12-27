@@ -74,3 +74,13 @@ library/library.json    คลังสูตร 27 รายการ + วั�
 library/img/            รูปประกอบสูตร
 supabase/schema.sql     ตาราง, สิทธิ์ (RLS), ที่เก็บรูป
 ```
+
+## จัดการพนักงานในแอป (เฉพาะ admin)
+
+หน้า **Data & Settings** มีส่วน "บัญชีพนักงาน" ให้ admin เชิญพนักงานด้วยอีเมล ตั้งหรือเลิกเป็น admin และลบพนักงานได้ โดยไม่ต้องเข้า Supabase
+
+ต้องตั้งค่าครั้งเดียว (ทำแล้วในโปรเจกต์ pastry-app):
+1. รัน `supabase/staff.sql` ใน SQL Editor (สร้างตาราง `staff_admins` และตั้ง admin คนแรก)
+2. สร้าง Edge Function ชื่อ `staff` จากไฟล์ `supabase/functions/staff/index.ts` (Edge Functions → Deploy a new function → Via Editor)
+
+คีย์ service role อยู่ใน Edge Function บน Supabase เท่านั้น ไม่ได้อยู่ในหน้าเว็บ
