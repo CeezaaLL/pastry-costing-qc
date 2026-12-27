@@ -827,11 +827,11 @@
    "nameTh": "กากน้ำตาล (โมลาส)",
    "supplier": "Walmart Canada (Crosby's Fancy Molasses 675 g / ~675 ml)",
    "packSize": 675,
-   "packUnit": "ml",
+   "packUnit": "g",
    "packPrice": 5.14,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "675 ml bottle · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
+   "notes": "675 g bottle (label in grams; 1 cup ≈ 335 g) · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
   },
   {
    "id": "lib-ing-cloves",
@@ -3318,8 +3318,8 @@
     },
     {
      "ingredientId": "lib-ing-molasses",
-     "qty": 120,
-     "unit": "ml"
+     "qty": 168,
+     "unit": "g"
     },
     {
      "ingredientId": "lib-ing-eggs",
@@ -3360,7 +3360,7 @@
    "image": "library/img/jamjam.jpg",
    "imageCredit": "",
    "imageSource": "",
-   "method": "ORIGINAL MEASURES\n½ cup butter, ½ cup brown sugar, ½ cup molasses, 1 egg, 2½ cups flour, 1 tsp baking soda, 1 tsp cinnamon, ½ tsp ginger, ¼ tsp cloves, raspberry or strawberry jam.\n\nMETHOD\n1. Cream butter and sugar; beat in molasses and egg.\n2. Add the dry ingredients and spices.\n3. Chill the dough 30 min, roll to ¼ inch thick, cut into rounds and bake at 350°F (175°C) for 8–10 min.\n4. Sandwich cooled cookies with jam.\n\nCOSTING NOTES\nJam costed at ½ cup (160 g). Yield assumed about 18 sandwich cookies.",
+   "method": "ORIGINAL MEASURES\n½ cup butter, ½ cup brown sugar, ½ cup molasses, 1 egg, 2½ cups flour, 1 tsp baking soda, 1 tsp cinnamon, ½ tsp ginger, ¼ tsp cloves, raspberry or strawberry jam.\n\nMETHOD\n1. Cream butter and sugar; beat in molasses and egg.\n2. Add the dry ingredients and spices.\n3. Chill the dough 30 min, roll to ¼ inch thick, cut into rounds and bake at 350°F (175°C) for 8–10 min.\n4. Sandwich cooled cookies with jam.\n\nCOSTING NOTES\nJam costed at ½ cup (160 g). Yield assumed about 18 sandwich cookies.\nMolasses is weighed in grams (label 675 g): ½ cup ≈ 168 g, ¼ cup ≈ 84 g (density about 1.4 g/ml).",
    "shelfLife": ""
   },
   {
@@ -3553,14 +3553,14 @@
     },
     {
      "ingredientId": "lib-ing-molasses",
-     "qty": 60,
-     "unit": "ml"
+     "qty": 84,
+     "unit": "g"
     }
    ],
    "image": "library/img/toutons.jpg",
    "imageCredit": "",
    "imageSource": "",
-   "method": "ORIGINAL MEASURES\n1 lb store-bought or homemade white bread dough, 2–3 tbsp butter or vegetable oil, molasses or maple syrup (for serving).\n\nMETHOD\n1. Divide the dough into 8 pieces and flatten into 3-inch discs.\n2. Pan-fry in a skillet over medium heat with butter/oil for 3–4 min per side until puffed and golden brown.\n3. Serve warm drizzled with molasses.\n\nCOSTING NOTES\nCosted with 3 tbsp butter and ¼ cup molasses for serving.",
+   "method": "ORIGINAL MEASURES\n1 lb store-bought or homemade white bread dough, 2–3 tbsp butter or vegetable oil, molasses or maple syrup (for serving).\n\nMETHOD\n1. Divide the dough into 8 pieces and flatten into 3-inch discs.\n2. Pan-fry in a skillet over medium heat with butter/oil for 3–4 min per side until puffed and golden brown.\n3. Serve warm drizzled with molasses.\n\nCOSTING NOTES\nCosted with 3 tbsp butter and ¼ cup molasses for serving.\nMolasses is weighed in grams (label 675 g): ½ cup ≈ 168 g, ¼ cup ≈ 84 g (density about 1.4 g/ml).",
    "shelfLife": ""
   },
   {
