@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pastry Costing & QC</title>
+<style>
+:root{
+  --bg:#faf7f2; --panel:#ffffff; --ink:#2b2420; --muted:#7a6e66; --line:#e8e0d6;
+  --accent:#b5651d; --accent-soft:#f6e7d8; --ok:#2f7d4f; --ok-soft:#e3f2e8; --bad:#b3261e; --bad-soft:#fbe4e2; --warn:#9a6b00; --warn-soft:#fff3d6;
+  --radius:10px; --font: "Sarabun","Noto Sans Thai","Segoe UI",system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:15px;line-height:1.5}
+header{background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.bar{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:16px;padding:10px 20px;flex-wrap:wrap}
+.brand{font-weight:700;font-size:18px;color:var(--accent);margin-right:auto}
+.brand small{display:block;font-weight:400;font-size:12px;color:var(--muted)}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav button{border:0;background:none;padding:8px 12px;border-radius:8px;cursor:pointer;font:inherit;color:var(--muted)}
+nav button.active{background:var(--accent-soft);color:var(--accent);font-weight:600}
+main{max-width:1180px;margin:0 auto;padding:20px}
+h1{font-size:22px;margin:0 0 4px} h2{font-size:17px;margin:0 0 10px} h3{font-size:15px;margin:14px 0 6px}
+.sub{color:var(--muted);margin:0 0 18px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin-bottom:16px}
+.grid{display:grid;gap:16px}
+.g4{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(340px,1fr))}
+.stat .v{font-size:26px;font-weight:700} .stat .l{color:var(--muted);font-size:13px}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.03em;color:var(--muted);font-weight:600}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+tr.click{cursor:pointer} tr.click:hover td{background:#fcf8f3}
+.btn{border:1px solid var(--line);background:var(--panel);padding:7px 12px;border-radius:8px;cursor:pointer;font:inherit;color:var(--ink)}
+.btn:hover{border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.danger{color:var(--bad)}
+.btn.sm{padding:3px 8px;font-size:13px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.spacer{flex:1}
+.pill{display:inline-block;padding:1px 8px;border-radius:99px;font-size:12px;font-weight:600}
+.pill.ok{background:var(--ok-soft);color:var(--ok)} .pill.bad{background:var(--bad-soft);color:var(--bad)} .pill.warn{background:var(--warn-soft);color:var(--warn)} .pill.n{background:var(--accent-soft);color:var(--accent)}
+label{display:block;font-size:13px;color:var(--muted);margin-bottom:3px}
+input,select,textarea{width:100%;padding:7px 9px;border:1px solid var(--line);border-radius:7px;font:inherit;background:#fff;color:var(--ink)}
+textarea{min-height:70px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--accent-soft);border-color:var(--accent)}
+.fields{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin-bottom:10px}
+.empty{color:var(--muted);text-align:center;padding:24px}
+.err{color:var(--bad);font-size:13px}
+.muted{color:var(--muted)}
+dialog{border:0;border-radius:12px;padding:0;width:min(920px,96vw);max-height:92vh;box-shadow:0 20px 60px rgba(0,0,0,.25)}
+dialog::backdrop{background:rgba(40,30,20,.45)}
+.dlg-h{padding:14px 18px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px;position:sticky;top:0;background:#fff;z-index:2}
+.dlg-b{padding:16px 18px}
+.dlg-f{padding:12px 18px;border-top:1px solid var(--line);display:flex;gap:8px;justify-content:flex-end;position:sticky;bottom:0;background:#fff}
+.lines td{padding:4px}
+.lines input,.lines select{padding:5px 6px}
+.costbox{background:var(--accent-soft);border-radius:var(--radius);padding:12px 14px}
+.costbox .k{display:flex;justify-content:space-between;padding:2px 0}
+.costbox .k.total{font-weight:700;border-top:1px solid #e5cdb3;margin-top:6px;padding-top:6px}
+.check{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px dashed var(--line)}
+.check .t{flex:1}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:#fff;padding:4px 10px;cursor:pointer;font:inherit;font-size:13px}
+.seg button.on.pass{background:var(--ok);color:#fff} .seg button.on.fail{background:var(--bad);color:#fff} .seg button.on.na{background:var(--muted);color:#fff}
+.bar-mini{height:8px;background:var(--line);border-radius:99px;overflow:hidden}
+.bar-mini span{display:block;height:100%;background:var(--accent)}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:50}
+.toast.show{opacity:1}
+@media (min-width:701px){.sm-only{display:none}}
+.userbox{font-size:13px;color:var(--muted);display:flex;gap:8px;align-items:center}
+.modebar{font-size:12px;color:var(--muted);text-align:center;padding:4px 12px;background:var(--accent-soft)}
+.modebar.demo{background:var(--warn-soft);color:var(--warn)}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.thumb{width:44px;height:44px;border-radius:8px;object-fit:cover;background:var(--accent-soft);display:block}
+.hero{width:100%;max-height:320px;object-fit:cover;border-radius:var(--radius);display:block;background:var(--accent-soft)}
+.credit{font-size:11px;color:var(--muted);margin:4px 0 12px}
+.credit a{color:var(--muted)}
+.photo-edit{display:flex;gap:12px;align-items:flex-start;flex-wrap:wrap;margin-bottom:12px}
+.photo-edit img{width:120px;height:90px;object-fit:cover;border-radius:8px;background:var(--accent-soft)}
+.login{max-width:380px;margin:8vh auto}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr))}
+@media (max-width:700px){
+  body{font-size:16px}
+  .bar{padding:8px 12px;gap:8px}
+  nav{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto}
+  nav button{white-space:nowrap}
+  main{padding:12px}
+  .panel{padding:12px}
+  .hide-sm{display:none}
+  dialog{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;border-radius:0;margin:0}
+  .fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fields > div[style*="span 2"]{grid-column:1/-1!important}
+  input,select,textarea{font-size:16px}
+  .btn{padding:9px 12px}
+  .seg button{padding:8px 12px}
+}
+.print-only{display:none}
+@media print{
+  header,nav,.no-print,.btn{display:none!important}
+  body{background:#fff} .panel{border:0;padding:0} .print-only{display:block}
+  dialog{position:static;box-shadow:none;width:100%;max-height:none}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <div class="brand"><span data-i="appName"></span><small data-i="appTag"></small></div>
+    <nav id="nav"></nav>
+    <div class="userbox" id="userBox"></div>
+    <div class="seg" id="langSeg"><button data-lang="en">EN</button><button data-lang="th">ไทย</button></div>
+  </div>
+</header>
+<div id="modeBar" class="modebar"></div>
+<main id="view"></main>
+<dialog id="dlg"></dialog>
+<div class="toast" id="toast"></div>
+
+<script src="config.js"></script>
+<script src="vendor/supabase.js"></script>
+<script>
+"use strict";
+/* ============================================================
+   i18n
+   ============================================================ */
+const T = {
+  en:{
+    appName:"Pastry Costing & QC", appTag:"Recipe costing · Quality control · Production records",
+    dashboard:"Dashboard", ingredients:"Ingredients", recipes:"Recipes", batches:"Production & QC", checklists:"QC Checklists", data:"Data & Settings",
+    dashSub:"Overview of recipe costs and quality results.",
+    nIngredients:"Ingredients", nRecipes:"Recipes", avgFC:"Avg. food cost %", passRate:"QC pass rate (last 30 days)",
+    recentBatches:"Recent production batches", costRanking:"Recipe cost per unit",
+    ingSub:"Purchase price, pack size and usable yield. Cost per gram/ml/piece is calculated automatically.",
+    add:"Add", edit:"Edit", del:"Delete", save:"Save", cancel:"Cancel", close:"Close", print:"Print", duplicate:"Duplicate",
+    name:"Name", supplier:"Supplier", packSize:"Pack size", unit:"Unit", packPrice:"Pack price", yieldPct:"Usable yield %", allergens:"Allergens", costPerBase:"Cost / base unit", notes:"Notes",
+    yieldHelp:"After trimming, peeling or loss. e.g. eggs 88%, mango 65%",
+    recSub:"Standard recipes with live costing based on the amount actually used.",
+    category:"Category", yieldQty:"Yield (units)", yieldUnit:"Yield unit", portionWeight:"Target weight / unit (g)", overheadPct:"Packaging & overhead %", targetFC:"Target food cost %", sellPrice:"Selling price / unit", qcTemplate:"QC checklist", method:"Method / steps", shelfLife:"Shelf life & storage",
+    ingredient:"Ingredient", qty:"Qty", lineCost:"Cost", share:"% of cost", addLine:"Add ingredient",
+    ingCost:"Ingredient cost", overhead:"Packaging & overhead", batchCost:"Total batch cost", unitCost:"Cost per unit", suggested:"Suggested price (at target)", actualFC:"Actual food cost %", margin:"Gross margin / unit",
+    scale:"Scale batch ×", unitMismatch:"Unit doesn't match ingredient", missingIng:"Ingredient missing",
+    batSub:"Record each production batch: quantities made, rejects, and the QC checklist result.",
+    date:"Date", recipe:"Recipe", multiplier:"Batch ×", produced:"Units produced", rejected:"Units rejected", inspector:"Inspector", avgWeight:"Avg. weight (g)", coreTemp:"Temperature (°C)", result:"Result",
+    pass:"Pass", fail:"Fail", na:"N/A", critical:"Critical", goodUnits:"Good units", actualUnitCost:"Actual cost / good unit", weightDev:"Weight deviation",
+    newBatch:"New batch", checklistItems:"Checklist", criticalFail:"Critical item failed",
+    clSub:"Reusable quality standards. Mark critical points (food safety) — one failure fails the batch.",
+    item:"Check item", addItem:"Add item", weightTol:"Weight tolerance ±%",
+    dataSub:"All data is stored in this browser's database (IndexedDB). Export a backup regularly.",
+    currency:"Currency symbol", exportJson:"Export backup (JSON)", importJson:"Import backup", exportCsv:"Export recipe costs (CSV)", loadSample:"Load sample data", wipe:"Delete all data",
+    confirmDel:"Delete this record?", confirmWipe:"Delete ALL data in this browser? This cannot be undone.", confirmImport:"Replace current data with the backup file?",
+    saved:"Saved", deleted:"Deleted", imported:"Backup imported", none:"No records yet.", search:"Search…",
+    perUnit:"per", of:"of", units:"units", noTemplate:"— none —", all:"All",
+    required:"Please fill in the required fields.", status:"Status", recipeCard:"Recipe card", costing:"Costing",
+    foodCostHigh:"Above target", foodCostOk:"Within target", total:"Total", standardWeight:"Std. weight",
+    signIn:"Sign in", signOut:"Sign out", email:"Email", password:"Password", signInSub:"Staff sign-in. Accounts are created by the owner in Supabase.", signInErr:"Sign-in failed",
+    sharedMode:"Shared database (Supabase) · all staff see the same data", demoMode:"Demo mode · data stays in this browser only. Add Supabase settings in config.js to share with staff.",
+    photo:"Photo", photoUrl:"Photo link (https://…)", uploadPhoto:"Upload / take photo", removePhoto:"Remove photo", photoCredit:"Photo credit", uploading:"Uploading…",
+    nameTh:"Thai name", library:"Recipe library", libraryBtn:"Add pantry recipe library (27 recipes + Canada 2026 prices)", libraryDone:"Added", skipped:"already existed, skipped", updated:"prices updated",
+    mergeJson:"Add from backup file (merge)", replaceJson:"Restore backup (replace all)", emptyStart:"No recipes yet. Add the recipe library to get started:",
+    liveUpdated:"Updated by another user", sourceLink:"Source", origRecipe:"Original recipe", working:"Working…"
+  },
+  th:{
+    appName:"ระบบต้นทุนและคุณภาพขนม", appTag:"คำนวณต้นทุนสูตร · ตรวจสอบคุณภาพ · บันทึกการผลิต",
+    dashboard:"ภาพรวม", ingredients:"วัตถุดิบ", recipes:"สูตรขนม", batches:"การผลิตและ QC", checklists:"เช็คลิสต์มาตรฐาน", data:"ข้อมูลและตั้งค่า",
+    dashSub:"สรุปต้นทุนสูตรและผลการตรวจคุณภาพ",
+    nIngredients:"วัตถุดิบ", nRecipes:"สูตร", avgFC:"ต้นทุนวัตถุดิบเฉลี่ย %", passRate:"อัตราผ่าน QC (30 วันล่าสุด)",
+    recentBatches:"รอบการผลิตล่าสุด", costRanking:"ต้นทุนต่อชิ้นของแต่ละสูตร",
+    ingSub:"ราคาซื้อ ขนาดบรรจุ และ % ที่ใช้ได้จริง ระบบคำนวณต้นทุนต่อกรัม/มล./ชิ้นให้อัตโนมัติ",
+    add:"เพิ่ม", edit:"แก้ไข", del:"ลบ", save:"บันทึก", cancel:"ยกเลิก", close:"ปิด", print:"พิมพ์", duplicate:"ทำสำเนา",
+    name:"ชื่อ", supplier:"ผู้ขาย", packSize:"ขนาดบรรจุ", unit:"หน่วย", packPrice:"ราคาต่อแพ็ก", yieldPct:"% ที่ใช้ได้จริง", allergens:"สารก่อภูมิแพ้", costPerBase:"ต้นทุน / หน่วยฐาน", notes:"หมายเหตุ",
+    yieldHelp:"หลังตัดแต่ง ปอกเปลือก หรือสูญเสีย เช่น ไข่ 88% มะม่วง 65%",
+    recSub:"สูตรมาตรฐาน พร้อมคำนวณต้นทุนตามปริมาณที่ใช้จริงแบบทันที",
+    category:"หมวดหมู่", yieldQty:"ได้จำนวน (ชิ้น)", yieldUnit:"หน่วยผลผลิต", portionWeight:"น้ำหนักมาตรฐาน / ชิ้น (ก.)", overheadPct:"ค่าบรรจุภัณฑ์และโสหุ้ย %", targetFC:"เป้าต้นทุนวัตถุดิบ %", sellPrice:"ราคาขาย / ชิ้น", qcTemplate:"เช็คลิสต์ QC", method:"วิธีทำ / ขั้นตอน", shelfLife:"อายุและการเก็บรักษา",
+    ingredient:"วัตถุดิบ", qty:"ปริมาณ", lineCost:"ต้นทุน", share:"% ของต้นทุน", addLine:"เพิ่มวัตถุดิบ",
+    ingCost:"ต้นทุนวัตถุดิบ", overhead:"บรรจุภัณฑ์และโสหุ้ย", batchCost:"ต้นทุนรวมต่อรอบ", unitCost:"ต้นทุนต่อชิ้น", suggested:"ราคาแนะนำ (ตามเป้า)", actualFC:"ต้นทุนวัตถุดิบจริง %", margin:"กำไรขั้นต้น / ชิ้น",
+    scale:"ขยายสูตร ×", unitMismatch:"หน่วยไม่ตรงกับวัตถุดิบ", missingIng:"ไม่พบวัตถุดิบ",
+    batSub:"บันทึกแต่ละรอบการผลิต: จำนวนที่ผลิต ของเสีย และผลเช็คลิสต์ QC",
+    date:"วันที่", recipe:"สูตร", multiplier:"รอบ ×", produced:"ผลิตได้ (ชิ้น)", rejected:"ของเสีย (ชิ้น)", inspector:"ผู้ตรวจ", avgWeight:"น้ำหนักเฉลี่ย (ก.)", coreTemp:"อุณหภูมิ (°C)", result:"ผล",
+    pass:"ผ่าน", fail:"ไม่ผ่าน", na:"ไม่เกี่ยว", critical:"จุดวิกฤต", goodUnits:"ชิ้นดี", actualUnitCost:"ต้นทุนจริง / ชิ้นดี", weightDev:"น้ำหนักคลาดเคลื่อน",
+    newBatch:"บันทึกรอบใหม่", checklistItems:"เช็คลิสต์", criticalFail:"จุดวิกฤตไม่ผ่าน",
+    clSub:"มาตรฐานคุณภาพที่ใช้ซ้ำได้ ทำเครื่องหมายจุดวิกฤต (ความปลอดภัยอาหาร) — ไม่ผ่านข้อเดียวถือว่ารอบนั้นไม่ผ่าน",
+    item:"รายการตรวจ", addItem:"เพิ่มรายการ", weightTol:"ค่าคลาดเคลื่อนน้ำหนัก ±%",
+    dataSub:"ข้อมูลทั้งหมดเก็บในฐานข้อมูลของเบราว์เซอร์นี้ (IndexedDB) ควรสำรองข้อมูลเป็นประจำ",
+    currency:"สัญลักษณ์สกุลเงิน", exportJson:"สำรองข้อมูล (JSON)", importJson:"นำเข้าข้อมูลสำรอง", exportCsv:"ส่งออกต้นทุนสูตร (CSV)", loadSample:"โหลดข้อมูลตัวอย่าง", wipe:"ลบข้อมูลทั้งหมด",
+    confirmDel:"ลบรายการนี้?", confirmWipe:"ลบข้อมูลทั้งหมดในเบราว์เซอร์นี้? ไม่สามารถกู้คืนได้", confirmImport:"แทนที่ข้อมูลปัจจุบันด้วยไฟล์สำรอง?",
+    saved:"บันทึกแล้ว", deleted:"ลบแล้ว", imported:"นำเข้าข้อมูลแล้ว", none:"ยังไม่มีข้อมูล", search:"ค้นหา…",
+    perUnit:"ต่อ", of:"จาก", units:"ชิ้น", noTemplate:"— ไม่ใช้ —", all:"ทั้งหมด",
+    required:"กรุณากรอกช่องที่จำเป็น", status:"สถานะ", recipeCard:"การ์ดสูตร", costing:"ต้นทุน",
+    foodCostHigh:"เกินเป้า", foodCostOk:"อยู่ในเป้า", total:"รวม", standardWeight:"น้ำหนักมาตรฐาน",
+    signIn:"เข้าสู่ระบบ", signOut:"ออกจากระบบ", email:"อีเมล", password:"รหัสผ่าน", signInSub:"สำหรับพนักงาน บัญชีสร้างโดยเจ้าของร้านใน Supabase", signInErr:"เข้าสู่ระบบไม่สำเร็จ",
+    sharedMode:"ฐานข้อมูลร่วม (Supabase) · พนักงานทุกคนเห็นข้อมูลเดียวกัน", demoMode:"โหมดทดลอง · ข้อมูลอยู่ในเบราว์เซอร์นี้เท่านั้น ใส่ค่า Supabase ใน config.js เพื่อใช้ร่วมกัน",
+    photo:"รูปภาพ", photoUrl:"ลิงก์รูป (https://…)", uploadPhoto:"อัปโหลด / ถ่ายรูป", removePhoto:"ลบรูป", photoCredit:"เครดิตรูป", uploading:"กำลังอัปโหลด…",
+    nameTh:"ชื่อภาษาไทย", library:"คลังสูตร", libraryBtn:"เพิ่มคลังสูตร 27 รายการ (ราคาแคนาดา 2026)", libraryDone:"เพิ่มแล้ว", skipped:"มีอยู่แล้ว ข้าม", updated:"อัปเดตราคา",
+    mergeJson:"เพิ่มจากไฟล์สำรอง (รวมข้อมูล)", replaceJson:"กู้คืนไฟล์สำรอง (แทนที่ทั้งหมด)", emptyStart:"ยังไม่มีสูตร กดเพิ่มคลังสูตรเพื่อเริ่มต้น:",
+    liveUpdated:"มีผู้ใช้อื่นอัปเดตข้อมูล", sourceLink:"ที่มา", origRecipe:"สูตรต้นฉบับ", working:"กำลังทำงาน…"
+  }
+};
+let LANG = localStorage.getItem("pcqc-lang") || "en";
+const t = k => (T[LANG] && T[LANG][k]) || T.en[k] || k;
+
+/* ============================================================
+   Units
+   ============================================================ */
+const UNITS = { g:{base:"g",f:1}, kg:{base:"g",f:1000}, ml:{base:"ml",f:1}, l:{base:"ml",f:1000}, pcs:{base:"pcs",f:1} };
+const UNIT_LIST = Object.keys(UNITS);
+
+/* ============================================================
+   Database layer
+   - Shared mode: Supabase (Postgres + Auth + Storage), when config.js has url + key
+   - Demo mode: IndexedDB in this browser only
+   Every table stores one JSON document per row: { id, data, updated_at, updated_by }
+   ============================================================ */
+const CFG = window.APP_CONFIG || {};
+const REMOTE = !!(CFG.supabaseUrl && CFG.supabaseKey && window.supabase);
+const STORES = ["ingredients","recipes","templates","batches","settings"];
+const PHOTO_BUCKET = "photos";
+let sb = null, db = null, currentUser = null;
+
+/* --- IndexedDB (demo mode) --- */
+const DB_NAME = "pastry-costing-qc", DB_VER = 1;
+function openDB(){
+  return new Promise((res,rej)=>{
+    const r = indexedDB.open(DB_NAME, DB_VER);
+    r.onupgradeneeded = () => { const d = r.result; for (const s of STORES) if (!d.objectStoreNames.contains(s)) d.createObjectStore(s,{keyPath:"id"}); };
+    r.onsuccess = () => res(r.result);
+    r.onerror = () => rej(r.error);
+  });
+}
+function tx(store, mode, fn){
+  return new Promise((res,rej)=>{
+    const x = db.transaction(store, mode); const os = x.objectStore(store);
+    const out = fn(os); x.oncomplete = () => res(out && out.result !== undefined ? out.result : out); x.onerror = () => rej(x.error);
+  });
+}
+
+/* --- Supabase (shared mode) --- */
+function must(r){ if (r.error) throw new Error(r.error.message); return r.data; }
+async function sbAll(s){
+  const out = []; const page = 1000;
+  for (let from = 0; ; from += page) {
+    const rows = must(await sb.from(s).select("id,data").order("id").range(from, from+page-1));
+    out.push(...rows.map(r => ({...r.data, id:r.id})));
+    if (rows.length < page) return out;
+  }
+}
+
+const dbAll   = s => REMOTE ? sbAll(s) : tx(s,"readonly",os=>os.getAll());
+const dbPut   = async (s,v) => REMOTE ? must(await sb.from(s).upsert({ id:v.id, data:v, updated_at:new Date().toISOString() })) : tx(s,"readwrite",os=>os.put(v));
+const dbDel   = async (s,id) => REMOTE ? must(await sb.from(s).delete().eq("id", id)) : tx(s,"readwrite",os=>os.delete(id));
+const dbClear = async s => REMOTE ? must(await sb.from(s).delete().neq("id", "")) : tx(s,"readwrite",os=>os.clear());
+async function dbPutMany(s, list){
+  if (!list.length) return;
+  if (!REMOTE) { for (const v of list) await dbPut(s, v); return; }
+  const now = new Date().toISOString();
+  for (let i = 0; i < list.length; i += 200) must(await sb.from(s).upsert(list.slice(i, i+200).map(v => ({ id:v.id, data:v, updated_at:now }))));
+}
+const uid = () => (crypto.randomUUID ? crypto.randomUUID() : Date.now().toString(36)+Math.random().toString(36).slice(2));
+
+/* Photos: shared mode uploads to Supabase Storage, demo mode keeps a small data: URL */
+function resizeImage(file, max=1000, q=0.82){
+  return new Promise((res,rej)=>{
+    const img = new Image(); const url = URL.createObjectURL(file);
+    img.onload = () => {
+      const k = Math.min(1, max/Math.max(img.width, img.height));
+      const c = document.createElement("canvas"); c.width = Math.round(img.width*k); c.height = Math.round(img.height*k);
+      c.getContext("2d").drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(url);
+      c.toBlob(b => b ? res(b) : rej(new Error("Image error")), "image/jpeg", q);
+    };
+    img.onerror = () => { URL.revokeObjectURL(url); rej(new Error("Not an image")); };
+    img.src = url;
+  });
+}
+async function savePhoto(file, recipeId){
+  if (REMOTE) {
+    const blob = await resizeImage(file, 1200);
+    const path = `${recipeId}/${Date.now()}.jpg`;
+    must(await sb.storage.from(PHOTO_BUCKET).upload(path, blob, { contentType:"image/jpeg", upsert:true }));
+    return sb.storage.from(PHOTO_BUCKET).getPublicUrl(path).data.publicUrl;
+  }
+  const blob = await resizeImage(file, 640, 0.75);
+  return await new Promise(r => { const fr = new FileReader(); fr.onload = () => r(fr.result); fr.readAsDataURL(blob); });
+}
+const safeImg = u => (typeof u === "string" && (/^https:\/\//.test(u) || /^data:image\//.test(u) || /^library\/img\/[\w.-]+$/.test(u))) ? u : "";
+
+/* in-memory cache, refreshed after writes */
+const S = { ingredients:[], recipes:[], templates:[], batches:[], settings:{ id:"app", currency:"$" } };
+async function loadAll(){
+  const [ing, rec, tpl, bat, st] = await Promise.all(STORES.map(dbAll));
+  Object.assign(S, { ingredients:ing, recipes:rec, templates:tpl, batches:bat });
+  const app = st.find(x=>x.id==="app"); if (app) S.settings = app;
+  S.ingredients.sort((a,b)=>a.name.localeCompare(b.name));
+  S.recipes.sort((a,b)=>a.name.localeCompare(b.name));
+  S.batches.sort((a,b)=>(b.date||"").localeCompare(a.date||""));
+}
+const byId = (list,id) => S[list].find(x=>x.id===id);
+
+/* ============================================================
+   Cost engine
+   ============================================================ */
+function costPerBase(ing){
+  const u = UNITS[ing.packUnit]; if (!u) return NaN;
+  const baseQty = +ing.packSize * u.f; const y = (+ing.yieldPct || 100) / 100;
+  if (!(baseQty>0) || !(y>0)) return NaN;
+  return (+ing.packPrice) / baseQty / y;   // price per usable g / ml / pcs
+}
+function lineCost(line, mult=1){
+  const ing = byId("ingredients", line.ingredientId);
+  if (!ing) return { cost:0, error:"missingIng" };
+  const lu = UNITS[line.unit], iu = UNITS[ing.packUnit];
+  if (!lu || !iu || lu.base !== iu.base) return { cost:0, error:"unitMismatch", ing };
+  const c = (+line.qty||0) * mult * lu.f * costPerBase(ing);
+  return { cost: isFinite(c)?c:0, ing };
+}
+function recipeCost(r, mult=1){
+  const lines = (r.lines||[]).map(l => ({...l, ...lineCost(l, mult)}));
+  const ingCost = lines.reduce((s,l)=>s+l.cost,0);
+  const overhead = ingCost * (+r.overheadPct||0)/100;
+  const batch = ingCost + overhead;
+  const yieldQty = (+r.yieldQty||0) * mult;
+  const unit = yieldQty>0 ? batch / yieldQty : 0;
+  const ingUnit = yieldQty>0 ? ingCost / yieldQty : 0;
+  const tgt = (+r.targetFC||0)/100;
+  const suggested = tgt>0 ? ingUnit / tgt : 0;
+  const sp = +r.sellPrice||0;
+  const actualFC = sp>0 ? ingUnit / sp * 100 : null;
+  const margin = sp>0 ? sp - unit : null;
+  const errors = lines.filter(l=>l.error).length;
+  return { lines, ingCost, overhead, batch, yieldQty, unit, ingUnit, suggested, actualFC, margin, errors };
+}
+function batchEval(b){
+  const r = byId("recipes", b.recipeId); const tpl = r && byId("templates", r.templateId);
+  const res = b.results || {};
+  let pass=0, fail=0, critFail=false;
+  if (tpl) for (const it of tpl.items) { const v = res[it.id]; if (v==="pass") pass++; else if (v==="fail") { fail++; if (it.critical) critFail=true; } }
+  let weightOk = true, dev = null;
+  if (r && +r.portionWeight>0 && +b.avgWeight>0) {
+    dev = (+b.avgWeight - +r.portionWeight) / +r.portionWeight * 100;
+    const tol = tpl ? (+tpl.weightTol||0) : 0;
+    if (tol>0 && Math.abs(dev) > tol) weightOk = false;
+  }
+  const total = pass+fail; const score = total ? pass/total*100 : null;
+  const ok = !critFail && weightOk && (total===0 || score>=80);
+  const produced = +b.produced||0, rejected = +b.rejected||0, good = Math.max(produced-rejected,0);
+  const rc = r ? recipeCost(r, +b.multiplier||1) : null;
+  const actualUnit = rc && good>0 ? rc.batch / good : null;
+  return { r, tpl, pass, fail, critFail, weightOk, dev, score, ok, good, actualUnit, rc };
+}
+
+/* ============================================================
+   Helpers
+   ============================================================ */
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const money = (n, d=2) => (n===null||n===undefined||n===""||!isFinite(n)) ? "–" : esc(S.settings.currency||"$") + (+n).toLocaleString(undefined,{minimumFractionDigits:d,maximumFractionDigits:d});
+const pct = (n,d=1) => (n===null||n===undefined||!isFinite(n)) ? "–" : (+n).toFixed(d)+"%";
+const num = (n,d=2) => (n===null||n===undefined||!isFinite(n)) ? "–" : (+n).toLocaleString(undefined,{maximumFractionDigits:d});
+const today = () => new Date().toISOString().slice(0,10);
+const $ = (sel, root=document) => root.querySelector(sel);
+const $$ = (sel, root=document) => [...root.querySelectorAll(sel)];
+function toast(msg){ const el=$("#toast"); el.textContent=msg; el.classList.add("show"); clearTimeout(toast._t); toast._t=setTimeout(()=>el.classList.remove("show"),1800); }
+function fcPill(r, c){
+  if (c.actualFC===null) return "";
+  const high = +r.targetFC>0 && c.actualFC > +r.targetFC;
+  return `<span class="pill ${high?"warn":"ok"}">${pct(c.actualFC)} · ${t(high?"foodCostHigh":"foodCostOk")}</span>`;
+}
+function download(name, text, type){
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text],{type})); a.download = name; a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href), 1000);
+}
+
+/* ============================================================
+   Router / layout
+   ============================================================ */
+const VIEWS = ["dashboard","ingredients","recipes","batches","checklists","data"];
+let current = location.hash.slice(1) || "dashboard";
+function renderChrome(){
+  document.documentElement.lang = LANG;
+  $$("[data-i]").forEach(el => el.textContent = t(el.dataset.i));
+  $("#nav").innerHTML = VIEWS.map(v=>`<button data-view="${v}" class="${v===current?"active":""}">${t(v)}</button>`).join("");
+  $$("#langSeg button").forEach(b=>b.classList.toggle("on", b.dataset.lang===LANG));
+  $$("#langSeg button").forEach(b=>b.style.cssText = b.dataset.lang===LANG ? "background:var(--accent);color:#fff" : "");
+  $("#userBox").innerHTML = REMOTE && currentUser ? `<span class="hide-sm">${esc(currentUser.email||"")}</span><button class="btn sm" id="signOut">${t("signOut")}</button>` : "";
+  const so = $("#signOut"); if (so) so.onclick = async () => { await sb.auth.signOut(); location.reload(); };
+  const mb = $("#modeBar"); mb.textContent = REMOTE ? t("sharedMode") : t("demoMode"); mb.className = "modebar" + (REMOTE ? "" : " demo");
+}
+function go(v){ current = VIEWS.includes(v)?v:"dashboard"; location.hash = current; render(); }
+function render(){ renderChrome(); ({dashboard:vDashboard, ingredients:vIngredients, recipes:vRecipes, batches:vBatches, checklists:vChecklists, data:vData})[current](); }
+document.addEventListener("click", e => {
+  const nb = e.target.closest("[data-view]"); if (nb) go(nb.dataset.view);
+  const lb = e.target.closest("[data-lang]"); if (lb) { LANG = lb.dataset.lang; localStorage.setItem("pcqc-lang",LANG); render(); }
+});
+window.addEventListener("hashchange", ()=>{ const v=location.hash.slice(1); if (v!==current && VIEWS.includes(v)) { current=v; render(); } });
+
+/* ============================================================
+   Dashboard
+   ============================================================ */
+function vDashboard(){
+  const costs = S.recipes.map(r=>({r, c:recipeCost(r)}));
+  const fcs = costs.map(x=>x.c.actualFC).filter(x=>x!==null);
+  const avgFC = fcs.length ? fcs.reduce((a,b)=>a+b,0)/fcs.length : null;
+  const cutoff = new Date(Date.now()-30*864e5).toISOString().slice(0,10);
+  const recent = S.batches.filter(b=>(b.date||"")>=cutoff).map(batchEval);
+  const pr = recent.length ? recent.filter(x=>x.ok).length/recent.length*100 : null;
+  const maxUnit = Math.max(...costs.map(x=>x.c.unit), 0.0001);
+  $("#view").innerHTML = `
+    <h1>${t("dashboard")}</h1><p class="sub">${t("dashSub")}</p>
+    <div class="grid g4">
+      <div class="panel stat"><div class="v">${S.ingredients.length}</div><div class="l">${t("nIngredients")}</div></div>
+      <div class="panel stat"><div class="v">${S.recipes.length}</div><div class="l">${t("nRecipes")}</div></div>
+      <div class="panel stat"><div class="v">${pct(avgFC)}</div><div class="l">${t("avgFC")}</div></div>
+      <div class="panel stat"><div class="v">${pct(pr,0)}</div><div class="l">${t("passRate")} · n=${recent.length}</div></div>
+    </div>
+    <div class="grid g2">
+      <div class="panel"><h2>${t("costRanking")}</h2>
+        ${costs.length ? `<table>${costs.sort((a,b)=>b.c.unit-a.c.unit).map(({r,c})=>`
+          <tr class="click" data-open-recipe="${r.id}"><td style="width:42%">${esc(r.name)}<div class="muted" style="font-size:12px">${esc(r.category||"")}</div></td>
+          <td><div class="bar-mini"><span style="width:${(c.unit/maxUnit*100).toFixed(1)}%"></span></div></td>
+          <td class="num">${money(c.unit)}</td></tr>`).join("")}</table>` : `<div class="empty">${t("none")}</div>`}
+      </div>
+      <div class="panel"><h2>${t("recentBatches")}</h2>${batchTable(S.batches.slice(0,8))}</div>
+    </div>`;
+  bindOpeners();
+}
+
+/* ============================================================
+   Ingredients
+   ============================================================ */
+function vIngredients(){
+  const q = (vIngredients.q||"").toLowerCase();
+  const list = S.ingredients.filter(i => !q || (i.name+" "+(i.nameTh||"")+" "+(i.supplier||"")+" "+(i.allergens||"")).toLowerCase().includes(q));
+  $("#view").innerHTML = `
+    <h1>${t("ingredients")}</h1><p class="sub">${t("ingSub")}</p>
+    <div class="panel">
+      <div class="row" style="margin-bottom:10px"><input id="q" placeholder="${t("search")}" value="${esc(vIngredients.q||"")}" style="max-width:260px"><span class="spacer"></span><button class="btn primary" id="addIng">+ ${t("add")}</button></div>
+      ${list.length ? `<table><thead><tr><th>${t("name")}</th><th class="hide-sm">${t("supplier")}</th><th class="num">${t("packSize")}</th><th class="num">${t("packPrice")}</th><th class="num hide-sm">${t("yieldPct")}</th><th class="num">${t("costPerBase")}</th><th class="hide-sm">${t("allergens")}</th></tr></thead><tbody>
+      ${list.map(i=>`<tr class="click" data-edit-ing="${i.id}"><td><b>${esc(i.name)}</b>${i.nameTh?`<div class="muted" style="font-size:12px">${esc(i.nameTh)}</div>`:""}</td><td class="hide-sm">${esc(i.supplier||"")}</td><td class="num">${num(i.packSize)} ${esc(i.packUnit)}</td><td class="num">${money(i.packPrice)}</td><td class="num hide-sm">${num(i.yieldPct,0)}%</td><td class="num">${money(costPerBase(i),4)} / ${UNITS[i.packUnit]?.base||""}</td><td class="hide-sm">${(i.allergens||"").split(",").filter(s=>s.trim()).map(a=>`<span class="pill n">${esc(a.trim())}</span>`).join(" ")}</td></tr>`).join("")}
+      </tbody></table>` : `<div class="empty">${t("none")}</div>`}
+    </div>`;
+  $("#q").oninput = e => { vIngredients.q = e.target.value; const pos=e.target.selectionStart; vIngredients(); const n=$("#q"); n.focus(); n.setSelectionRange(pos,pos); };
+  $("#addIng").onclick = () => editIngredient();
+  $$("[data-edit-ing]").forEach(tr => tr.onclick = () => editIngredient(byId("ingredients", tr.dataset.editIng)));
+}
+function editIngredient(ing){
+  const i = ing ? {nameTh:"", ...ing} : { id:uid(), name:"", nameTh:"", supplier:"", packSize:1000, packUnit:"g", packPrice:0, yieldPct:100, allergens:"", notes:"" };
+  openDialog(`${ing?t("edit"):t("add")} · ${t("ingredient")}`, `
+    <div class="fields">
+      <div style="grid-column:span 2"><label>${t("name")} *</label><input name="name" value="${esc(i.name)}" required></div>
+      <div><label>${t("nameTh")}</label><input name="nameTh" value="${esc(i.nameTh)}"></div>
+      <div><label>${t("supplier")}</label><input name="supplier" value="${esc(i.supplier)}"></div>
+    </div>
+    <div class="fields">
+      <div><label>${t("packSize")} *</label><input name="packSize" type="number" step="any" min="0" value="${esc(i.packSize)}"></div>
+      <div><label>${t("unit")}</label><select name="packUnit">${UNIT_LIST.map(u=>`<option ${u===i.packUnit?"selected":""}>${u}</option>`).join("")}</select></div>
+      <div><label>${t("packPrice")} *</label><input name="packPrice" type="number" step="any" min="0" value="${esc(i.packPrice)}"></div>
+      <div><label>${t("yieldPct")}</label><input name="yieldPct" type="number" step="any" min="1" max="100" value="${esc(i.yieldPct)}"></div>
+    </div>
+    <p class="muted" style="font-size:13px;margin:-4px 0 10px">${t("yieldHelp")}</p>
+    <div class="fields"><div><label>${t("allergens")} (gluten, milk, egg, nuts…)</label><input name="allergens" value="${esc(i.allergens)}"></div></div>
+    <div><label>${t("notes")}</label><textarea name="notes">${esc(i.notes)}</textarea></div>
+    <div class="costbox" style="margin-top:12px" id="ingPreview"></div>`,
+    async f => {
+      const v = formData(f, i);
+      if (!v.name.trim() || !(+v.packSize>0)) return t("required");
+      v.packSize=+v.packSize; v.packPrice=+v.packPrice||0; v.yieldPct=+v.yieldPct||100;
+      await dbPut("ingredients", v);
+    },
+    ing ? async () => { await dbDel("ingredients", i.id); } : null
+  );
+  const f = $("#dlg form");
+  const upd = () => { const v = formData(f, i); const c = costPerBase({...v}); $("#ingPreview").innerHTML = `<div class="k"><span>${t("costPerBase")}</span><b>${money(c,4)} / ${UNITS[v.packUnit]?.base}</b></div><div class="k"><span>× 100 ${UNITS[v.packUnit]?.base}</span><span>${money(c*100)}</span></div>`; };
+  f.addEventListener("input", upd); upd();
+}
+
+/* ============================================================
+   Recipes
+   ============================================================ */
+function vRecipes(){
+  const cat = vRecipes.cat || "";
+  const cats = [...new Set(S.recipes.map(r=>r.category).filter(Boolean))].sort();
+  const list = S.recipes.filter(r=>!cat || r.category===cat);
+  $("#view").innerHTML = `
+    <h1>${t("recipes")}</h1><p class="sub">${t("recSub")}</p>
+    <div class="panel">
+      <div class="row" style="margin-bottom:10px">
+        <select id="cat" style="max-width:220px"><option value="">${t("all")}</option>${cats.map(c=>`<option ${c===cat?"selected":""}>${esc(c)}</option>`).join("")}</select>
+        <span class="spacer"></span><button class="btn primary" id="addRec">+ ${t("add")}</button></div>
+      ${list.length ? `<table><thead><tr><th></th><th>${t("name")}</th><th class="hide-sm">${t("category")}</th><th class="num hide-sm">${t("yieldQty")}</th><th class="num hide-sm">${t("batchCost")}</th><th class="num">${t("unitCost")}</th><th class="num hide-sm">${t("sellPrice")}</th><th>${t("actualFC")}</th></tr></thead><tbody>
+      ${list.map(r=>{const c=recipeCost(r); return `<tr class="click" data-open-recipe="${r.id}"><td style="width:52px">${safeImg(r.image)?`<img class="thumb" loading="lazy" alt="" src="${esc(safeImg(r.image))}">`:`<span class="thumb"></span>`}</td><td><b>${esc(r.name)}</b>${c.errors?` <span class="pill bad">!</span>`:""}<div class="muted sm-only" style="font-size:12px">${esc(r.category||"")} · ${num(r.yieldQty)} ${esc(r.yieldUnit||"")}</div></td><td class="hide-sm">${esc(r.category||"")}</td><td class="num hide-sm">${num(r.yieldQty)} ${esc(r.yieldUnit||"")}</td><td class="num hide-sm">${money(c.batch)}</td><td class="num">${money(c.unit)}</td><td class="num hide-sm">${money(r.sellPrice)}</td><td>${fcPill(r,c)}</td></tr>`;}).join("")}
+      </tbody></table>` : `<div class="empty">${t("emptyStart")}<br><br><button class="btn primary" data-add-library>${t("libraryBtn")}</button></div>`}
+    </div>`;
+  bindLibraryButtons();
+  $("#cat").onchange = e => { vRecipes.cat = e.target.value; vRecipes(); };
+  $("#addRec").onclick = () => editRecipe();
+  bindOpeners();
+}
+function bindOpeners(){
+  $$("[data-open-recipe]").forEach(el => el.onclick = () => viewRecipe(byId("recipes", el.dataset.openRecipe)));
+  $$("[data-open-batch]").forEach(el => el.onclick = () => editBatch(byId("batches", el.dataset.openBatch)));
+}
+function costBox(c){
+  return `<div class="costbox">
+    <div class="k"><span>${t("ingCost")}</span><span>${money(c.ingCost)}</span></div>
+    <div class="k"><span>${t("overhead")}</span><span>${money(c.overhead)}</span></div>
+    <div class="k total"><span>${t("batchCost")}</span><span>${money(c.batch)}</span></div>
+    <div class="k"><span>${t("unitCost")} (${num(c.yieldQty)} ${t("units")})</span><b>${money(c.unit)}</b></div>
+    <div class="k"><span>${t("suggested")}</span><span>${money(c.suggested)}</span></div>
+    <div class="k"><span>${t("actualFC")}</span><span>${pct(c.actualFC)}</span></div>
+    <div class="k"><span>${t("margin")}</span><span>${money(c.margin)}</span></div>
+  </div>`;
+}
+function viewRecipe(r){
+  if (!r) return;
+  let mult = 1;
+  const tpl = byId("templates", r.templateId);
+  const body = () => {
+    const c = recipeCost(r, mult);
+    const allergens = [...new Set(c.lines.map(l=>l.ing?.allergens||"").join(",").split(",").map(s=>s.trim()).filter(Boolean))];
+    const img = safeImg(r.image);
+    const src = /^https:\/\//.test(r.imageSource||"") ? r.imageSource : "";
+    return `
+    ${img?`<img class="hero" alt="${esc(r.name)}" src="${esc(img)}">${r.imageCredit||src?`<div class="credit">${esc(r.imageCredit||"")}${src?` · <a href="${esc(src)}" target="_blank" rel="noopener">${t("sourceLink")}</a>`:""}</div>`:""}`:""}
+    <div class="row no-print" style="margin-bottom:10px"><label style="margin:0">${t("scale")}</label><input id="mult" type="number" step="0.25" min="0.25" value="${mult}" style="width:90px"></div>
+    <div class="grid g2">
+      <div>
+        <p class="muted" style="margin-top:0">${esc(r.category||"")} · ${num(c.yieldQty)} ${esc(r.yieldUnit||"")}${+r.portionWeight?` · ${t("standardWeight")} ${num(r.portionWeight)} g`:""}</p>
+        <table class="lines"><thead><tr><th>${t("ingredient")}</th><th class="num">${t("qty")}</th><th class="num">${t("lineCost")}</th><th class="num">${t("share")}</th></tr></thead><tbody>
+        ${c.lines.map(l=>`<tr><td>${esc(l.ing?.name||"?")}${l.error?` <span class="err">${t(l.error)}</span>`:""}</td><td class="num">${num((+l.qty||0)*mult)} ${esc(l.unit)}</td><td class="num">${money(l.cost)}</td><td class="num">${c.ingCost?pct(l.cost/c.ingCost*100):"–"}</td></tr>`).join("")}
+        <tr><td><b>${t("total")}</b></td><td></td><td class="num"><b>${money(c.ingCost)}</b></td><td></td></tr>
+        </tbody></table>
+        ${allergens.length?`<p><b>${t("allergens")}:</b> ${allergens.map(a=>`<span class="pill warn">${esc(a)}</span>`).join(" ")}</p>`:""}
+      </div>
+      <div>${costBox(c)}
+        ${tpl?`<p class="muted" style="font-size:13px">${t("qcTemplate")}: <b>${esc(tpl.name)}</b> (${tpl.items.length})</p>`:""}
+      </div>
+    </div>
+    ${r.method?`<h3>${t("method")}</h3><div style="white-space:pre-wrap">${esc(r.method)}</div>`:""}
+    ${r.shelfLife?`<h3>${t("shelfLife")}</h3><div style="white-space:pre-wrap">${esc(r.shelfLife)}</div>`:""}`;
+  };
+  const dlg = $("#dlg");
+  dlg.innerHTML = `<div class="dlg-h"><h2 style="margin:0">${esc(r.name)}</h2><span class="spacer"></span>
+    <button class="btn sm" id="rPrint">${t("print")}</button><button class="btn sm" id="rDup">${t("duplicate")}</button><button class="btn sm" id="rEdit">${t("edit")}</button><button class="btn sm" id="rClose">✕</button></div>
+    <div class="dlg-b" id="rBody">${body()}</div>`;
+  const bindMult = () => { $("#mult").oninput = e => { const v=+e.target.value; if (v>0){ mult=v; const pos=e.target.selectionStart; $("#rBody").innerHTML = body(); bindMult(); const m=$("#mult"); m.focus(); try{m.setSelectionRange(pos,pos);}catch{} } }; };
+  bindMult();
+  $("#rClose").onclick = () => dlg.close();
+  $("#rPrint").onclick = () => window.print();
+  $("#rEdit").onclick = () => { dlg.close(); editRecipe(r); };
+  $("#rDup").onclick = async () => { const copy = {...structuredClone(r), id:uid(), name:r.name+" (copy)"}; await dbPut("recipes", copy); await loadAll(); dlg.close(); toast(t("saved")); render(); };
+  if (!dlg.open) dlg.showModal();
+}
+function editRecipe(rec){
+  const r = rec ? {image:"", imageCredit:"", ...structuredClone(rec)} : { id:uid(), image:"", imageCredit:"", name:"", category:"", yieldQty:12, yieldUnit:"pcs", portionWeight:"", overheadPct:10, targetFC:30, sellPrice:"", templateId:"", method:"", shelfLife:"", lines:[] };
+  if (!r.lines.length) r.lines.push({ ingredientId:S.ingredients[0]?.id||"", qty:0, unit:S.ingredients[0]?.packUnit||"g" });
+  const lineRow = (l, idx) => `<tr data-idx="${idx}">
+      <td style="width:46%"><select data-k="ingredientId">${S.ingredients.map(i=>`<option value="${i.id}" ${i.id===l.ingredientId?"selected":""}>${esc(i.name)}</option>`).join("")}</select></td>
+      <td><input data-k="qty" type="number" step="any" min="0" value="${esc(l.qty)}"></td>
+      <td><select data-k="unit">${UNIT_LIST.map(u=>`<option ${u===l.unit?"selected":""}>${u}</option>`).join("")}</select></td>
+      <td class="num" data-cost></td>
+      <td><button type="button" class="btn sm danger" data-rm>✕</button></td></tr>`;
+  openDialog(`${rec?t("edit"):t("add")} · ${t("recipe")}`, `
+    <div class="photo-edit">
+      <img id="phPrev" alt="" src="${esc(safeImg(r.image))}" ${safeImg(r.image)?"":"style=\"visibility:hidden\""}>
+      <div style="flex:1;min-width:200px">
+        <label>${t("photoUrl")}</label><input name="image" id="phUrl" value="${esc(/^data:/.test(r.image||"")?"":r.image)}" placeholder="https://">
+        <div class="row" style="margin-top:6px">
+          <label class="btn sm" style="margin:0;color:var(--ink)">📷 ${t("uploadPhoto")}<input type="file" id="phFile" accept="image/*" hidden></label>
+          <button type="button" class="btn sm danger" id="phDel">${t("removePhoto")}</button><span class="muted" id="phMsg" style="font-size:13px"></span>
+        </div>
+        <label style="margin-top:6px">${t("photoCredit")}</label><input name="imageCredit" value="${esc(r.imageCredit)}">
+      </div>
+    </div>
+    <div class="fields">
+      <div style="grid-column:span 2"><label>${t("name")} *</label><input name="name" value="${esc(r.name)}"></div>
+      <div><label>${t("category")}</label><input name="category" list="catList" value="${esc(r.category)}"><datalist id="catList">${[...new Set(S.recipes.map(x=>x.category).filter(Boolean))].map(c=>`<option value="${esc(c)}">`).join("")}</datalist></div>
+      <div><label>${t("qcTemplate")}</label><select name="templateId"><option value="">${t("noTemplate")}</option>${S.templates.map(x=>`<option value="${x.id}" ${x.id===r.templateId?"selected":""}>${esc(x.name)}</option>`).join("")}</select></div>
+    </div>
+    <div class="fields">
+      <div><label>${t("yieldQty")} *</label><input name="yieldQty" type="number" step="any" min="0" value="${esc(r.yieldQty)}"></div>
+      <div><label>${t("yieldUnit")}</label><input name="yieldUnit" value="${esc(r.yieldUnit)}"></div>
+      <div><label>${t("portionWeight")}</label><input name="portionWeight" type="number" step="any" min="0" value="${esc(r.portionWeight)}"></div>
+      <div><label>${t("overheadPct")}</label><input name="overheadPct" type="number" step="any" min="0" value="${esc(r.overheadPct)}"></div>
+      <div><label>${t("targetFC")}</label><input name="targetFC" type="number" step="any" min="0" value="${esc(r.targetFC)}"></div>
+      <div><label>${t("sellPrice")}</label><input name="sellPrice" type="number" step="any" min="0" value="${esc(r.sellPrice)}"></div>
+    </div>
+    <h3>${t("ingredients")}</h3>
+    ${S.ingredients.length?"":`<p class="err">${t("none")} → ${t("ingredients")}</p>`}
+    <table class="lines"><thead><tr><th>${t("ingredient")}</th><th>${t("qty")}</th><th>${t("unit")}</th><th class="num">${t("lineCost")}</th><th></th></tr></thead><tbody id="lines">${r.lines.map(lineRow).join("")}</tbody></table>
+    <button type="button" class="btn sm" id="addLine" style="margin:8px 0 14px">+ ${t("addLine")}</button>
+    <div class="grid g2">
+      <div><label>${t("method")}</label><textarea name="method" style="min-height:140px">${esc(r.method)}</textarea>
+        <label style="margin-top:8px">${t("shelfLife")}</label><textarea name="shelfLife">${esc(r.shelfLife)}</textarea></div>
+      <div id="recPreview"></div>
+    </div>`,
+    async f => {
+      const v = formData(f, r); v.lines = readLines(); v.image = photo;
+      if (!v.name.trim() || !(+v.yieldQty>0)) return t("required");
+      v.lines = v.lines.filter(l=>l.ingredientId && +l.qty>0);
+      for (const k of ["yieldQty","portionWeight","overheadPct","targetFC","sellPrice"]) v[k] = v[k]===""?"":+v[k];
+      await dbPut("recipes", v);
+    },
+    rec ? async () => { await dbDel("recipes", r.id); } : null
+  );
+  const readLines = () => $$("#lines tr").map(tr => ({ ingredientId: $("[data-k=ingredientId]",tr).value, qty: +$("[data-k=qty]",tr).value||0, unit: $("[data-k=unit]",tr).value }));
+  const upd = () => {
+    const v = formData($("#dlg form"), r); v.lines = readLines();
+    const c = recipeCost(v);
+    $$("#lines tr").forEach((tr,i)=>{ const l=c.lines[i]; $("[data-cost]",tr).innerHTML = l.error?`<span class="err">${t(l.error)}</span>`:money(l.cost); });
+    $("#recPreview").innerHTML = costBox(c);
+  };
+  let photo = r.image || "";
+  const showPhoto = () => { const u = safeImg(photo); const im = $("#phPrev"); im.src = u; im.style.visibility = u ? "visible" : "hidden"; };
+  $("#phUrl").addEventListener("input", e => { photo = e.target.value.trim(); showPhoto(); });
+  $("#phDel").onclick = () => { photo = ""; $("#phUrl").value = ""; showPhoto(); };
+  $("#phFile").onchange = async e => {
+    const file = e.target.files[0]; if (!file) return;
+    $("#phMsg").textContent = t("uploading");
+    try { photo = await savePhoto(file, r.id); $("#phUrl").value = /^https:/.test(photo) ? photo : ""; showPhoto(); $("#phMsg").textContent = ""; }
+    catch(err){ $("#phMsg").textContent = err.message; }
+    e.target.value = "";
+  };
+  const tb = $("#lines");
+  tb.addEventListener("change", e => { // auto-set unit to ingredient's unit family when ingredient changes
+    if (e.target.dataset.k==="ingredientId") { const ing=byId("ingredients",e.target.value); const us=$("[data-k=unit]", e.target.closest("tr")); if (ing && UNITS[us.value].base!==UNITS[ing.packUnit].base) us.value = UNITS[ing.packUnit].base; }
+    upd();
+  });
+  tb.addEventListener("click", e => { if (e.target.closest("[data-rm]")) { e.target.closest("tr").remove(); upd(); } });
+  $("#addLine").onclick = () => { const ing=S.ingredients[0]; tb.insertAdjacentHTML("beforeend", lineRow({ingredientId:ing?.id||"",qty:0,unit:ing?UNITS[ing.packUnit].base:"g"}, tb.children.length)); upd(); };
+  $("#dlg form").addEventListener("input", upd); upd();
+}
+
+/* ============================================================
+   Production batches & QC
+   ============================================================ */
+function batchTable(list){
+  if (!list.length) return `<div class="empty">${t("none")}</div>`;
+  return `<table><thead><tr><th>${t("date")}</th><th>${t("recipe")}</th><th class="num">${t("goodUnits")}</th><th class="num">${t("actualUnitCost")}</th><th>${t("result")}</th></tr></thead><tbody>
+  ${list.map(b=>{const e=batchEval(b); return `<tr class="click" data-open-batch="${b.id}"><td>${esc(b.date)}</td><td>${esc(e.r?.name||"?")}${b.lot?` <span class="muted">#${esc(b.lot)}</span>`:""}</td><td class="num">${num(e.good)} / ${num(b.produced)}</td><td class="num">${money(e.actualUnit)}</td><td>${e.ok?`<span class="pill ok">${t("pass")}</span>`:`<span class="pill bad">${t("fail")}</span>`} ${e.score!==null?`<span class="muted">${pct(e.score,0)}</span>`:""}</td></tr>`;}).join("")}
+  </tbody></table>`;
+}
+function vBatches(){
+  const rid = vBatches.rid || "";
+  const list = S.batches.filter(b=>!rid||b.recipeId===rid);
+  $("#view").innerHTML = `
+    <h1>${t("batches")}</h1><p class="sub">${t("batSub")}</p>
+    <div class="panel">
+      <div class="row" style="margin-bottom:10px"><select id="rid" style="max-width:260px"><option value="">${t("all")}</option>${S.recipes.map(r=>`<option value="${r.id}" ${r.id===rid?"selected":""}>${esc(r.name)}</option>`).join("")}</select>
+      <span class="spacer"></span><button class="btn primary" id="addBat" ${S.recipes.length?"":"disabled"}>+ ${t("newBatch")}</button></div>
+      ${batchTable(list)}
+    </div>`;
+  $("#rid").onchange = e => { vBatches.rid = e.target.value; vBatches(); };
+  $("#addBat").onclick = () => editBatch();
+  bindOpeners();
+}
+function editBatch(bat){
+  const b = bat ? structuredClone(bat) : { id:uid(), date:today(), lot:"", recipeId:vBatches.rid||S.recipes[0]?.id||"", multiplier:1, produced:"", rejected:0, avgWeight:"", coreTemp:"", inspector:currentUser?.email||"", notes:"", results:{} };
+  openDialog(`${t("batches")}`, `
+    <div class="fields">
+      <div><label>${t("date")}</label><input name="date" type="date" value="${esc(b.date)}"></div>
+      <div><label>Lot #</label><input name="lot" value="${esc(b.lot)}"></div>
+      <div style="grid-column:span 2"><label>${t("recipe")} *</label><select name="recipeId">${S.recipes.map(r=>`<option value="${r.id}" ${r.id===b.recipeId?"selected":""}>${esc(r.name)}</option>`).join("")}</select></div>
+    </div>
+    <div class="fields">
+      <div><label>${t("multiplier")}</label><input name="multiplier" type="number" step="0.25" min="0.25" value="${esc(b.multiplier)}"></div>
+      <div><label>${t("produced")}</label><input name="produced" type="number" min="0" value="${esc(b.produced)}"></div>
+      <div><label>${t("rejected")}</label><input name="rejected" type="number" min="0" value="${esc(b.rejected)}"></div>
+      <div><label>${t("avgWeight")}</label><input name="avgWeight" type="number" step="any" min="0" value="${esc(b.avgWeight)}"></div>
+      <div><label>${t("coreTemp")}</label><input name="coreTemp" type="number" step="any" value="${esc(b.coreTemp)}"></div>
+      <div><label>${t("inspector")}</label><input name="inspector" value="${esc(b.inspector)}"></div>
+    </div>
+    <div class="grid g2">
+      <div><h3>${t("checklistItems")}</h3><div id="checks"></div></div>
+      <div><h3>${t("result")}</h3><div id="batPreview"></div><label style="margin-top:10px">${t("notes")}</label><textarea name="notes">${esc(b.notes)}</textarea></div>
+    </div>`,
+    async f => {
+      const v = formData(f, b); v.results = b.results;
+      if (!v.recipeId) return t("required");
+      for (const k of ["multiplier","produced","rejected","avgWeight","coreTemp"]) v[k] = v[k]===""?"":+v[k];
+      await dbPut("batches", v);
+    },
+    bat ? async () => { await dbDel("batches", b.id); } : null
+  );
+  const f = $("#dlg form");
+  const renderChecks = () => {
+    const r = byId("recipes", f.recipeId.value); const tpl = r && byId("templates", r.templateId);
+    $("#checks").innerHTML = tpl ? tpl.items.map(it=>{ const v=b.results[it.id]||""; return `<div class="check"><div class="t">${esc(it.text)} ${it.critical?`<span class="pill bad">${t("critical")}</span>`:""}</div>
+      <div class="seg" data-item="${it.id}">${["pass","fail","na"].map(s=>`<button type="button" data-s="${s}" class="${s} ${v===s?"on":""}">${t(s)}</button>`).join("")}</div></div>`; }).join("") + (+tpl.weightTol?`<p class="muted" style="font-size:13px">${t("weightTol")}: ${num(tpl.weightTol)}% · ${t("standardWeight")}: ${num(r.portionWeight)||"–"} g</p>`:"")
+      : `<p class="muted">${t("noTemplate")}</p>`;
+  };
+  const upd = () => {
+    const v = formData(f, b); v.results = b.results;
+    const e = batchEval(v);
+    $("#batPreview").innerHTML = `<div class="costbox">
+      <div class="k"><span>${t("status")}</span>${e.ok?`<span class="pill ok">${t("pass")}</span>`:`<span class="pill bad">${t("fail")}</span>`}</div>
+      ${e.critFail?`<div class="k err"><span>${t("criticalFail")}</span></div>`:""}
+      <div class="k"><span>${t("pass")} / ${t("fail")}</span><span>${e.pass} / ${e.fail}${e.score!==null?` (${pct(e.score,0)})`:""}</span></div>
+      <div class="k"><span>${t("weightDev")}</span><span class="${e.weightOk?"":"err"}">${e.dev===null?"–":(e.dev>0?"+":"")+pct(e.dev)}</span></div>
+      <div class="k total"><span>${t("batchCost")}</span><span>${money(e.rc?.batch)}</span></div>
+      <div class="k"><span>${t("goodUnits")}</span><span>${num(e.good)}</span></div>
+      <div class="k"><span>${t("unitCost")} (std)</span><span>${money(e.rc?.unit)}</span></div>
+      <div class="k"><span>${t("actualUnitCost")}</span><b>${money(e.actualUnit)}</b></div></div>`;
+  };
+  $("#checks").addEventListener("click", e => { const btn=e.target.closest("[data-s]"); if(!btn) return; const id=btn.closest("[data-item]").dataset.item; b.results[id] = b.results[id]===btn.dataset.s ? "" : btn.dataset.s; renderChecks(); upd(); });
+  f.recipeId.addEventListener("change", () => { b.results = {}; renderChecks(); });
+  f.addEventListener("input", upd); f.addEventListener("change", upd);
+  renderChecks(); upd();
+}
+
+/* ============================================================
+   QC checklist templates
+   ============================================================ */
+function vChecklists(){
+  $("#view").innerHTML = `
+    <h1>${t("checklists")}</h1><p class="sub">${t("clSub")}</p>
+    <div class="row" style="margin-bottom:12px"><span class="spacer"></span><button class="btn primary" id="addTpl">+ ${t("add")}</button></div>
+    <div class="grid g2">${S.templates.length ? S.templates.map(x=>`
+      <div class="panel"><div class="row"><h2 style="margin:0">${esc(x.name)}</h2><span class="spacer"></span><button class="btn sm" data-edit-tpl="${x.id}">${t("edit")}</button></div>
+      <p class="muted" style="font-size:13px">${x.items.length} · ${t("critical")}: ${x.items.filter(i=>i.critical).length}${+x.weightTol?` · ${t("weightTol")}: ${num(x.weightTol)}%`:""} · ${t("recipes")}: ${S.recipes.filter(r=>r.templateId===x.id).length}</p>
+      <ol style="margin:0;padding-left:20px">${x.items.map(i=>`<li>${esc(i.text)} ${i.critical?`<span class="pill bad">${t("critical")}</span>`:""}</li>`).join("")}</ol></div>`).join("") : `<div class="panel empty">${t("none")}</div>`}</div>`;
+  $("#addTpl").onclick = () => editTemplate();
+  $$("[data-edit-tpl]").forEach(b => b.onclick = () => editTemplate(byId("templates", b.dataset.editTpl)));
+}
+function editTemplate(tp){
+  const x = tp ? structuredClone(tp) : { id:uid(), name:"", weightTol:5, items:[{id:uid(), text:"", critical:false}] };
+  const row = it => `<tr data-id="${it.id}"><td><input data-k="text" value="${esc(it.text)}"></td><td style="width:90px;text-align:center"><input type="checkbox" data-k="critical" ${it.critical?"checked":""} style="width:auto"></td><td style="width:40px"><button type="button" class="btn sm danger" data-rm>✕</button></td></tr>`;
+  openDialog(`${tp?t("edit"):t("add")} · ${t("checklists")}`, `
+    <div class="fields"><div style="grid-column:span 2"><label>${t("name")} *</label><input name="name" value="${esc(x.name)}"></div>
+    <div><label>${t("weightTol")}</label><input name="weightTol" type="number" step="any" min="0" value="${esc(x.weightTol)}"></div></div>
+    <table class="lines"><thead><tr><th>${t("item")}</th><th style="text-align:center">${t("critical")}</th><th></th></tr></thead><tbody id="items">${x.items.map(row).join("")}</tbody></table>
+    <button type="button" class="btn sm" id="addItem" style="margin-top:8px">+ ${t("addItem")}</button>`,
+    async f => {
+      const v = formData(f, x); v.weightTol = +v.weightTol||0;
+      v.items = $$("#items tr").map(tr=>({ id:tr.dataset.id, text:$("[data-k=text]",tr).value.trim(), critical:$("[data-k=critical]",tr).checked })).filter(i=>i.text);
+      if (!v.name.trim() || !v.items.length) return t("required");
+      await dbPut("templates", v);
+    },
+    tp ? async () => { await dbDel("templates", x.id); for (const r of S.recipes.filter(r=>r.templateId===x.id)) await dbPut("recipes", {...r, templateId:""}); } : null
+  );
+  $("#items").addEventListener("click", e => { if (e.target.closest("[data-rm]")) e.target.closest("tr").remove(); });
+  $("#addItem").onclick = () => $("#items").insertAdjacentHTML("beforeend", row({id:uid(),text:"",critical:false}));
+}
+
+/* ============================================================
+   Data & settings
+   ============================================================ */
+function vData(){
+  $("#view").innerHTML = `
+    <h1>${t("data")}</h1><p class="sub">${REMOTE?t("sharedMode"):t("dataSub")}</p>
+    <div class="grid g2">
+      <div class="panel"><h2>${t("library")}</h2>
+        <p class="muted" style="font-size:14px">Brigadeiro, Arroz con Leche, Mug Cake, Shortbread, Croissants, Victoria Sponge, Madeleines, Churros, Dorayaki, Khanom Krok… + 12 glazes, frostings &amp; fillings.</p>
+        <button class="btn primary" data-add-library>${t("libraryBtn")}</button>
+        <p class="muted" id="libMsg" style="font-size:13px"></p>
+      </div>
+      <div class="panel"><h2>${t("data")}</h2>
+        <div class="row" style="gap:8px">
+          <button class="btn" id="expJson">⬇ ${t("exportJson")}</button>
+          <button class="btn" id="expCsv">⬇ ${t("exportCsv")}</button>
+        </div>
+        <div class="row" style="gap:8px;margin-top:8px">
+          <label class="btn" style="margin:0;color:var(--ink);font-size:15px">⬆ ${t("mergeJson")}<input type="file" id="mergeJson" accept="application/json,.json" hidden></label>
+          <label class="btn" style="margin:0;color:var(--ink);font-size:15px">⬆ ${t("replaceJson")}<input type="file" id="impJson" accept="application/json,.json" hidden></label>
+        </div>
+        <hr style="border:0;border-top:1px solid var(--line);margin:16px 0">
+        <div class="row"><button class="btn" id="sample">${t("loadSample")}</button><button class="btn danger" id="wipe">${t("wipe")}</button></div>
+      </div>
+      <div class="panel"><h2>Settings</h2>
+        <div class="fields"><div><label>${t("currency")}</label><input id="cur" value="${esc(S.settings.currency)}" maxlength="4"></div></div>
+        <p class="muted" style="font-size:13px">${REMOTE?"Supabase":"IndexedDB"} · ${S.ingredients.length} ${t("ingredients").toLowerCase()} · ${S.recipes.length} ${t("recipes").toLowerCase()} · ${S.templates.length} ${t("checklists").toLowerCase()} · ${S.batches.length} ${t("batches").toLowerCase()}</p>
+      </div>
+    </div>`;
+  bindLibraryButtons();
+  $("#cur").onchange = async e => { S.settings = {...S.settings, id:"app", currency:e.target.value||"$"}; await dbPut("settings", S.settings); toast(t("saved")); };
+  $("#expJson").onclick = () => download(`pastry-costing-backup-${today()}.json`, JSON.stringify({app:"pastry-costing-qc", version:1, exported:new Date().toISOString(), ingredients:S.ingredients, recipes:S.recipes, templates:S.templates, batches:S.batches, settings:S.settings}, null, 2), "application/json");
+  const readBackup = async file => { const d = JSON.parse(await file.text()); if (d.app!=="pastry-costing-qc" || !Array.isArray(d.recipes)) throw new Error("Invalid file"); return d; };
+  $("#mergeJson").onchange = async e => {
+    const file = e.target.files[0]; e.target.value = ""; if (!file) return;
+    try { const r = await mergeData(await readBackup(file)); toast(mergeSummary(r)); } catch(err){ alert(err.message); }
+  };
+  $("#impJson").onchange = async e => {
+    const file = e.target.files[0]; e.target.value = ""; if (!file) return;
+    try { const d = await readBackup(file); if (!confirm(t("confirmImport"))) return; await replaceAll(d); toast(t("imported")); } catch(err){ alert(err.message); }
+  };
+  $("#expCsv").onclick = () => {
+    const rows = [["Recipe","Category","Yield","Unit","Ingredient cost","Overhead","Batch cost","Cost per unit","Selling price","Food cost %","Suggested price"]];
+    for (const r of S.recipes){ const c=recipeCost(r); rows.push([r.name,r.category||"",r.yieldQty,r.yieldUnit||"",c.ingCost.toFixed(2),c.overhead.toFixed(2),c.batch.toFixed(2),c.unit.toFixed(2),r.sellPrice||"",c.actualFC===null?"":c.actualFC.toFixed(1),c.suggested.toFixed(2)]); }
+    download(`recipe-costs-${today()}.csv`, "\ufeff"+rows.map(r=>r.map(v=>`"${String(v).replace(/"/g,'""')}"`).join(",")).join("\n"), "text/csv");
+  };
+  $("#sample").onclick = async () => { const r = await mergeData(sampleData(), {updatePrices:false}); toast(mergeSummary(r)); };
+  $("#wipe").onclick = async () => { if (!confirm(t("confirmWipe"))) return; await replaceAll({ingredients:[],recipes:[],templates:[],batches:[]}); toast(t("deleted")); };
+}
+async function replaceAll(d){
+  for (const s of ["ingredients","recipes","templates","batches"]) { await dbClear(s); await dbPutMany(s, d[s]||[]); }
+  if (d.settings) { S.settings = {...d.settings, id:"app"}; await dbPut("settings", S.settings); }
+  await loadAll(); render();
+}
+/* Merge another data set into the current one without deleting anything.
+   Ingredients and checklists are matched by name (case-insensitive); a matching ingredient gets the new prices.
+   Recipes with a name that already exists are skipped, so staff edits are never overwritten. */
+async function mergeData(d, {updatePrices=true} = {}){
+  await loadAll();
+  const key = x => String(x||"").trim().toLowerCase();
+  const res = { ingAdded:0, ingUpdated:0, tplAdded:0, recAdded:0, recSkipped:0 };
+  const ingMap = {}, tplMap = {};
+  const ingOut = [], tplOut = [], recOut = [];
+  for (const i of d.ingredients||[]) {
+    const ex = S.ingredients.find(x => x.id===i.id || key(x.name)===key(i.name));
+    if (ex) {
+      ingMap[i.id] = ex.id;
+      if (updatePrices) { ingOut.push({...ex, packSize:i.packSize, packUnit:i.packUnit, packPrice:i.packPrice, supplier:i.supplier||ex.supplier, nameTh:ex.nameTh||i.nameTh||"", notes:i.notes||ex.notes}); res.ingUpdated++; }
+    } else { ingMap[i.id] = i.id; ingOut.push(i); res.ingAdded++; }
+  }
+  for (const x of d.templates||[]) {
+    const ex = S.templates.find(y => y.id===x.id || key(y.name)===key(x.name));
+    if (ex) tplMap[x.id] = ex.id; else { tplMap[x.id] = x.id; tplOut.push(x); res.tplAdded++; }
+  }
+  for (const r of d.recipes||[]) {
+    if (S.recipes.some(y => y.id===r.id || key(y.name)===key(r.name))) { res.recSkipped++; continue; }
+    recOut.push({...r, templateId: tplMap[r.templateId] ?? r.templateId, lines:(r.lines||[]).map(l => ({...l, ingredientId: ingMap[l.ingredientId] ?? l.ingredientId}))});
+    res.recAdded++;
+  }
+  const recIds = new Set([...S.recipes.map(r=>r.id), ...recOut.map(r=>r.id)]);
+  const batOut = (d.batches||[]).filter(b => recIds.has(b.recipeId) && !S.batches.some(x=>x.id===b.id));
+  await dbPutMany("ingredients", ingOut); await dbPutMany("templates", tplOut); await dbPutMany("recipes", recOut); await dbPutMany("batches", batOut);
+  await loadAll(); render();
+  return res;
+}
+const mergeSummary = r => `${t("libraryDone")}: ${r.recAdded} ${t("recipes").toLowerCase()}, ${r.ingAdded} ${t("ingredients").toLowerCase()}` + (r.ingUpdated?` · ${r.ingUpdated} ${t("updated")}`:"") + (r.recSkipped?` · ${r.recSkipped} ${t("skipped")}`:"");
+function bindLibraryButtons(){
+  $$("[data-add-library]").forEach(b => b.onclick = async () => {
+    b.disabled = true; const old = b.textContent; b.textContent = t("working");
+    try {
+      const d = await fetch("library/library.json", {cache:"no-cache"}).then(r => { if (!r.ok) throw new Error("library.json: HTTP "+r.status); return r.json(); });
+      const r = await mergeData(d); const msg = mergeSummary(r); toast(msg); const m = $("#libMsg"); if (m) m.textContent = msg;
+    } catch(err){ alert(err.message); }
+    finally { b.disabled = false; b.textContent = old; }
+  });
+}
+
+/* ============================================================
+   Generic dialog / form
+   ============================================================ */
+function formData(form, base){
+  const v = {...base};
+  for (const el of form.elements) if (el.name) v[el.name] = el.type==="checkbox" ? el.checked : el.value;
+  return v;
+}
+function openDialog(title, inner, onSave, onDelete){
+  const dlg = $("#dlg");
+  dlg.innerHTML = `<form method="dialog" novalidate>
+    <div class="dlg-h"><h2 style="margin:0">${title}</h2><span class="spacer"></span><button type="button" class="btn sm" data-x>✕</button></div>
+    <div class="dlg-b">${inner}<p class="err" id="formErr"></p></div>
+    <div class="dlg-f">${onDelete?`<button type="button" class="btn danger" data-del style="margin-right:auto">${t("del")}</button>`:""}<button type="button" class="btn" data-x>${t("cancel")}</button><button type="submit" class="btn primary">${t("save")}</button></div></form>`;
+  const f = $("form", dlg);
+  $$("[data-x]", dlg).forEach(b=>b.onclick=()=>dlg.close());
+  f.onsubmit = async e => {
+    e.preventDefault();
+    const btn = $("button[type=submit]", f); btn.disabled = true;
+    try {
+      const err = await onSave(f);
+      if (err) { $("#formErr").textContent = err; return; }
+      await loadAll(); dlg.close(); toast(t("saved")); render();
+    } catch(ex){ $("#formErr").textContent = ex.message; }
+    finally { btn.disabled = false; }
+  };
+  if (onDelete) $("[data-del]", dlg).onclick = async () => {
+    if (!confirm(t("confirmDel"))) return;
+    try { await onDelete(); await loadAll(); dlg.close(); toast(t("deleted")); render(); } catch(ex){ $("#formErr").textContent = ex.message; }
+  };
+  if (!dlg.open) dlg.showModal();
+}
+
+/* ============================================================
+   Sample data (Canadian bakery pricing, CAD)
+   ============================================================ */
+function sampleData(){
+  const I = (name, packSize, packUnit, packPrice, yieldPct, allergens, supplier) => ({ id:uid(), name, packSize, packUnit, packPrice, yieldPct, allergens, supplier, notes:"" });
+  const ing = {
+    flourAP: I("All-purpose flour","10","kg",18.50,100,"gluten","Robin Hood"),
+    flourBread: I("Bread flour (T55)","20","kg",32.00,100,"gluten","Rogers"),
+    butter: I("Unsalted butter 82%","454","g",6.99,100,"milk","Lactantia"),
+    sugar: I("Granulated sugar","4","kg",7.49,100,"","Redpath"),
+    eggs: I("Eggs, large (30)","30","pcs",11.99,100,"egg","Burnbrae"),
+    milk: I("Whole milk 3.25%","4","l",6.79,100,"milk",""),
+    cream: I("Whipping cream 35%","1","l",7.49,100,"milk",""),
+    yeast: I("Instant yeast","500","g",8.99,100,"",""),
+    salt: I("Fine salt","1","kg",2.49,100,"",""),
+    vanilla: I("Vanilla bean paste","100","ml",19.99,100,"",""),
+    rice: I("Glutinous rice flour","400","g",1.89,100,"","T&T"),
+    tapioca: I("Tapioca starch","400","g",1.69,100,"","T&T"),
+    coconut: I("Coconut milk","400","ml",2.49,100,"","Aroy-D"),
+    pandan: I("Pandan leaves","100","g",2.99,70,"","T&T"),
+    mango: I("Ataulfo mango","1","kg",4.99,65,"",""),
+    choc: I("Chocolate batons 44%","1.6","kg",39.90,100,"milk, soy","Cacao Barry"),
+    sticky: I("Sticky rice","2","kg",6.99,100,"",""),
+  };
+  const tpl = {
+    vien: { id:uid(), name:"Viennoiserie / laminated dough", weightTol:5, items:[
+      "Even golden-brown colour, no burnt edges","Clear lamination layers visible in cross-section (honeycomb)","Uniform size & shape across the tray","Crisp shell, tender open crumb","Butter flavour, no raw dough taste","Product cooled < 21°C within 2 h before packing","Allergen label present (gluten, milk, egg)","Hands, tools and surfaces sanitized; hair covered"
+    ].map((text,i)=>({id:uid(), text, critical:i>=5})) },
+    thai: { id:uid(), name:"Thai dessert (coconut / steamed) · ขนมไทย", weightTol:8, items:[
+      "Distinct, even layers · ชั้นสวยสม่ำเสมอ","Bright natural pandan colour · สีใบเตยธรรมชาติ","Soft, chewy, not sticky to touch · นุ่มเหนียว ไม่ติดมือ","Balanced sweetness & coconut aroma · หวานพอดี หอมกะทิ","Coconut cream kept ≤ 4°C before use · เก็บกะทิไม่เกิน 4°C","Sold within shelf life (24 h, room temp) · จำหน่ายภายในอายุ","Allergen & date label · ฉลากวันผลิต/หมดอายุ"
+    ].map((text,i)=>({id:uid(), text, critical:i>=4})) },
+    cust: { id:uid(), name:"Custards & cream desserts", weightTol:5, items:[
+      "Smooth texture, no curdling or bubbles","Even caramelized top, no burnt spots","Set correctly — gentle wobble in centre","Custard cooked to ≥ 72°C core","Held ≤ 4°C until service","Allergen label (milk, egg)"
+    ].map((text,i)=>({id:uid(), text, critical:i>=3})) },
+  };
+  const L = (i,qty,unit) => ({ ingredientId:i.id, qty, unit });
+  const recipes = [
+    { id:uid(), name:"Butter Croissant", category:"Viennoiserie", yieldQty:24, yieldUnit:"pcs", portionWeight:70, overheadPct:12, targetFC:28, sellPrice:4.25, templateId:tpl.vien.id,
+      lines:[L(ing.flourBread,1000,"g"),L(ing.butter,560,"g"),L(ing.milk,280,"ml"),L(ing.sugar,120,"g"),L(ing.yeast,12,"g"),L(ing.salt,20,"g"),L(ing.eggs,2,"pcs")],
+      method:"1. Mix détrempe, rest overnight at 4°C.\n2. Lock in butter block; 1 double + 1 single fold, chilling 30 min between.\n3. Sheet to 4 mm, cut 9×25 cm triangles, roll.\n4. Proof 2–2.5 h at 26°C / 75% RH.\n5. Egg wash, bake 190°C convection 16–18 min.",
+      shelfLife:"Best same day. Room temp 24 h, freeze unbaked up to 4 weeks." },
+    { id:uid(), name:"Pain au Chocolat", category:"Viennoiserie", yieldQty:24, yieldUnit:"pcs", portionWeight:75, overheadPct:12, targetFC:28, sellPrice:4.75, templateId:tpl.vien.id,
+      lines:[L(ing.flourBread,1000,"g"),L(ing.butter,560,"g"),L(ing.milk,280,"ml"),L(ing.sugar,120,"g"),L(ing.yeast,12,"g"),L(ing.salt,20,"g"),L(ing.choc,260,"g"),L(ing.eggs,2,"pcs")],
+      method:"Same dough as croissant. Cut 8×15 cm rectangles, 2 batons each.", shelfLife:"Same as croissant." },
+    { id:uid(), name:"Vanilla Crème Brûlée", category:"Custards", yieldQty:10, yieldUnit:"ramekins", portionWeight:120, overheadPct:8, targetFC:25, sellPrice:9.00, templateId:tpl.cust.id,
+      lines:[L(ing.cream,1000,"ml"),L(ing.eggs,10,"pcs"),L(ing.sugar,180,"g"),L(ing.vanilla,10,"ml")],
+      method:"1. Heat cream with vanilla to 80°C.\n2. Temper into yolks + sugar; strain.\n3. Bake in water bath 150°C 35–40 min to 80°C core.\n4. Chill ≥ 4 h. Torch sugar to order.",
+      shelfLife:"Refrigerated ≤ 4°C, 3 days (uncaramelized)." },
+    { id:uid(), name:"Khanom Chan (Pandan Layer Cake) · ขนมชั้น", category:"Thai desserts", yieldQty:36, yieldUnit:"pcs", portionWeight:40, overheadPct:10, targetFC:30, sellPrice:1.75, templateId:tpl.thai.id,
+      lines:[L(ing.tapioca,300,"g"),L(ing.rice,60,"g"),L(ing.coconut,800,"ml"),L(ing.sugar,350,"g"),L(ing.pandan,60,"g"),L(ing.salt,3,"g")],
+      method:"1. Blend pandan with 100 ml water, strain juice.\n2. Mix starches, sugar, coconut milk; divide into plain & pandan batters.\n3. Steam 9 layers, 5 min each, alternating colours.\n4. Cool completely 4 h before cutting with oiled knife.",
+      shelfLife:"Room temperature 24 h. Do not refrigerate (hardens)." },
+    { id:uid(), name:"Mango Sticky Rice · ข้าวเหนียวมะม่วง", category:"Thai desserts", yieldQty:8, yieldUnit:"plates", portionWeight:220, overheadPct:15, targetFC:30, sellPrice:8.50, templateId:tpl.thai.id,
+      lines:[L(ing.sticky,500,"g"),L(ing.coconut,800,"ml"),L(ing.sugar,150,"g"),L(ing.salt,8,"g"),L(ing.mango,800,"g"),L(ing.pandan,10,"g")],
+      method:"1. Soak rice 4 h, steam 25 min with pandan.\n2. Fold in warm sweet coconut sauce, rest 20 min.\n3. Serve with sliced mango and salted coconut cream topping.",
+      shelfLife:"Serve same day. Keep coconut topping ≤ 4°C." },
+  ];
+  const d0 = Date.now(), day = 864e5;
+  const mkRes = (tp, failIdx=[]) => Object.fromEntries(tp.items.map((it,i)=>[it.id, failIdx.includes(i)?"fail":"pass"]));
+  const batches = [
+    { id:uid(), date:new Date(d0-1*day).toISOString().slice(0,10), lot:"CR-1219", recipeId:recipes[0].id, multiplier:2, produced:48, rejected:3, avgWeight:71, coreTemp:20, inspector:"Pastry Chef", notes:"3 pcs over-proofed, uneven shape.", results:mkRes(tpl.vien,[2]) },
+    { id:uid(), date:new Date(d0-2*day).toISOString().slice(0,10), lot:"KC-1218", recipeId:recipes[3].id, multiplier:1, produced:36, rejected:0, avgWeight:41, coreTemp:"", inspector:"Pastry Chef", notes:"", results:mkRes(tpl.thai) },
+    { id:uid(), date:new Date(d0-3*day).toISOString().slice(0,10), lot:"CB-1217", recipeId:recipes[2].id, multiplier:1, produced:10, rejected:1, avgWeight:118, coreTemp:3, inspector:"Pastry Chef", notes:"1 ramekin cracked.", results:mkRes(tpl.cust) },
+    { id:uid(), date:new Date(d0-4*day).toISOString().slice(0,10), lot:"CR-1216", recipeId:recipes[0].id, multiplier:1, produced:24, rejected:6, avgWeight:63, coreTemp:26, inspector:"Pastry Chef", notes:"Butter broke during lamination (kitchen too warm). Cooling not achieved before packing.", results:mkRes(tpl.vien,[1,3,5]) },
+  ];
+  return { ingredients:Object.values(ing), recipes, templates:Object.values(tpl), batches, settings:{ id:"app", currency:"$" } };
+}
+
+/* ============================================================
+   Boot
+   ============================================================ */
+/* Wrap every table in a horizontal scroller so wide tables work on phones */
+new MutationObserver(() => {
+  for (const tb of document.querySelectorAll("table:not([data-w])")) {
+    tb.dataset.w = "1";
+    if (!tb.parentElement.classList.contains("scroll")) { const w = document.createElement("div"); w.className = "scroll"; tb.replaceWith(w); w.appendChild(tb); }
+  }
+}).observe(document.body, { childList:true, subtree:true });
+
+function vLogin(msg=""){
+  renderChrome(); $("#nav").innerHTML = "";
+  $("#view").innerHTML = `<div class="panel login"><h1>${t("signIn")}</h1><p class="sub">${t("signInSub")}</p>
+    <form id="loginForm" novalidate>
+      <div style="margin-bottom:10px"><label for="lEmail">${t("email")}</label><input id="lEmail" type="email" autocomplete="username" required></div>
+      <div style="margin-bottom:12px"><label for="lPass">${t("password")}</label><input id="lPass" type="password" autocomplete="current-password" required></div>
+      <p class="err" id="lErr">${esc(msg)}</p>
+      <button class="btn primary" type="submit" style="width:100%">${t("signIn")}</button>
+    </form></div>`;
+  $("#loginForm").onsubmit = async e => {
+    e.preventDefault(); const btn = $("#loginForm button"); btn.disabled = true;
+    const { data, error } = await sb.auth.signInWithPassword({ email:$("#lEmail").value.trim(), password:$("#lPass").value });
+    btn.disabled = false;
+    if (error) { $("#lErr").textContent = `${t("signInErr")}: ${error.message}`; return; }
+    currentUser = data.user; await startApp();
+  };
+}
+
+/* Live updates: when another staff member saves, refresh. Wait while a dialog is open so nobody loses what they are typing. */
+let pendingRefresh = false, refreshTimer = null;
+function scheduleRefresh(){
+  clearTimeout(refreshTimer);
+  refreshTimer = setTimeout(async () => {
+    if ($("#dlg").open) { pendingRefresh = true; return; }
+    pendingRefresh = false; await loadAll(); render();
+  }, 400);
+}
+$("#dlg").addEventListener("close", () => { if (pendingRefresh) scheduleRefresh(); });
+document.addEventListener("visibilitychange", () => { if (REMOTE && currentUser && document.visibilityState === "visible") scheduleRefresh(); });
+
+let started = false;
+async function startApp(){
+  if (started) return; started = true;
+  $("#view").innerHTML = `<div class="empty">${t("working")}</div>`;
+  await loadAll();
+  if (REMOTE) {
+    sb.channel("db-changes")
+      .on("postgres_changes", { event:"*", schema:"public" }, () => scheduleRefresh())
+      .subscribe();
+  } else if (!S.ingredients.length && !S.recipes.length && !localStorage.getItem("pcqc-seeded")) {
+    localStorage.setItem("pcqc-seeded","1"); await replaceAll(sampleData());
+  }
+  render();
+}
+
+(async function(){
+  try {
+    if (REMOTE) {
+      sb = window.supabase.createClient(CFG.supabaseUrl, CFG.supabaseKey, { auth:{ persistSession:true, autoRefreshToken:true } });
+      const { data } = await sb.auth.getSession();
+      currentUser = data.session?.user || null;
+      sb.auth.onAuthStateChange((ev, session) => { if (ev === "SIGNED_OUT") { currentUser = null; started = false; vLogin(); } });
+      if (!currentUser) return vLogin();
+    } else {
+      db = await openDB();
+    }
+    await startApp();
+  } catch(e){ $("#view").innerHTML = `<div class="panel err">Database error: ${esc(e.message)}</div>`; }
+})();
+</script>
+</body>
+</html>

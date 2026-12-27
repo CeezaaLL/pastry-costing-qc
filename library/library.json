@@ -1,0 +1,1774 @@
+{
+ "app": "pastry-costing-qc",
+ "version": 1,
+ "kind": "library",
+ "name": "World pantry desserts, pastries, glazes & fillings (27)",
+ "priceSource": "Canada_Pantry_Dessert_Ingredient_Prices_2026.xlsx (CAD)",
+ "ingredients": [
+  {
+   "id": "lib-ing-flour",
+   "name": "All-Purpose Flour",
+   "nameTh": "แป้งสาลีอเนกประสงค์",
+   "supplier": "Walmart / No Frills",
+   "packSize": 2500,
+   "packUnit": "g",
+   "packPrice": 4.47,
+   "yieldPct": 100,
+   "allergens": "gluten",
+   "notes": "2.5 kg bag · Canada retail price 2026 (CAD, from price sheet) · Flours & Grains"
+  },
+  {
+   "id": "lib-ing-riceflour",
+   "name": "Rice Flour",
+   "nameTh": "แป้งข้าวเจ้า",
+   "supplier": "Walmart / Asian Grocer",
+   "packSize": 400,
+   "packUnit": "g",
+   "packPrice": 2.27,
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "400 g bag · Canada retail price 2026 (CAD, from price sheet) · Flours & Grains"
+  },
+  {
+   "id": "lib-ing-semolina",
+   "name": "Semolina (Sooji / Rava)",
+   "nameTh": "แป้งเซโมลินา",
+   "supplier": "Walmart / No Frills",
+   "packSize": 900,
+   "packUnit": "g",
+   "packPrice": 3.47,
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "900 g bag · Canada retail price 2026 (CAD, from price sheet) · Flours & Grains"
+  },
+  {
+   "id": "lib-ing-oats",
+   "name": "Rolled Oats / Quick Oats",
+   "nameTh": "ข้าวโอ๊ต",
+   "supplier": "Walmart / No Frills",
+   "packSize": 1000,
+   "packUnit": "g",
+   "packPrice": 3.47,
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "1 kg bag · Canada retail price 2026 (CAD, from price sheet) · Flours & Grains"
+  },
+  {
+   "id": "lib-ing-rice",
+   "name": "Short-Grain White Rice",
+   "nameTh": "ข้าวขาวเมล็ดสั้น",
+   "supplier": "Walmart / Loblaws",
+   "packSize": 2000,
+   "packUnit": "g",
+   "packPrice": 7.99,
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "2 kg bag · Canada retail price 2026 (CAD, from price sheet) · Flours & Grains"
+  },
+  {
+   "id": "lib-ing-cornstarch",
+   "name": "Cornstarch",
+   "nameTh": "แป้งข้าวโพด",
+   "supplier": "Walmart / No Frills",
+   "packSize": 454,
+   "packUnit": "g",
+   "packPrice": 2.47,
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "454 g box · Canada retail price 2026 (CAD, from price sheet) · Flours & Grains"
+  },
+  {
+   "id": "lib-ing-puff",
+   "name": "Frozen Puff Pastry Sheets",
+   "nameTh": "แป้งพัฟสำเร็จรูปแช่แข็ง",
+   "supplier": "Walmart / Metro",
+   "packSize": 400,
+   "packUnit": "g",
+   "packPrice": 5.47,
+   "yieldPct": 100,
+   "allergens": "gluten, milk",
+   "notes": "400 g (2 sheets) · Canada retail price 2026 (CAD, from price sheet) · Flours & Grains"
+  },
+  {
+   "id": "lib-ing-sugar",
+   "name": "Granulated White Sugar",
+   "nameTh": "น้ำตาลทรายขาว",
+   "supplier": "Walmart / No Frills",
+   "packSize": 2000,
+   "packUnit": "g",
+   "packPrice": 3.47,
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "2 kg bag · Canada retail price 2026 (CAD, from price sheet) · Sugars & Sweeteners"
+  },
+  {
+   "id": "lib-ing-icing",
+   "name": "Powdered Sugar (Icing Sugar)",
+   "nameTh": "น้ำตาลไอซิ่ง",
+   "supplier": "Walmart / No Frills",
+   "packSize": 1000,
+   "packUnit": "g",
+   "packPrice": 3.27,
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "1 kg bag · Canada retail price 2026 (CAD, from price sheet) · Sugars & Sweeteners"
+  },
+  {
+   "id": "lib-ing-honey",
+   "name": "Liquid Honey",
+   "nameTh": "น้ำผึ้ง",
+   "supplier": "Giant Tiger / Walmart",
+   "packSize": 500,
+   "packUnit": "g",
+   "packPrice": 6.87,
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "500 g bottle · Canada retail price 2026 (CAD, from price sheet) · Sugars & Sweeteners"
+  },
+  {
+   "id": "lib-ing-butter",
+   "name": "Unsalted / Salted Butter",
+   "nameTh": "เนยจืด / เนยเค็ม",
+   "supplier": "StatCan Avg / Walmart",
+   "packSize": 454,
+   "packUnit": "g",
+   "packPrice": 5.58,
+   "yieldPct": 100,
+   "allergens": "milk",
+   "notes": "454 g (1 lb) block · Canada retail price 2026 (CAD, from price sheet) · Dairy & Canned Milk"
+  },
+  {
+   "id": "lib-ing-milk",
+   "name": "Fresh / UHT Milk (2% or Whole)",
+   "nameTh": "นมสด / นมยูเอชที",
+   "supplier": "StatCan Avg / Walmart",
+   "packSize": 4000,
+   "packUnit": "ml",
+   "packPrice": 6.49,
+   "yieldPct": 100,
+   "allergens": "milk",
+   "notes": "4 L bag/jug · Canada retail price 2026 (CAD, from price sheet) · Dairy & Canned Milk"
+  },
+  {
+   "id": "lib-ing-condensed",
+   "name": "Sweetened Condensed Milk",
+   "nameTh": "นมข้นหวาน",
+   "supplier": "Walmart / No Frills",
+   "packSize": 300,
+   "packUnit": "ml",
+   "packPrice": 2.97,
+   "yieldPct": 100,
+   "allergens": "milk",
+   "notes": "300 ml can · Canada retail price 2026 (CAD, from price sheet) · Dairy & Canned Milk"
+  },
+  {
+   "id": "lib-ing-evap",
+   "name": "Evaporated Milk (Canned)",
+   "nameTh": "นมข้นจืด",
+   "supplier": "Walmart / No Frills",
+   "packSize": 354,
+   "packUnit": "ml",
+   "packPrice": 1.97,
+   "yieldPct": 100,
+   "allergens": "milk",
+   "notes": "354 ml can · Canada retail price 2026 (CAD, from price sheet) · Dairy & Canned Milk"
+  },
+  {
+   "id": "lib-ing-coconut",
+   "name": "Canned Coconut Milk",
+   "nameTh": "กะทิกระป๋อง",
+   "supplier": "Walmart / No Frills",
+   "packSize": 400,
+   "packUnit": "ml",
+   "packPrice": 2.27,
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "400 ml can · Canada retail price 2026 (CAD, from price sheet) · Dairy & Canned Milk"
+  },
+  {
+   "id": "lib-ing-eggs",
+   "name": "Large Eggs",
+   "nameTh": "ไข่ไก่เบอร์ใหญ่",
+   "supplier": "StatCan Avg / Walmart",
+   "packSize": 12,
+   "packUnit": "pcs",
+   "packPrice": 4.83,
+   "yieldPct": 100,
+   "allergens": "egg",
+   "notes": "12 eggs (1 dozen) · Canada retail price 2026 (CAD, from price sheet) · Dairy & Canned Milk"
+  },
+  {
+   "id": "lib-ing-cocoa",
+   "name": "Cocoa Powder (Unsweetened)",
+   "nameTh": "ผงโกโก้",
+   "supplier": "Walmart / No Frills",
+   "packSize": 225,
+   "packUnit": "g",
+   "packPrice": 4.97,
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "225 g tin/pack · Canada retail price 2026 (CAD, from price sheet) · Baking & Spices"
+  },
+  {
+   "id": "lib-ing-bp",
+   "name": "Baking Powder",
+   "nameTh": "ผงฟู",
+   "supplier": "Walmart / No Frills",
+   "packSize": 225,
+   "packUnit": "g",
+   "packPrice": 2.97,
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "225 g tub · Canada retail price 2026 (CAD, from price sheet) · Baking & Spices"
+  },
+  {
+   "id": "lib-ing-soda",
+   "name": "Baking Soda",
+   "nameTh": "เบกกิ้งโซดา",
+   "supplier": "Walmart / No Frills",
+   "packSize": 500,
+   "packUnit": "g",
+   "packPrice": 1.97,
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "500 g box · Canada retail price 2026 (CAD, from price sheet) · Baking & Spices"
+  },
+  {
+   "id": "lib-ing-yeast",
+   "name": "Instant Dry Yeast",
+   "nameTh": "ยีสต์แห้งสำเร็จรูป",
+   "supplier": "Walmart / No Frills",
+   "packSize": 24,
+   "packUnit": "g",
+   "packPrice": 2.47,
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "3 x 8 g (24 g) strips · Canada retail price 2026 (CAD, from price sheet) · Baking & Spices"
+  },
+  {
+   "id": "lib-ing-vanilla",
+   "name": "Pure / Artificial Vanilla Extract",
+   "nameTh": "กลิ่นวานิลลา",
+   "supplier": "Walmart / No Frills",
+   "packSize": 100,
+   "packUnit": "ml",
+   "packPrice": 4.97,
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "100 ml bottle · Canada retail price 2026 (CAD, from price sheet) · Baking & Spices"
+  },
+  {
+   "id": "lib-ing-salt",
+   "name": "Table Salt",
+   "nameTh": "เกลือป่น",
+   "supplier": "Walmart / Loblaws",
+   "packSize": 1000,
+   "packUnit": "g",
+   "packPrice": 1.49,
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "1 kg box · Canada retail price 2026 (CAD, from price sheet) · Baking & Spices"
+  },
+  {
+   "id": "lib-ing-cinnamon",
+   "name": "Ground Cinnamon",
+   "nameTh": "ผงอบเชย",
+   "supplier": "Walmart / No Frills",
+   "packSize": 70,
+   "packUnit": "g",
+   "packPrice": 2.97,
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "70 g jar · Canada retail price 2026 (CAD, from price sheet) · Baking & Spices"
+  },
+  {
+   "id": "lib-ing-cinstick",
+   "name": "Cinnamon Sticks",
+   "nameTh": "อบเชยแท่ง",
+   "supplier": "Walmart / Bulk Barn",
+   "packSize": 25,
+   "packUnit": "g",
+   "packPrice": 3.27,
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "25 g pack · Canada retail price 2026 (CAD, from price sheet) · Baking & Spices"
+  },
+  {
+   "id": "lib-ing-cardamom",
+   "name": "Ground Cardamom",
+   "nameTh": "ผงกระวาน",
+   "supplier": "Walmart / Bulk Barn",
+   "packSize": 45,
+   "packUnit": "g",
+   "packPrice": 4.97,
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "45 g jar · Canada retail price 2026 (CAD, from price sheet) · Baking & Spices"
+  },
+  {
+   "id": "lib-ing-turmeric",
+   "name": "Ground Turmeric (Optional color)",
+   "nameTh": "ผงขมิ้น",
+   "supplier": "Walmart / No Frills",
+   "packSize": 70,
+   "packUnit": "g",
+   "packPrice": 2.97,
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "70 g jar · Canada retail price 2026 (CAD, from price sheet) · Baking & Spices"
+  },
+  {
+   "id": "lib-ing-oil",
+   "name": "Vegetable / Canola Oil",
+   "nameTh": "น้ำมันพืช / คาโนลา",
+   "supplier": "Walmart / No Frills",
+   "packSize": 3000,
+   "packUnit": "ml",
+   "packPrice": 9.47,
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "3 L bottle · Canada retail price 2026 (CAD, from price sheet) · Oils & Acids"
+  },
+  {
+   "id": "lib-ing-vinegar",
+   "name": "White Vinegar",
+   "nameTh": "น้ำส้มสายชูกลั่น",
+   "supplier": "Walmart / No Frills",
+   "packSize": 4000,
+   "packUnit": "ml",
+   "packPrice": 3.47,
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "4 L jug · Canada retail price 2026 (CAD, from price sheet) · Oils & Acids"
+  },
+  {
+   "id": "lib-ing-pb",
+   "name": "Creamy Peanut Butter",
+   "nameTh": "เนยถั่ว",
+   "supplier": "Giant Tiger / Walmart",
+   "packSize": 1000,
+   "packUnit": "g",
+   "packPrice": 5.97,
+   "yieldPct": 100,
+   "allergens": "peanuts",
+   "notes": "1 kg jar · Canada retail price 2026 (CAD, from price sheet) · Spreads & Toppings"
+  },
+  {
+   "id": "lib-ing-jam",
+   "name": "Fruit Jam / Preserves (Strawberry)",
+   "nameTh": "แยมผลไม้",
+   "supplier": "Giant Tiger / Walmart",
+   "packSize": 500,
+   "packUnit": "g",
+   "packPrice": 3.95,
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "500 ml jar · Canada retail price 2026 (CAD, from price sheet) · Spreads & Toppings"
+  },
+  {
+   "id": "lib-ing-sprinkles",
+   "name": "Chocolate Sprinkles",
+   "nameTh": "เกล็ดช็อกโกแลตโรยหน้า",
+   "supplier": "Walmart / Bulk Barn",
+   "packSize": 150,
+   "packUnit": "g",
+   "packPrice": 3.47,
+   "yieldPct": 100,
+   "allergens": "milk, soy",
+   "notes": "150 g bottle · Canada retail price 2026 (CAD, from price sheet) · Spreads & Toppings"
+  },
+  {
+   "id": "lib-ing-desic",
+   "name": "Shredded / Desiccated Coconut",
+   "nameTh": "มะพร้าวอบแห้งขูดฝอย",
+   "supplier": "Walmart / No Frills",
+   "packSize": 200,
+   "packUnit": "g",
+   "packPrice": 2.97,
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "200 g bag · Canada retail price 2026 (CAD, from price sheet) · Spreads & Toppings"
+  },
+  {
+   "id": "lib-ing-redbean",
+   "name": "Sweet Red Bean Paste (Anko)",
+   "nameTh": "ถั่วแดงกวน",
+   "supplier": "T&T Supermarket / Asian Grocer",
+   "packSize": 500,
+   "packUnit": "g",
+   "packPrice": 4.49,
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "500 g can/pouch · Canada retail price 2026 (CAD, from price sheet) · Spreads & Toppings"
+  },
+  {
+   "id": "lib-ing-raisins",
+   "name": "Raisins",
+   "nameTh": "ลูกเกด",
+   "supplier": "Walmart / No Frills",
+   "packSize": 375,
+   "packUnit": "g",
+   "packPrice": 3.47,
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "375 g bag · Canada retail price 2026 (CAD, from price sheet) · Spreads & Toppings"
+  },
+  {
+   "id": "lib-ing-applesauce",
+   "name": "Unsweetened Applesauce (Egg sub)",
+   "nameTh": "ซอสแอปเปิล",
+   "supplier": "Walmart / No Frills",
+   "packSize": 620,
+   "packUnit": "ml",
+   "packPrice": 3.27,
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "620 ml jar · Canada retail price 2026 (CAD, from price sheet) · Spreads & Toppings"
+  },
+  {
+   "id": "lib-ing-banana",
+   "name": "Bananas (Fresh)",
+   "nameTh": "กล้วยหอม",
+   "supplier": "Walmart / No Frills",
+   "packSize": 1000,
+   "packUnit": "g",
+   "packPrice": 1.79,
+   "yieldPct": 65,
+   "allergens": "",
+   "notes": "1 kg (~6-7 bananas) · Canada retail price 2026 (CAD, from price sheet) · Produce & Coffee"
+  },
+  {
+   "id": "lib-ing-coffee",
+   "name": "Instant Coffee Granules",
+   "nameTh": "กาแฟสำเร็จรูป",
+   "supplier": "Walmart / No Frills",
+   "packSize": 100,
+   "packUnit": "g",
+   "packPrice": 5.47,
+   "yieldPct": 100,
+   "allergens": "",
+   "notes": "100 g jar · Canada retail price 2026 (CAD, from price sheet) · Produce & Coffee"
+  }
+ ],
+ "templates": [
+  {
+   "id": "lib-tpl-cakes",
+   "name": "Cakes & baked goods · เค้กและขนมอบ",
+   "weightTol": 8,
+   "items": [
+    {
+     "id": "lib-tpl-cakes-0",
+     "text": "Even colour, golden edges, no burnt spots · สีสม่ำเสมอ ไม่ไหม้",
+     "critical": 0
+    },
+    {
+     "id": "lib-tpl-cakes-1",
+     "text": "Baked through — toothpick clean / springs back · สุกทั่วถึง",
+     "critical": 0
+    },
+    {
+     "id": "lib-tpl-cakes-2",
+     "text": "Correct texture (tender crumb / crisp where expected) · เนื้อสัมผัสถูกต้อง",
+     "critical": 0
+    },
+    {
+     "id": "lib-tpl-cakes-3",
+     "text": "Uniform size & shape · ขนาดรูปทรงสม่ำเสมอ",
+     "critical": 0
+    },
+    {
+     "id": "lib-tpl-cakes-4",
+     "text": "Cooled completely before cutting or packing · เย็นสนิทก่อนตัดหรือบรรจุ",
+     "critical": 1
+    },
+    {
+     "id": "lib-tpl-cakes-5",
+     "text": "Allergen & date label · ฉลากสารก่อภูมิแพ้และวันผลิต",
+     "critical": 1
+    },
+    {
+     "id": "lib-tpl-cakes-6",
+     "text": "Clean hands, tools & surfaces; hair covered · สุขอนามัย",
+     "critical": 1
+    }
+   ]
+  },
+  {
+   "id": "lib-tpl-stovetop,",
+   "name": "Stovetop, no-bake & fried desserts · ขนมกวน ไม่อบ และของทอด",
+   "weightTol": 10,
+   "items": [
+    {
+     "id": "lib-tpl-stovetop,-0",
+     "text": "Correct consistency / set · ความข้นหรือการเซ็ตตัวถูกต้อง",
+     "critical": 0
+    },
+    {
+     "id": "lib-tpl-stovetop,-1",
+     "text": "Even colour, no scorching on the pan · ไม่ไหม้ติดก้นกระทะ",
+     "critical": 0
+    },
+    {
+     "id": "lib-tpl-stovetop,-2",
+     "text": "Balanced sweetness & flavour · รสชาติกลมกล่อม",
+     "critical": 0
+    },
+    {
+     "id": "lib-tpl-stovetop,-3",
+     "text": "Frying oil at 175–185°C and not degraded · น้ำมันทอดได้อุณหภูมิและไม่เสื่อม",
+     "critical": 1
+    },
+    {
+     "id": "lib-tpl-stovetop,-4",
+     "text": "Milk-based items cooled ≤ 4°C within 2 h · ของที่มีนมแช่เย็นภายใน 2 ชม.",
+     "critical": 1
+    },
+    {
+     "id": "lib-tpl-stovetop,-5",
+     "text": "Allergen & date label · ฉลากสารก่อภูมิแพ้และวันผลิต",
+     "critical": 1
+    }
+   ]
+  },
+  {
+   "id": "lib-tpl-glazes,",
+   "name": "Glazes, frostings & fillings · ซอส ฟรอสติ้ง และไส้",
+   "weightTol": 0,
+   "items": [
+    {
+     "id": "lib-tpl-glazes,-0",
+     "text": "Smooth, no lumps or graininess · เนียน ไม่เป็นเม็ด",
+     "critical": 0
+    },
+    {
+     "id": "lib-tpl-glazes,-1",
+     "text": "Correct consistency (pour / pipe / spread) · ความข้นเหมาะกับการใช้งาน",
+     "critical": 0
+    },
+    {
+     "id": "lib-tpl-glazes,-2",
+     "text": "Correct colour & flavour · สีและรสถูกต้อง",
+     "critical": 0
+    },
+    {
+     "id": "lib-tpl-glazes,-3",
+     "text": "Cooked fillings brought to a full boil · ไส้ที่ต้องต้มเดือดทั่วถึง",
+     "critical": 1
+    },
+    {
+     "id": "lib-tpl-glazes,-4",
+     "text": "Dairy-based items stored ≤ 4°C, labelled with date · เก็บเย็นและติดวันที่",
+     "critical": 1
+    }
+   ]
+  }
+ ],
+ "recipes": [
+  {
+   "id": "lib-rec-r1",
+   "code": "R1",
+   "name": "Brigadeiro (Brazil) · บริกาเดโร",
+   "category": "World pantry desserts",
+   "yieldQty": 15,
+   "yieldUnit": "balls",
+   "portionWeight": 15,
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-stovetop,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-condensed",
+     "qty": 300,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-cocoa",
+     "qty": 16,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 14,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-sprinkles",
+     "qty": 30,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/brig.jpg",
+   "imageCredit": "Photo: Mayra (Maych) on Flickr · CC BY-SA 2.0 · Wikimedia Commons",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Brigadeiro.jpg",
+   "method": "ORIGINAL MEASURES\n1 can sweetened condensed milk, 3 tbsp cocoa powder, 1 tbsp butter (or margarine), chocolate sprinkles (optional).\n\nMETHOD\n1. Combine the condensed milk, cocoa powder and butter in a non-stick saucepan over medium-low heat.\n2. Stir constantly with a wooden spoon or silicone spatula for 10–12 minutes until the mixture thickens and pulls away cleanly from the bottom of the pan.\n3. Transfer to a greased plate and let cool completely.\n4. Grease your hands lightly, roll into small bite-sized balls and coat in sprinkles (or eat it warm with a spoon as brigadeiro de colher).",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-r2",
+   "code": "R2",
+   "name": "Arroz con Leche (Spain / Latin America) · ข้าวต้มนมสเปน",
+   "category": "World pantry desserts",
+   "yieldQty": 6,
+   "yieldUnit": "servings",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-stovetop,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-rice",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-milk",
+     "qty": 960,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-cinstick",
+     "qty": 3,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-salt",
+     "qty": 1,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-vanilla",
+     "qty": 5,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-cinnamon",
+     "qty": 1,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/arroz.jpg",
+   "imageCredit": "Photo: Juan Emilio Prades Bel · CC BY-SA 4.0 · Wikimedia Commons",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Arroz_con_leche,_postre.jpg",
+   "method": "ORIGINAL MEASURES\n1 cup short-grain white rice, 2 cups water, 4 cups milk (UHT or reconstituted powdered milk works), ½ cup sugar, 1 cinnamon stick, pinch of salt, vanilla extract (optional).\n\nMETHOD\n1. Simmer the rice, water, cinnamon stick and salt until the water is mostly absorbed (about 10 minutes).\n2. Pour in the milk and stir in the sugar.\n3. Simmer uncovered on low heat for 20–25 minutes, stirring frequently, until creamy and tender.\n4. Remove the cinnamon stick, stir in vanilla and serve warm or chilled dusted with ground cinnamon.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-r3",
+   "code": "R3",
+   "name": "Chocolate Mug Cake · เค้กช็อกโกแลตในแก้ว",
+   "category": "World pantry desserts",
+   "yieldQty": 1,
+   "yieldUnit": "mug",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-cakes",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-flour",
+     "qty": 32,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 38,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-cocoa",
+     "qty": 11,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-bp",
+     "qty": 2,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-milk",
+     "qty": 75,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-oil",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-salt",
+     "qty": 1,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/mug.jpg",
+   "imageCredit": "Photo: Mimschka · CC BY-SA 4.0 · Wikimedia Commons",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Tassenkuchen_.jpg",
+   "method": "ORIGINAL MEASURES\n4 tbsp all-purpose flour, 3 tbsp sugar, 2 tbsp cocoa powder, ½ tsp baking powder, 5 tbsp milk (or water/plant milk), 2 tbsp vegetable oil, pinch of salt.\n\nMETHOD\n1. Whisk all dry ingredients together in a large microwave-safe mug.\n2. Add the milk and oil, then stir with a fork until smooth with no flour pockets.\n3. Microwave on high for 60–90 seconds until puffed and just set in the centre.\n4. Let cool for 1–2 minutes before serving.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-r4",
+   "code": "R4",
+   "name": "Shortbread Biscuits (Scotland) · ชอร์ตเบรด",
+   "category": "World pantry desserts",
+   "yieldQty": 16,
+   "yieldUnit": "pcs",
+   "portionWeight": 37,
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-cakes",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-flour",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-salt",
+     "qty": 1,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/short.jpg",
+   "imageCredit": "Photo: Dave souza · CC BY-SA 2.5 · Wikimedia Commons",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Shortbread_fingers.jpg",
+   "method": "ORIGINAL MEASURES\n100 g (½ cup) sugar, 200 g (1 cup) softened butter, 300 g (2¼ cups) all-purpose flour.\n\nMETHOD\n1. Preheat the oven to 160°C (325°F).\n2. Cream the butter and sugar together until just combined (do not over-whip).\n3. Mix in the flour until a crumbly dough forms, then press into a disk or a parchment-lined pan.\n4. Prick the surface with a fork and bake 25–30 minutes until firm and barely golden at the edges. Slice while warm.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-r5",
+   "code": "R5",
+   "name": "Banana & Oat Pancakes / Fritters · แพนเค้กกล้วยข้าวโอ๊ต",
+   "category": "World pantry desserts",
+   "yieldQty": 4,
+   "yieldUnit": "servings",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-stovetop,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-banana",
+     "qty": 240,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-oats",
+     "qty": 90,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-milk",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 13,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-cinnamon",
+     "qty": 1.3,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-oil",
+     "qty": 30,
+     "unit": "ml"
+    }
+   ],
+   "image": "library/img/banana.jpg",
+   "imageCredit": "Photo: Andy Li · CC0 · Wikimedia Commons",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Nutella_Banana_Pancakes_-_Laughing_Dog_2026-08-25.jpg",
+   "method": "ORIGINAL MEASURES\n2 ripe bananas, 1 cup rolled oats (or all-purpose flour), ½ cup milk or water, 1 tbsp sugar or honey, ½ tsp cinnamon, oil for frying.\n\nMETHOD\n1. Mash the bananas in a bowl until mostly smooth.\n2. Stir in the oats, milk, sugar and cinnamon until a thick batter forms.\n3. Heat a little oil in a skillet over medium heat.\n4. Drop spoonfuls of batter into the pan and cook 2–3 minutes per side until golden and crisp at the edges.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-r6",
+   "code": "R6",
+   "name": "Suji Halwa (India) · ฮัลวาเซโมลินา",
+   "category": "World pantry desserts",
+   "yieldQty": 4,
+   "yieldUnit": "servings",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-stovetop,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-semolina",
+     "qty": 85,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 110,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-cardamom",
+     "qty": 0.5,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-raisins",
+     "qty": 20,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/halwa.jpg",
+   "imageCredit": "Photo: Mdsmds0 · CC BY-SA 4.0 · Wikimedia Commons",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Sooji_Halwa_(Semolina_Pudding).JPG",
+   "method": "ORIGINAL MEASURES\n½ cup semolina, ½ cup sugar, ½ cup ghee (or butter/neutral oil), 1½ cups water, ¼ tsp ground cardamom, handful of raisins or chopped nuts (optional). Costed with butter (no ghee on the price sheet).\n\nMETHOD\n1. Boil the water and sugar together until dissolved.\n2. Heat the ghee in a heavy skillet over medium-low heat; toast the semolina, stirring constantly, until fragrant and lightly golden (5–7 minutes).\n3. Carefully pour in the hot sugar water (it will splatter) while stirring continuously.\n4. Add cardamom and raisins, cover and cook on low 2–3 minutes until the liquid is absorbed and the halwa pulls away from the pan.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-r7",
+   "code": "R7",
+   "name": "No-Bake Oatmeal Cookies (USA) · คุกกี้ข้าวโอ๊ตไม่ต้องอบ",
+   "category": "World pantry desserts",
+   "yieldQty": 18,
+   "yieldUnit": "cookies",
+   "portionWeight": 30,
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-stovetop,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-oats",
+     "qty": 135,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-pb",
+     "qty": 130,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-cocoa",
+     "qty": 22,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-milk",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 57,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-vanilla",
+     "qty": 5,
+     "unit": "ml"
+    }
+   ],
+   "image": "library/img/nobake.jpg",
+   "imageCredit": "Photo: Wheeler Cowperthwaite · CC BY 2.0 · Wikimedia Commons · similar dish, not this exact recipe",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Baking_oatmeal_chocolate_chip_cookies_76.jpg",
+   "method": "ORIGINAL MEASURES\n1½ cups quick oats, ½ cup peanut butter, ½ cup sugar, ¼ cup cocoa powder, ¼ cup milk, ¼ cup butter, 1 tsp vanilla extract.\n\nMETHOD\n1. Combine butter, sugar, milk and cocoa in a saucepan. Bring to a rolling boil over medium heat and boil for exactly 1 minute.\n2. Remove from heat and immediately stir in the peanut butter and vanilla until melted.\n3. Fold in the oats until evenly coated.\n4. Drop spoonfuls onto parchment and let cool 15–20 minutes until firm.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-r8",
+   "code": "R8",
+   "name": "Quick Rough-Puff Croissants (France) · ครัวซองต์แบบเร็ว",
+   "category": "Croissants, cakes & pastries",
+   "yieldQty": 8,
+   "yieldUnit": "pcs",
+   "portionWeight": 70,
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-cakes",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-flour",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-yeast",
+     "qty": 7,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-salt",
+     "qty": 6,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-milk",
+     "qty": 150,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 150,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/crois.jpg",
+   "imageCredit": "Photo: Herry Wibisono (herryway) · CC0 · Wikimedia Commons",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Croissants_au_beurre_(18953292873).jpg",
+   "method": "ORIGINAL MEASURES\n250 g (2 cups) all-purpose flour, 7 g (2¼ tsp) instant yeast, 30 g (2 tbsp) sugar, 1 tsp salt, 150 ml (⅔ cup) warm milk, 150 g (10 tbsp) cold butter.\n\nMETHOD\n1. Mix flour, yeast, sugar and salt. Add warm milk and knead briefly into a rough dough. Chill 30 minutes.\n2. Scatter thin slices of cold butter over the rolled-out dough. Fold in thirds like a letter, roll out again and repeat the fold twice more (chill 15 minutes between folds if the butter softens).\n3. Roll into a large rectangle, cut long triangles and roll each from the wide base to the tip.\n4. Proof until puffy (about 1 hour), brush with milk and bake at 200°C (400°F) for 15–18 minutes until deeply golden.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-r9",
+   "code": "R9",
+   "name": "Wacky Cake / Depression Cake (USA) · เค้กช็อกโกแลตไม่ใช้ไข่",
+   "category": "Croissants, cakes & pastries",
+   "yieldQty": 8,
+   "yieldUnit": "slices",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-cakes",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-flour",
+     "qty": 180,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-cocoa",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-soda",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-salt",
+     "qty": 3,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-oil",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-vinegar",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-vanilla",
+     "qty": 5,
+     "unit": "ml"
+    }
+   ],
+   "image": "library/img/wacky.jpg",
+   "imageCredit": "Photo: Lee Khatchadourian-Reese · CC BY-SA 3.0 · Wikimedia Commons",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Depression_Cake.JPG",
+   "method": "ORIGINAL MEASURES\n180 g (1½ cups) all-purpose flour, 200 g (1 cup) sugar, 30 g (⅓ cup) cocoa, 1 tsp baking soda, ½ tsp salt, 240 ml (1 cup) cold water or coffee, 80 ml (⅓ cup) vegetable oil, 1 tbsp white vinegar, 1 tsp vanilla.\n\nMETHOD\n1. Preheat oven to 175°C (350°F). Grease an 8-inch (20 cm) cake pan.\n2. Whisk flour, sugar, cocoa, baking soda and salt in the pan or a bowl.\n3. Pour in the water, oil, vinegar and vanilla. Stir with a fork until smooth and just combined.\n4. Bake 30–35 minutes until a toothpick in the centre comes out clean.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-r10",
+   "code": "R10",
+   "name": "Victoria Sponge (United Kingdom) · วิกตอเรียสปันจ์",
+   "category": "Croissants, cakes & pastries",
+   "yieldQty": 8,
+   "yieldUnit": "slices",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-cakes",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-flour",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-bp",
+     "qty": 8,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-eggs",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "ingredientId": "lib-ing-jam",
+     "qty": 60,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/vic.jpg",
+   "imageCredit": "Photo: Victoria Spongebob · CC BY-SA 4.0 · Wikimedia Commons",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Victoria_Sponge_Cake.jpg",
+   "method": "ORIGINAL MEASURES\n200 g sugar, 200 g softened butter, 200 g all-purpose flour, 2 tsp baking powder, 4 eggs (or 4 tbsp applesauce/aquafaba), 3–4 tbsp jam.\n\nMETHOD\n1. Preheat oven to 180°C (350°F) and line a cake tin.\n2. Beat butter and sugar until pale and fluffy. Beat in eggs one at a time.\n3. Fold in the flour and baking powder gently until smooth.\n4. Bake 25–30 minutes until golden and springy. Once cool, split horizontally and fill with jam.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-r11",
+   "code": "R11",
+   "name": "Palmier \"Elephant Ear\" Cookies (France) · พาลมิเย่",
+   "category": "Croissants, cakes & pastries",
+   "yieldQty": 16,
+   "yieldUnit": "pcs",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-cakes",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-puff",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-cinnamon",
+     "qty": 0.5,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/palm.jpg",
+   "imageCredit": "Photo: jytyl · CC BY 2.0 · Wikimedia Commons",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Palmeras_de_hojaldre_1.jpg",
+   "method": "ORIGINAL MEASURES\n1 sheet puff pastry (thawed) or rough-puff dough from R8, ½ cup granulated sugar, pinch of cinnamon (optional).\n\nMETHOD\n1. Sprinkle sugar over the work surface, lay the dough on top, sprinkle more sugar and press it in with a rolling pin.\n2. Fold both long sides inward to meet in the middle, then fold in half again into a log.\n3. Chill 15 minutes, slice into 1 cm rounds and place flat on a lined tray.\n4. Bake at 200°C (400°F) 12–15 minutes, flipping halfway, until deeply caramelised and crisp.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-r12",
+   "code": "R12",
+   "name": "Madeleines (France) · มาเดอลีน",
+   "category": "Croissants, cakes & pastries",
+   "yieldQty": 12,
+   "yieldUnit": "pcs",
+   "portionWeight": 30,
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-cakes",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-flour",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-eggs",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "ingredientId": "lib-ing-bp",
+     "qty": 4,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-vanilla",
+     "qty": 5,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-salt",
+     "qty": 1,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/madl.jpg",
+   "imageCredit": "Photo: Bernard Leprêtre · CC BY-SA 2.5 · Wikimedia Commons",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Madeleines_de_Commercy.jpg",
+   "method": "ORIGINAL MEASURES\n100 g (¾ cup) all-purpose flour, 100 g (½ cup) sugar, 100 g melted butter, 2 eggs, 1 tsp baking powder, 1 tsp vanilla, pinch of salt.\n\nMETHOD\n1. Whisk eggs and sugar until thick and pale.\n2. Fold in flour, baking powder and salt, then the cooled melted butter and vanilla.\n3. Chill the batter at least 30 minutes (this gives the classic hump).\n4. Spoon into greased tins and bake at 190°C (375°F) 8–10 minutes until the edges are golden. Dust with powdered sugar.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-r13",
+   "code": "R13",
+   "name": "Churros (Spain / Mexico) · ชูร์โรส",
+   "category": "Croissants, cakes & pastries",
+   "yieldQty": 12,
+   "yieldUnit": "pcs",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-stovetop,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 28,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 113,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-salt",
+     "qty": 3,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-flour",
+     "qty": 125,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-oil",
+     "qty": 100,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-cinnamon",
+     "qty": 2.6,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/churro.jpg",
+   "imageCredit": "Photo: Andy Li · CC0 · Wikimedia Commons",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Churros_bought_from_food_truck_at_Churchill_Square_2023-07-28.jpg",
+   "method": "ORIGINAL MEASURES\n240 ml (1 cup) water, 2 tbsp butter or oil, 1 tbsp sugar, ½ tsp salt, 125 g (1 cup) all-purpose flour, oil for frying. Coating: ½ cup sugar + 1 tsp ground cinnamon. (Frying oil costed at 100 ml absorbed/used.)\n\nMETHOD\n1. Boil water, butter, sugar and salt in a saucepan.\n2. Remove from heat and immediately stir in the flour until a smooth ball of dough forms.\n3. Transfer to a piping bag with a star tip.\n4. Pipe 10 cm strips into 180°C (350°F) oil and fry 2–3 minutes until golden. Drain and roll in cinnamon sugar.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-r14",
+   "code": "R14",
+   "name": "Dorayaki (Japan) · โดรายากิ",
+   "category": "Croissants, cakes & pastries",
+   "yieldQty": 6,
+   "yieldUnit": "pcs",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-stovetop,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-flour",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-honey",
+     "qty": 21,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-bp",
+     "qty": 2,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-eggs",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "ingredientId": "lib-ing-milk",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-redbean",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-oil",
+     "qty": 5,
+     "unit": "ml"
+    }
+   ],
+   "image": "library/img/dora.jpg",
+   "imageCredit": "Photo: Ocdp · CC0 · Wikimedia Commons",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Dorayaki_004.jpg",
+   "method": "ORIGINAL MEASURES\n100 g (¾ cup) all-purpose flour, 50 g (¼ cup) sugar, 1 tbsp honey, ½ tsp baking powder, 1 egg, 80 ml (⅓ cup) milk or water, sweet red bean paste (or jam / chocolate spread).\n\nMETHOD\n1. Whisk egg, sugar and honey until smooth.\n2. Sift in flour and baking powder, add the milk and mix to a smooth batter. Rest 15 minutes.\n3. Cook small rounds in a lightly oiled non-stick pan over low heat until bubbles appear, flip and cook 1 minute more.\n4. Sandwich two cooled pancakes with a spoonful of red bean paste.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-r15",
+   "code": "R15",
+   "name": "Khanom Krok-Style Coconut Rice Cakes (Thailand) · ขนมครก",
+   "category": "Croissants, cakes & pastries",
+   "yieldQty": 12,
+   "yieldUnit": "pcs",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-stovetop,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-riceflour",
+     "qty": 160,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-coconut",
+     "qty": 240,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 67,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-salt",
+     "qty": 3,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/krok.jpg",
+   "imageCredit": "Photo: Mattes · CC BY-SA 3.0 · Wikimedia Commons",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Khanom_krok_-_Thailand.jpg",
+   "method": "ORIGINAL MEASURES\n1 cup rice flour, ½ cup canned coconut milk (+ ½ cup for topping), ½ cup water, ⅓ cup sugar, ½ tsp salt.\n\nMETHOD\n1. Whisk rice flour, ½ cup coconut milk, water, half the sugar and ¼ tsp salt until smooth.\n2. Mix the remaining ½ cup coconut milk, sugar and salt for the topping.\n3. Heat a lightly oiled khanom krok / takoyaki pan or mini muffin tin over medium-low heat. Pour in the base batter, wait 1 minute, then spoon the topping into the centre.\n4. Cover and cook 4–5 minutes until the edges are crisp and golden and the centre is softly set.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-f1",
+   "code": "F1",
+   "name": "Classic Powdered Sugar Glaze · เกลซน้ำตาลไอซิ่ง",
+   "category": "Glazes, frostings & fillings",
+   "yieldQty": 1,
+   "yieldUnit": "batch (1 cake)",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-glazes,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-icing",
+     "qty": 120,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-milk",
+     "qty": 40,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-vanilla",
+     "qty": 2.5,
+     "unit": "ml"
+    }
+   ],
+   "image": "library/img/g1.jpg",
+   "imageCredit": "Photo: Jumping cheese · CC BY-SA 3.0 · Wikimedia Commons",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Glazed_Lemon_Bundt_Cake.jpg",
+   "method": "ORIGINAL MEASURES\n120 g (1 cup) powdered sugar, 2–3 tbsp milk (or water / lemon juice), ½ tsp vanilla.\n\nMETHOD\n1. Whisk everything together until smooth and pourable.\n2. Thin with an extra teaspoon of liquid, or thicken with more sugar.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-f2",
+   "code": "F2",
+   "name": "Cocoa Fudge Glaze · เกลซช็อกโกแลตฟัดจ์",
+   "category": "Glazes, frostings & fillings",
+   "yieldQty": 1,
+   "yieldUnit": "batch (1 cake)",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-glazes,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-icing",
+     "qty": 120,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-cocoa",
+     "qty": 16,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-milk",
+     "qty": 40,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 14,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-vanilla",
+     "qty": 2.5,
+     "unit": "ml"
+    }
+   ],
+   "image": "library/img/g2.jpg",
+   "imageCredit": "Photo: Unknown author · CC0 · Wikimedia Commons",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Chocolate-glazed_doughnut_(1236451).jpg",
+   "method": "ORIGINAL MEASURES\n120 g (1 cup) powdered sugar, 3 tbsp cocoa, 2–3 tbsp hot milk or water, 1 tbsp melted butter (or oil), ½ tsp vanilla.\n\nMETHOD\n1. Whisk the dry ingredients first to remove lumps.\n2. Stir in the melted butter, vanilla and hot liquid until shiny and smooth.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-f3",
+   "code": "F3",
+   "name": "Coffee (Espresso) Glaze · เกลซกาแฟ",
+   "category": "Glazes, frostings & fillings",
+   "yieldQty": 1,
+   "yieldUnit": "batch (1 cake)",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-glazes,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-icing",
+     "qty": 120,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-coffee",
+     "qty": 3,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/g3.jpg",
+   "imageCredit": "Photo: Kimberly Vardeman · CC BY 2.0 · Wikimedia Commons · similar dish, not this exact recipe",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Sour_cream_coffee_cake.jpg",
+   "method": "ORIGINAL MEASURES\n120 g (1 cup) powdered sugar, 2–3 tbsp strong coffee (or instant coffee dissolved in hot water).\n\nMETHOD\n1. Whisk until smooth.\n2. Drizzle over cooled cakes.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-f4",
+   "code": "F4",
+   "name": "Simple Syrup (Cake Soak) · น้ำเชื่อมชุบเค้ก",
+   "category": "Glazes, frostings & fillings",
+   "yieldQty": 1,
+   "yieldUnit": "batch (~180 ml)",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-glazes,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-vanilla",
+     "qty": 2.5,
+     "unit": "ml"
+    }
+   ],
+   "image": "library/img/g4.jpg",
+   "imageCredit": "Photo: DashNistha · CC BY-SA 4.0 · Wikimedia Commons",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Sugar_Syrup.jpg",
+   "method": "ORIGINAL MEASURES\n100 g (½ cup) sugar, 120 ml (½ cup) water, optional flavouring (vanilla, instant coffee, cinnamon stick or jam).\n\nMETHOD\n1. Simmer sugar and water until dissolved (2–3 minutes).\n2. Cool and brush lightly onto cake layers before frosting.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-f5",
+   "code": "F5",
+   "name": "Simple American Buttercream · บัตเตอร์ครีม",
+   "category": "Glazes, frostings & fillings",
+   "yieldQty": 1,
+   "yieldUnit": "batch (~2 cups)",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-glazes,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 115,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-icing",
+     "qty": 240,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-milk",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-vanilla",
+     "qty": 5,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-salt",
+     "qty": 0.5,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/g5.jpg",
+   "imageCredit": "Photo: Raimond Spekking · CC BY-SA 4.0 · Wikimedia Commons",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Buttercreme_in_einer_Glassch%C3%BCssel-8493.jpg",
+   "method": "ORIGINAL MEASURES\n115 g (½ cup) softened butter, 240 g (2 cups) powdered sugar, 2 tbsp milk, 1 tsp vanilla, pinch of salt. (Chocolate: swap 40 g sugar for cocoa.)\n\nMETHOD\n1. Beat butter until creamy.\n2. Gradually add powdered sugar, alternating with splashes of milk, until light and fluffy.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-f6",
+   "code": "F6",
+   "name": "Condensed Milk Chocolate Frosting (Brigadeiro-style) · ฟรอสติ้งช็อกโกแลตนมข้น",
+   "category": "Glazes, frostings & fillings",
+   "yieldQty": 1,
+   "yieldUnit": "batch (1 cake)",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-glazes,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-condensed",
+     "qty": 300,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-cocoa",
+     "qty": 16,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 14,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/g6.jpg",
+   "imageCredit": "Photo: P1898 · CC BY 4.0 · Wikimedia Commons",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Brigadeiro_cakes_icing.jpg",
+   "method": "ORIGINAL MEASURES\n1 can sweetened condensed milk, 3 tbsp cocoa, 1 tbsp butter.\n\nMETHOD\n1. Cook over medium-low heat, stirring constantly, 6–8 minutes (shorter than for truffles so it stays spreadable).\n2. Cool slightly before spreading.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-f7",
+   "code": "F7",
+   "name": "Peanut Butter Frosting · ฟรอสติ้งเนยถั่ว",
+   "category": "Glazes, frostings & fillings",
+   "yieldQty": 1,
+   "yieldUnit": "batch (1 cake)",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-glazes,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-pb",
+     "qty": 125,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-icing",
+     "qty": 180,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-milk",
+     "qty": 45,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-vanilla",
+     "qty": 2.5,
+     "unit": "ml"
+    }
+   ],
+   "image": "library/img/g7.jpg",
+   "imageCredit": "Photo: Veganbaking.net · CC BY-SA 2.0 · Wikimedia Commons",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Vegan_Peanut_Butter_Frosting_(4579881155).jpg",
+   "method": "ORIGINAL MEASURES\n125 g (½ cup) creamy peanut butter, 60 g (¼ cup) softened butter, 180 g (1½ cups) powdered sugar, 2–4 tbsp milk, ½ tsp vanilla.\n\nMETHOD\n1. Beat peanut butter and butter until smooth.\n2. Mix in powdered sugar and enough milk for a fluffy, spreadable consistency.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-f8",
+   "code": "F8",
+   "name": "Boiled Milk / Ermine Frosting · เออร์มีนฟรอสติ้ง",
+   "category": "Glazes, frostings & fillings",
+   "yieldQty": 1,
+   "yieldUnit": "batch (1 cake)",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-glazes,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-flour",
+     "qty": 24,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-milk",
+     "qty": 240,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 225,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-vanilla",
+     "qty": 5,
+     "unit": "ml"
+    }
+   ],
+   "image": "library/img/g8.jpg",
+   "imageCredit": "Photo: Raimond Spekking · CC BY-SA 4.0 · Wikimedia Commons · similar dish, not this exact recipe",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Buttercreme_in_einer_Glassch%C3%BCssel-8497.jpg",
+   "method": "ORIGINAL MEASURES\n3 tbsp all-purpose flour, 240 ml (1 cup) milk, 200 g (1 cup) sugar, 225 g (1 cup) softened butter, 1 tsp vanilla.\n\nMETHOD\n1. Whisk flour and milk in a saucepan and cook over medium heat until very thick, like pudding. Cool completely.\n2. Beat butter and sugar until fluffy, then beat in the cooled paste a spoonful at a time until silky.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-f9",
+   "code": "F9",
+   "name": "Jam / Preserves Layer · ไส้แยม",
+   "category": "Glazes, frostings & fillings",
+   "yieldQty": 1,
+   "yieldUnit": "batch (1 cake)",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-glazes,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-jam",
+     "qty": 160,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/g9.jpg",
+   "imageCredit": "Photo: Gordonplant · CC BY 2.0 · Wikimedia Commons",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Victoria_sponge.jpg",
+   "method": "ORIGINAL MEASURES\n½ cup fruit jam or marmalade, 1 tbsp hot water (optional).\n\nMETHOD\n1. Warm the jam gently with a splash of hot water to loosen.\n2. Spread between sponge layers or use as a glaze.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-f10",
+   "code": "F10",
+   "name": "Pantry Custard (Pastry Cream Style) · คัสตาร์ด",
+   "category": "Glazes, frostings & fillings",
+   "yieldQty": 1,
+   "yieldUnit": "batch (~1 cup)",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-glazes,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-milk",
+     "qty": 240,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 38,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-cornstarch",
+     "qty": 16,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 14,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-vanilla",
+     "qty": 5,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-salt",
+     "qty": 0.5,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/g10.jpg",
+   "imageCredit": "Photo: SKopp · CC BY-SA 3.0 · Wikimedia Commons",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Pastry_cream.jpg",
+   "method": "ORIGINAL MEASURES\n240 ml (1 cup) milk, 3 tbsp sugar, 2 tbsp cornstarch, 1 tbsp butter, 1 tsp vanilla, pinch of salt (optional pinch of turmeric for colour).\n\nMETHOD\n1. Whisk milk, sugar, cornstarch and salt in a cold saucepan.\n2. Cook over medium heat, whisking constantly, until thick and bubbling.\n3. Off the heat, stir in butter and vanilla.\n4. Cool completely with plastic wrap pressed onto the surface.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-f11",
+   "code": "F11",
+   "name": "Sweetened Coconut Filling · ไส้มะพร้าว",
+   "category": "Glazes, frostings & fillings",
+   "yieldQty": 1,
+   "yieldUnit": "batch (1 cake)",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-glazes,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-desic",
+     "qty": 80,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-condensed",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-vanilla",
+     "qty": 2.5,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-salt",
+     "qty": 0.5,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/g11.jpg",
+   "imageCredit": "Photo: Miia Ranta · CC BY-SA 2.0 · Wikimedia Commons · similar dish, not this exact recipe",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Coconut_Cookies_(4801683503).jpg",
+   "method": "ORIGINAL MEASURES\n1 cup shredded/desiccated coconut, ½ cup sweetened condensed milk, ½ tsp vanilla, pinch of salt.\n\nMETHOD\n1. Mix everything together until cohesive.\n2. Spread between cake layers.",
+   "shelfLife": ""
+  },
+  {
+   "id": "lib-rec-f12",
+   "code": "F12",
+   "name": "Salted Caramel Sauce · ซอสคาราเมลเค็ม",
+   "category": "Glazes, frostings & fillings",
+   "yieldQty": 1,
+   "yieldUnit": "batch (~¾ cup)",
+   "portionWeight": "",
+   "overheadPct": 10,
+   "targetFC": 30,
+   "sellPrice": "",
+   "templateId": "lib-tpl-glazes,",
+   "lines": [
+    {
+     "ingredientId": "lib-ing-sugar",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-butter",
+     "qty": 42,
+     "unit": "g"
+    },
+    {
+     "ingredientId": "lib-ing-evap",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "ingredientId": "lib-ing-salt",
+     "qty": 3,
+     "unit": "g"
+    }
+   ],
+   "image": "library/img/g12.jpg",
+   "imageCredit": "Photo: Rebecca Siegel · CC BY 2.0 · Wikimedia Commons",
+   "imageSource": "https://commons.wikimedia.org/wiki/File:Caramel_Sauce_-_Caramel_Syrup.jpg",
+   "method": "ORIGINAL MEASURES\n100 g (½ cup) sugar, 3 tbsp butter, 80 ml (⅓ cup) evaporated or coconut milk, ½ tsp salt.\n\nMETHOD\n1. Melt sugar over medium heat until amber (swirl, don't stir).\n2. Off the heat, whisk in the butter, then slowly pour in the milk while stirring.\n3. Return to low heat 1 minute until smooth, add salt and cool.",
+   "shelfLife": ""
+  }
+ ],
+ "batches": []
+}
