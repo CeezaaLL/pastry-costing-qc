@@ -639,7 +639,8 @@
    "packPrice": 4.5,
    "yieldPct": 100,
    "allergens": "gluten",
-   "notes": "400 g box · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
+   "notes": "400 g box · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics",
+   "image": "library/img/ing/graham.jpg"
   },
   {
    "id": "lib-ing-custard",
@@ -651,7 +652,8 @@
    "packPrice": 5.77,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "300 g tin · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
+   "notes": "300 g tin · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics",
+   "image": "library/img/ing/custard.jpg"
   },
   {
    "id": "lib-ing-cornsyrup",
@@ -663,7 +665,8 @@
    "packPrice": 7.99,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "1 L bottle · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
+   "notes": "1 L bottle · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics",
+   "image": "library/img/ing/cornsyrup.jpg"
   },
   {
    "id": "lib-ing-piecrust",
@@ -675,7 +678,8 @@
    "packPrice": 4.48,
    "yieldPct": 100,
    "allergens": "gluten",
-   "notes": "box of 2 sheets · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
+   "notes": "box of 2 sheets · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics",
+   "image": "library/img/ing/piecrust.jpg"
   },
   {
    "id": "lib-ing-saskatoon",
@@ -687,7 +691,8 @@
    "packPrice": 9.99,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "600 g bag · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
+   "notes": "600 g bag · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics",
+   "image": "library/img/ing/saskatoon.jpg"
   },
   {
    "id": "lib-ing-lemon",
@@ -699,7 +704,8 @@
    "packPrice": 2.49,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "300 ml bottle · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
+   "notes": "300 ml bottle · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics",
+   "image": "library/img/ing/lemon.jpg"
   },
   {
    "id": "lib-ing-tartar",
@@ -711,7 +717,8 @@
    "packPrice": 2.47,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "45 g jar · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
+   "notes": "45 g jar · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics",
+   "image": "library/img/ing/tartar.jpg"
   },
   {
    "id": "lib-ing-partridge",
@@ -723,7 +730,8 @@
    "packPrice": 6.99,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "300 g bag · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
+   "notes": "300 g bag · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics",
+   "image": "library/img/ing/partridge.jpg"
   },
   {
    "id": "lib-ing-mixedberries",
@@ -735,7 +743,8 @@
    "packPrice": 5.26,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "600 g bag · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
+   "notes": "600 g bag · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics",
+   "image": "library/img/ing/mixedberries.jpg"
   },
   {
    "id": "lib-ing-rhubarb",
@@ -747,7 +756,8 @@
    "packPrice": 5.99,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "600 g bag · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
+   "notes": "600 g bag · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics",
+   "image": "library/img/ing/rhubarb.jpg"
   },
   {
    "id": "lib-ing-peel",
@@ -759,7 +769,8 @@
    "packPrice": 4.49,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "225 g tub · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
+   "notes": "225 g tub · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics",
+   "image": "library/img/ing/peel.jpg"
   },
   {
    "id": "lib-ing-dates",
@@ -771,7 +782,8 @@
    "packPrice": 3.49,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "500 g pack · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
+   "notes": "500 g pack · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics",
+   "image": "library/img/ing/dates.jpg"
   },
   {
    "id": "lib-ing-puffedwheat",
@@ -783,7 +795,8 @@
    "packPrice": 5.49,
    "yieldPct": 100,
    "allergens": "gluten",
-   "notes": "340 g bag · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
+   "notes": "340 g bag · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics",
+   "image": "library/img/ing/puffedwheat.jpg"
   },
   {
    "id": "lib-ing-butterscotch",
@@ -795,7 +808,8 @@
    "packPrice": 6.0,
    "yieldPct": 100,
    "allergens": "milk, soy",
-   "notes": "270 g bag · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
+   "notes": "270 g bag · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics",
+   "image": "library/img/ing/butterscotch.jpg"
   },
   {
    "id": "lib-ing-marshmallow",
@@ -807,7 +821,8 @@
    "packPrice": 2.77,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "400 g bag · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
+   "notes": "400 g bag · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics",
+   "image": "library/img/ing/marshmallow.jpg"
   },
   {
    "id": "lib-ing-mapleext",
@@ -819,7 +834,8 @@
    "packPrice": 3.97,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "43 ml bottle · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
+   "notes": "43 ml bottle · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics",
+   "image": "library/img/ing/mapleext.jpg"
   },
   {
    "id": "lib-ing-molasses",
@@ -831,7 +847,8 @@
    "packPrice": 5.14,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "675 g bottle (label in grams; 1 cup ≈ 335 g) · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
+   "notes": "675 g bottle (label in grams; 1 cup ≈ 335 g) · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics",
+   "image": "library/img/ing/molasses.jpg"
   },
   {
    "id": "lib-ing-cloves",
@@ -843,7 +860,8 @@
    "packPrice": 4.47,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "45 g jar · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
+   "notes": "45 g jar · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics",
+   "image": "library/img/ing/cloves.jpg"
   },
   {
    "id": "lib-ing-fluff",
@@ -855,7 +873,8 @@
    "packPrice": 4.29,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "213 g jar · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
+   "notes": "213 g jar · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics",
+   "image": "library/img/ing/fluff.jpg"
   },
   {
    "id": "lib-ing-biscuits",
@@ -867,7 +886,8 @@
    "packPrice": 3.48,
    "yieldPct": 100,
    "allergens": "gluten, milk",
-   "notes": "400 g pack (about 28 biscuits) · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
+   "notes": "400 g pack (about 28 biscuits) · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics",
+   "image": "library/img/ing/biscuits.jpg"
   },
   {
    "id": "lib-ing-coconutoil",
@@ -879,7 +899,8 @@
    "packPrice": 7.97,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "414 ml jar · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
+   "notes": "414 ml jar · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics",
+   "image": "library/img/ing/coconutoil.jpg"
   },
   {
    "id": "lib-ing-breaddough",
@@ -891,7 +912,8 @@
    "packPrice": 6.49,
    "yieldPct": 100,
    "allergens": "gluten",
-   "notes": "3 × 454 g loaves · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
+   "notes": "3 × 454 g loaves · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics",
+   "image": "library/img/ing/breaddough.jpg"
   },
   {
    "id": "lib-ing-blueberries",
@@ -903,7 +925,8 @@
    "packPrice": 6.97,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "600 g bag · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
+   "notes": "600 g bag · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics",
+   "image": "library/img/ing/blueberries.jpg"
   },
   {
    "id": "lib-ing-orangeext",
@@ -915,7 +938,8 @@
    "packPrice": 3.97,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "43 ml bottle · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
+   "notes": "43 ml bottle · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics",
+   "image": "library/img/ing/orangeext.jpg"
   },
   {
    "id": "lib-ing-orangecolour",
@@ -927,7 +951,8 @@
    "packPrice": 3.97,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "21 g jar · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
+   "notes": "21 g jar · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics",
+   "image": "library/img/ing/orangecolour.jpg"
   },
   {
    "id": "lib-ing-aniseext",
@@ -939,7 +964,8 @@
    "packPrice": 4.29,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "43 ml bottle · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
+   "notes": "43 ml bottle · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics",
+   "image": "library/img/ing/aniseext.jpg"
   },
   {
    "id": "lib-ing-blackgel",
@@ -951,7 +977,8 @@
    "packPrice": 3.97,
    "yieldPct": 100,
    "allergens": "",
-   "notes": "21 g jar · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics"
+   "notes": "21 g jar · Canada retail price 2026 (CAD, estimated, from price sheet) · used in Canadian classics",
+   "image": "library/img/ing/blackgel.jpg"
   }
  ],
  "templates": [
