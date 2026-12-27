@@ -280,7 +280,7 @@ async function savePhoto(file, recipeId){
   if (REMOTE) {
     const blob = await resizeImage(file, 1200);
     const path = `${recipeId}/${Date.now()}.jpg`;
-    must(await sb.storage.from(PHOTO_BUCKET).upload(path, blob, { contentType:"image/jpeg", upsert:true }));
+    must(await sb.storage.from(PHOTO_BUCKET).upload(path, blob, { contentType:"image/jpeg", upsert:false }));
     return sb.storage.from(PHOTO_BUCKET).getPublicUrl(path).data.publicUrl;
   }
   const blob = await resizeImage(file, 640, 0.75);
