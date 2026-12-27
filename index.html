@@ -159,7 +159,8 @@ const T = {
     photo:"Photo", photoUrl:"Photo link (https://…)", uploadPhoto:"Upload / take photo", removePhoto:"Remove photo", photoCredit:"Photo credit", uploading:"Uploading…",
     nameTh:"Thai name", library:"Recipe library", libraryBtn:"Add pantry recipe library (27 recipes + Canada 2026 prices)", libraryDone:"Added", skipped:"already existed, skipped", updated:"prices updated",
     mergeJson:"Add from backup file (merge)", replaceJson:"Restore backup (replace all)", emptyStart:"No recipes yet. Add the recipe library to get started:",
-    liveUpdated:"Updated by another user", sourceLink:"Source", origRecipe:"Original recipe", working:"Working…"
+    liveUpdated:"Updated by another user", sourceLink:"Source", origRecipe:"Original recipe", working:"Working…",
+    setPw:"Set your password", setPwSub:"Choose a password for this app (at least 8 characters).", newPw:"New password", newPw2:"Repeat password", pwMismatch:"Passwords do not match or are shorter than 8 characters.", forgotPw:"Forgot password?", resetSent:"If this email has an account, a reset link has been sent.", enterEmail:"Enter your email first."
   },
   th:{
     appName:"ระบบต้นทุนและคุณภาพขนม", appTag:"คำนวณต้นทุนสูตร · ตรวจสอบคุณภาพ · บันทึกการผลิต",
@@ -194,7 +195,8 @@ const T = {
     photo:"รูปภาพ", photoUrl:"ลิงก์รูป (https://…)", uploadPhoto:"อัปโหลด / ถ่ายรูป", removePhoto:"ลบรูป", photoCredit:"เครดิตรูป", uploading:"กำลังอัปโหลด…",
     nameTh:"ชื่อภาษาไทย", library:"คลังสูตร", libraryBtn:"เพิ่มคลังสูตร 27 รายการ (ราคาแคนาดา 2026)", libraryDone:"เพิ่มแล้ว", skipped:"มีอยู่แล้ว ข้าม", updated:"อัปเดตราคา",
     mergeJson:"เพิ่มจากไฟล์สำรอง (รวมข้อมูล)", replaceJson:"กู้คืนไฟล์สำรอง (แทนที่ทั้งหมด)", emptyStart:"ยังไม่มีสูตร กดเพิ่มคลังสูตรเพื่อเริ่มต้น:",
-    liveUpdated:"มีผู้ใช้อื่นอัปเดตข้อมูล", sourceLink:"ที่มา", origRecipe:"สูตรต้นฉบับ", working:"กำลังทำงาน…"
+    liveUpdated:"มีผู้ใช้อื่นอัปเดตข้อมูล", sourceLink:"ที่มา", origRecipe:"สูตรต้นฉบับ", working:"กำลังทำงาน…",
+    setPw:"ตั้งรหัสผ่าน", setPwSub:"ตั้งรหัสผ่านสำหรับแอปนี้ (อย่างน้อย 8 ตัวอักษร)", newPw:"รหัสผ่านใหม่", newPw2:"ยืนยันรหัสผ่าน", pwMismatch:"รหัสผ่านไม่ตรงกัน หรือสั้นกว่า 8 ตัวอักษร", forgotPw:"ลืมรหัสผ่าน?", resetSent:"ถ้าอีเมลนี้มีบัญชี ระบบได้ส่งลิงก์ตั้งรหัสผ่านใหม่ไปแล้ว", enterEmail:"กรุณากรอกอีเมลก่อน"
   }
 };
 let LANG = localStorage.getItem("pcqc-lang") || "en";
@@ -373,7 +375,10 @@ function download(name, text, type){
    Router / layout
    ============================================================ */
 const VIEWS = ["dashboard","ingredients","recipes","batches","checklists","data"];
-let current = location.hash.slice(1) || "dashboard";
+const AUTH_HASH = new URLSearchParams(location.hash.slice(1));   // Supabase invite / recovery links land here
+const AUTH_TYPE = AUTH_HASH.get("type") || "";
+const AUTH_ERROR = AUTH_HASH.get("error_description") || "";
+let current = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : "dashboard";
 function renderChrome(){
   document.documentElement.lang = LANG;
   $$("[data-i]").forEach(el => el.textContent = t(el.dataset.i));
@@ -957,13 +962,39 @@ function vLogin(msg=""){
       <div style="margin-bottom:12px"><label for="lPass">${t("password")}</label><input id="lPass" type="password" autocomplete="current-password" required></div>
       <p class="err" id="lErr">${esc(msg)}</p>
       <button class="btn primary" type="submit" style="width:100%">${t("signIn")}</button>
+      <p style="text-align:center;margin:12px 0 0"><button type="button" class="btn sm" id="forgot">${t("forgotPw")}</button></p>
     </form></div>`;
+  $("#forgot").onclick = async () => {
+    const email = $("#lEmail").value.trim(); if (!email) { $("#lErr").textContent = t("enterEmail"); return; }
+    const { error } = await sb.auth.resetPasswordForEmail(email, { redirectTo: location.origin + location.pathname });
+    $("#lErr").textContent = error ? error.message : t("resetSent");
+  };
   $("#loginForm").onsubmit = async e => {
     e.preventDefault(); const btn = $("#loginForm button"); btn.disabled = true;
     const { data, error } = await sb.auth.signInWithPassword({ email:$("#lEmail").value.trim(), password:$("#lPass").value });
     btn.disabled = false;
     if (error) { $("#lErr").textContent = `${t("signInErr")}: ${error.message}`; return; }
     currentUser = data.user; await startApp();
+  };
+}
+
+function vSetPassword(){
+  renderChrome(); $("#nav").innerHTML = "";
+  $("#view").innerHTML = `<div class="panel login"><h1>${t("setPw")}</h1><p class="sub">${esc(currentUser?.email||"")}<br>${t("setPwSub")}</p>
+    <form id="pwForm" novalidate>
+      <div style="margin-bottom:10px"><label for="pw1">${t("newPw")}</label><input id="pw1" type="password" autocomplete="new-password" minlength="8" required></div>
+      <div style="margin-bottom:12px"><label for="pw2">${t("newPw2")}</label><input id="pw2" type="password" autocomplete="new-password" minlength="8" required></div>
+      <p class="err" id="pwErr"></p>
+      <button class="btn primary" type="submit" style="width:100%">${t("save")}</button>
+    </form></div>`;
+  $("#pwForm").onsubmit = async e => {
+    e.preventDefault(); const a = $("#pw1").value, b = $("#pw2").value;
+    if (a.length < 8 || a !== b) { $("#pwErr").textContent = t("pwMismatch"); return; }
+    const btn = $("#pwForm button"); btn.disabled = true;
+    const { error } = await sb.auth.updateUser({ password:a });
+    btn.disabled = false;
+    if (error) { $("#pwErr").textContent = error.message; return; }
+    history.replaceState(null, "", location.pathname + "#dashboard"); toast(t("saved")); await startApp();
   };
 }
 
@@ -1000,8 +1031,12 @@ async function startApp(){
       sb = window.supabase.createClient(CFG.supabaseUrl, CFG.supabaseKey, { auth:{ persistSession:true, autoRefreshToken:true } });
       const { data } = await sb.auth.getSession();
       currentUser = data.session?.user || null;
-      sb.auth.onAuthStateChange((ev, session) => { if (ev === "SIGNED_OUT") { currentUser = null; started = false; vLogin(); } });
-      if (!currentUser) return vLogin();
+      sb.auth.onAuthStateChange((ev, session) => {
+        if (ev === "SIGNED_OUT") { currentUser = null; started = false; vLogin(); }
+        if (ev === "PASSWORD_RECOVERY") { currentUser = session?.user || currentUser; setTimeout(vSetPassword, 0); }
+      });
+      if (!currentUser) return vLogin(AUTH_ERROR);
+      if (AUTH_TYPE === "invite" || AUTH_TYPE === "recovery") return vSetPassword();
     } else {
       db = await openDB();
     }
