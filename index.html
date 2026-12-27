@@ -421,7 +421,7 @@ function vDashboard(){
     <div class="grid g2">
       <div class="panel"><h2>${t("costRanking")}</h2>
         ${costs.length ? `<table>${costs.sort((a,b)=>b.c.unit-a.c.unit).map(({r,c})=>`
-          <tr class="click" data-open-recipe="${r.id}"><td style="width:42%">${esc(r.name)}<div class="muted" style="font-size:12px">${esc(r.category||"")}</div></td>
+          <tr class="click" data-open-recipe="${r.id}"><td style="width:52px">${safeImg(r.image)?`<img class="thumb" loading="lazy" alt="" src="${esc(safeImg(r.image))}">`:`<span class="thumb"></span>`}</td><td style="width:40%">${esc(r.name)}<div class="muted" style="font-size:12px">${esc(r.category||"")}</div></td>
           <td><div class="bar-mini"><span style="width:${(c.unit/maxUnit*100).toFixed(1)}%"></span></div></td>
           <td class="num">${money(c.unit)}</td></tr>`).join("")}</table>` : `<div class="empty">${t("none")}</div>`}
       </div>
